@@ -190,6 +190,9 @@
   .signup { flex-direction: column; align-items: stretch; gap: var(--space-8); margin-left: auto; width: 23.0625rem; padding: var(--space-13); }
   .signup-line { font-family: var(--font-mono); font-size: var(--t-label); line-height: var(--lh-mid); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); }
   .signup-row { display: flex; gap: var(--space-8); }
+  /* 2026-11-27, Josie: the line runs the full width of the email field and button; letter spacing is set by fitSignupLine() */
+  .signup-line { display: block; white-space: nowrap; overflow: hidden; }
+  .signup-fit { display: inline-block; }
   .signup input[type="email"] { flex: 1 1 auto; min-width: 0; height: 2.75rem; padding: 0 var(--space-13); border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); color: var(--ink); font-family: var(--font-sans); font-size: 1rem; }
   .signup input[type="email"]::placeholder { color: var(--dusk); }
   .signup button { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-8); height: 2.75rem; padding: 0 var(--space-21); border: 0; border-radius: var(--radius); background: var(--ink); color: var(--white); font-family: var(--font-mono); font-size: var(--t-label); letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; cursor: pointer; }
@@ -493,7 +496,7 @@
     <!-- Email and Contact us (2026-11-27, Josie: "keep their email even after they dont fill in the form and add them to a mailing list"): Contact us first sends the email
          to Formspree form mwlojpbb (to hello@oblique.so, marked "Mailing list"), then opens the inquiry sheet with the email filled in. Nothing leaves the page. -->
     <form class="panel signup" id="signup" action="https://formspree.io/f/mwlojpbb" method="POST">
-      <label class="signup-line" for="signup-email">Build your world with our team</label>
+      <label class="signup-line" for="signup-email"><span class="signup-fit">Build your world with our team</span></label>
       <div class="signup-row">
         <input id="signup-email" type="email" name="email" placeholder="Email" autocomplete="email" required>
         <input class="signup-trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -524,7 +527,7 @@
 
   <!-- 2. Intro statement: ink, then grey. Partner names are folded in here. Text as Josie wrote it in the Figma frames (2026-10-23, revised in the golden grid copy 2026-10-26). The brand word and the grey sentence are in Oblique Second to None. -->
   <section class="wrap intro" aria-label="About Oblique">
-    <p class="big"><a class="brand-word serif" href="/">Oblique</a> is a brand incubator where late night dreams, create irl relationships in both digital and analog. Building everything from websites, brands, strategy, video and brand events for consumer brands and the agencies they hire. <span class="grey serif">Los Angeles, New York, Atlanta. Recent Partnerships with Profitmind, Neutrogena, and Quote&nbsp;On.</span></p>
+    <p class="big"><a class="brand-word serif" href="/">Oblique</a> is a brand incubator where late night dreams, create irl relationships in both digital and analog. Building everything from websites, brands, strategy, video and brand events for consumer brands and the agencies they hire. <span class="grey serif">Los Angeles, New York, Valencia, Tokyo. Recent Partnerships with Profitmind, Neutrogena, and Quote&nbsp;On.</span></p>
     <!-- Headline move: where the headline lands. Hidden until the move. aria-hidden: screen readers read the h1 in the hero, which stays there, invisible. -->
     <p class="intro-head" aria-hidden="true"><span>World</span><span>building</span><span>for <span class="serif">brands</span></span></p>
   </section>
@@ -1209,6 +1212,24 @@
         .then(function () { send.disabled = false; });
     });
   })();
+</script>
+<script>
+/* 2026-11-27: stretch "Build your world with our team" to the width of the email field and Contact us row */
+(function(){
+  var line=document.querySelector('.signup-line'), fit=document.querySelector('.signup-fit'), row=document.querySelector('.signup-row');
+  if(!line||!fit||!row) return;
+  function fitSignupLine(){
+    fit.style.letterSpacing='0px'; fit.style.marginRight='0px';
+    var n=fit.textContent.length, natural=fit.getBoundingClientRect().width, target=row.getBoundingClientRect().width;
+    if(n<2||!target) return;
+    var ls=Math.max(0,(target-natural)/(n-1));
+    fit.style.letterSpacing=ls+'px'; fit.style.marginRight=(-ls)+'px';
+  }
+  fitSignupLine();
+  window.addEventListener('resize',fitSignupLine);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fitSignupLine);
+  if(window.ResizeObserver) new ResizeObserver(fitSignupLine).observe(row);
+})();
 </script>
 </body>
 </html>
