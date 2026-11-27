@@ -228,6 +228,28 @@
   /* Phones: the band is 610 tall, as in the phone frame. */
   @media (max-width: 719px) { .intro { min-height: var(--space-610); } }
 
+
+  /* Headline move (2026-11-27): 5 s after the page opens, the hero headline rolls down out of the hero letter by letter, and WORLD / BUILDING /
+     FOR BRANDS rolls down into the intro's side column one word at a time, from the top. The copy block stays where it is. Desktop only (960 and up).
+     Landed size: the side column's width over 5.29 (FOR BRANDS is 5.2835 em wide), at most 97, the half step between 76 and 123 (the square root of
+     76 x 123 is 96.7). That gives 97 at 1440, where FOR BRANDS is 512.5 wide in the 514 column, and about 85.7 at 1280, so the three lines never wrap
+     (review 2026-11-27: at a fixed 97 they wrapped to four lines below about 1,436 wide). */
+  .intro-head { display: none; }
+  @media (min-width: 960px) {
+    .intro { position: relative; container-type: inline-size; }
+    .intro > .intro-head { display: block; grid-column: 1; grid-row: 1; align-self: start; font-family: var(--font-display); font-weight: 900; font-size: min(6.0625rem, calc((100cqi - var(--gap)) * 514 / 1351 / 5.29)); line-height: var(--lh-tight); letter-spacing: -0.08em; text-transform: uppercase; color: var(--ink); visibility: hidden; }
+    .intro > p.big { grid-row: 1; align-self: start; }
+    .intro-head > span { display: block; white-space: nowrap; }
+    html.moved .intro-head { visibility: visible; }
+    /* Opacity, so screen readers keep the one h1 in its place; the landed copy and the rolling letters are aria-hidden (review 2026-11-27). */
+    html.moving .hero h1, html.moved .hero h1 { opacity: 0; }
+    /* The rolling letters: one clipping box per line, cut from the tops of the capitals to the lowest point of the round letters, open left and right. */
+    .roll { position: absolute; inset: 0; pointer-events: none; }
+    .intro > .roll { grid-column: auto; }
+    .roll-line { position: absolute; left: 0; right: 0; clip-path: inset(0 -100vw); }
+    .roll-letter { position: absolute; white-space: pre; line-height: 1; }
+  }
+
   /* 3. Partnerships: one lockup per partner. Name, More pill, line and figure on the left; a large video on the right. Phones stack them. */
   .work { padding-top: var(--space-55); }
   .work-head { display: flex; flex-wrap: wrap; gap: var(--space-5) var(--space-13); padding-bottom: var(--space-21); }
@@ -439,6 +461,8 @@
   <!-- 2. Intro statement: ink, then grey. Partner names are folded in here. Text as Josie wrote it in the Figma frames (2026-10-23, revised in the golden grid copy 2026-10-26). The brand word and the grey sentence are in Oblique Second to None. -->
   <section class="wrap intro" aria-label="About Oblique">
     <p class="big"><a class="brand-word serif" href="/">Oblique</a> is a brand incubator where late night dreams, create irl relationships with both digital and analog. Building everything from websites, brands, strategy, video and brand events for consumer brands and the agencies they hire. <span class="grey serif">Los Angeles, New York, Atlanta. Recent Partnerships with Profitmind, Neutrogena, and Quote&nbsp;On.</span></p>
+    <!-- Headline move: where the headline lands. Hidden until the move. aria-hidden: screen readers read the h1 in the hero, which stays there, invisible. -->
+    <p class="intro-head" aria-hidden="true"><span>World</span><span>building</span><span>for <span class="serif">brands</span></span></p>
   </section>
 
   <!-- 3. Partnerships: every client and case study is a partnership. Three to five. Copy one <article class="partner"> to add more, and update its ids. Partner three is hidden (the frame shows two): remove hidden to show it.
@@ -849,6 +873,194 @@
     });
   }
 })();
+</script>
+
+<script>
+  /* Headline move (2026-11-27). Desktop only (960 and up).
+     Each letter slides inside a mask cut to its line, from the tops of the capitals to the lowest point of the round letters, and keeps its size,
+     colour and opacity. Letter i of a run (spaces take no slot): delay 10 ms x i, duration 500 + 80 x i ms, ease in-out quart. Each later letter
+     starts a moment later and travels longer, so the letters pass their midpoints 50 ms apart and the run settles from the left.
+     5 s after the page opens, the hero letters slide down out of their lines, one run per line, both lines together (out at 1.58 s, set by the
+     13 letters of WORLD BUILDING). The landing letters drop in from above their lines one word at a time, top of the stack first, one run per word:
+     WORLD starts 0.16 s behind the hero letters, and each next word starts as the last letter of the word before it passes its midpoint, 250 + 50 x (n - 1) ms after that word's
+     start for n letters. WORLD 0.16 s, BUILDING 0.61 s, FOR 1.21 s, BRANDS 1.56 s; landed at 2.51 s.
+     The rolling letters are copies laid over the real ones at their measured places, so the h1 markup and its kerning stay the live ones:
+     the h1 goes to opacity 0 under its copies as they start, and the landed headline shows as they are removed.
+     The landing headline is laid out from the start (hidden), so nothing below it shifts when it lands; its top is set so the tops of its capitals
+     line up with the tops of the copy's capitals. A resize during the move ends it at once. Reduced motion: no motion, the headline changes place at 5 s. */
+  (function () {
+    var DELAY = 5000, STEP = 10, BASE = 500, GROW = 80, BEHIND = 160, EASE = 'cubic-bezier(0.76, 0, 0.24, 1)';
+    var PROPS = ['fontFamily', 'fontWeight', 'fontStyle', 'fontStretch', 'fontSize', 'fontFeatureSettings', 'fontVariationSettings', 'letterSpacing', 'textTransform', 'color'];
+    var root = document.documentElement;
+    var hero = document.querySelector('.hero');
+    var heroText = document.querySelector('.hero-text');
+    var intro = document.querySelector('.intro');
+    var h1 = document.querySelector('.hero h1');
+    var head = document.querySelector('.intro-head');
+    var copy = document.querySelector('.intro p.big');
+    if (!hero || !heroText || !intro || !h1 || !head || !copy) return;
+    var wide = function () { return window.matchMedia('(min-width: 960px)').matches; };
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var ctx = document.createElement('canvas').getContext('2d');
+
+    /* The baseline of an element's first line, from a probe that sits on it. */
+    var baseline = function (el) {
+      var probe = document.createElement('span');
+      probe.style.cssText = 'display:inline-block;width:0;height:0;vertical-align:baseline';
+      el.insertBefore(probe, el.firstChild);
+      var y = probe.getBoundingClientRect().top;
+      probe.remove();
+      return y;
+    };
+    /* Cap top of the first line: its baseline less the cap height of the face that sets it. */
+    var capTop = function (el, sample, font) {
+      ctx.font = font;
+      return baseline(el) - ctx.measureText(sample).actualBoundingBoxAscent;
+    };
+    /* Sets the landing headline's top margin so its capitals line up with the copy's. */
+    var align = function () {
+      if (!wide()) return;
+      head.style.marginTop = '0px';
+      var cs = getComputedStyle(head), ps = getComputedStyle(copy);
+      var a = capTop(copy, 'I', ps.fontWeight + ' ' + ps.fontSize + ' ' + ps.fontFamily);
+      var b = capTop(head.firstElementChild, 'W', cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily);
+      head.style.marginTop = (a - b) + 'px';
+    };
+
+    /* One line of a headline: each letter with the box of its text (from a Range, so the kerning is the live one), the style that sets it and the
+       number of its word in the line (a space starts a new word), and the line's mask, from the tops of the capitals to the lowest point of the
+       letters, 1 px clear, never below floor. */
+    var measure = function (line, floor) {
+      var letters = [], word = 0, gap = false, walk = document.createTreeWalker(line, NodeFilter.SHOW_TEXT), range = document.createRange(), node;
+      while ((node = walk.nextNode())) {
+        var cs = getComputedStyle(node.parentElement), style = {};
+        PROPS.forEach(function (p) { style[p] = cs[p]; });
+        for (var k = 0; k < node.data.length; k++) {
+          if (/\s/.test(node.data[k])) { gap = letters.length > 0; continue; }
+          if (gap) { word++; gap = false; }
+          range.setStart(node, k);
+          range.setEnd(node, k + 1);
+          letters.push({ ch: node.data[k], box: range.getBoundingClientRect(), style: style, word: word });
+        }
+      }
+      var base = baseline(line), top = Infinity, bottom = -Infinity;
+      letters.forEach(function (l) {
+        ctx.font = l.style.fontStyle + ' ' + l.style.fontWeight + ' ' + l.style.fontSize + ' ' + l.style.fontFamily;
+        var m = ctx.measureText(l.style.textTransform === 'uppercase' ? l.ch.toUpperCase() : l.ch);
+        top = Math.min(top, base - m.actualBoundingBoxAscent - 1);
+        bottom = Math.max(bottom, base + m.actualBoundingBoxDescent + 1);
+      });
+      return { letters: letters, top: top, bottom: floor === undefined ? bottom : Math.min(bottom, floor) };
+    };
+
+    /* Lays the copies over a headline inside host, one clipping box per line, each copy set on its real letter's box. */
+    var lay = function (host, lines) {
+      var roll = document.createElement('div');
+      roll.className = 'roll';
+      roll.setAttribute('aria-hidden', 'true');
+      host.appendChild(roll);
+      var o = roll.getBoundingClientRect();
+      var rows = lines.map(function (m) {
+        var box = document.createElement('div');
+        box.className = 'roll-line';
+        box.style.top = (m.top - o.top) + 'px';
+        box.style.height = (m.bottom - m.top) + 'px';
+        roll.appendChild(box);
+        var spans = m.letters.map(function (l) {
+          var el = document.createElement('span');
+          el.className = 'roll-letter';
+          el.textContent = l.ch;
+          PROPS.forEach(function (p) { el.style[p] = l.style[p]; });
+          el.style.left = (l.box.left - o.left) + 'px';
+          el.style.top = (l.box.top - m.top) + 'px';
+          box.appendChild(el);
+          return el;
+        });
+        return { line: m, spans: spans, travel: m.bottom - m.top };
+      });
+      /* The text sits a little inside each copy's box, so each copy then moves by what is left between its text box and the real one. */
+      var range = document.createRange(), fix = [];
+      rows.forEach(function (row) {
+        row.spans.forEach(function (el, i) {
+          range.selectNodeContents(el);
+          var b = range.getBoundingClientRect(), a = row.line.letters[i].box;
+          fix.push([el, a.left - b.left, a.top - b.top]);
+        });
+      });
+      fix.forEach(function (f) {
+        f[0].style.left = (parseFloat(f[0].style.left) + f[1]) + 'px';
+        f[0].style.top = (parseFloat(f[0].style.top) + f[2]) + 'px';
+      });
+      return { roll: roll, rows: rows };
+    };
+
+    /* The words of a laid headline in reading order, top line first: each word's copies and its line's mask height. */
+    var words = function (rows) {
+      var list = [];
+      rows.forEach(function (row) {
+        var w = null;
+        row.spans.forEach(function (el, i) {
+          var n = row.line.letters[i].word;
+          if (!w || w.n !== n) { w = { n: n, spans: [], travel: row.travel }; list.push(w); }
+          w.spans.push(el);
+        });
+      });
+      return list;
+    };
+
+    var anims = [], rolls = [];
+    var end = function () {
+      if (!root.classList.contains('moving')) return;
+      root.classList.add('moved');
+      root.classList.remove('moving');
+      rolls.forEach(function (r) { r.remove(); });
+      anims = [];
+      rolls = [];
+      align();
+    };
+    var move = function () {
+      if (!wide()) return;
+      align();
+      if (still) { root.classList.add('moved'); return; }
+      var floor = hero.getBoundingClientRect().bottom;
+      var out = lay(heroText, [].map.call(h1.children, function (line) { return measure(line, floor); }));
+      var into = lay(intro, [].map.call(head.children, function (line) { return measure(line); }));
+      rolls = [out.roll, into.roll];
+      var total = 0;
+      /* One run of letters, each travelling its line's mask height, from (from x travel) to (to x travel); i counts from the run's first letter. */
+      var run = function (spans, travel, lag, from, to) {
+        spans.forEach(function (el, i) {
+          var t = { delay: lag + STEP * i, duration: BASE + GROW * i, easing: EASE, fill: 'both' };
+          anims.push(el.animate([{ transform: 'translateY(' + from * travel + 'px)' }, { transform: 'translateY(' + to * travel + 'px)' }], t));
+          total = Math.max(total, t.delay + t.duration);
+        });
+      };
+      /* The hero letters slide down out of their lines, one run per line, both lines together. */
+      out.rows.forEach(function (row) { run(row.spans, row.travel, 0, 0, 1); });
+      /* The landing letters drop in from above their lines one word at a time, top of the stack first, WORLD 0.16 s behind the hero letters.
+         Letter i of a run passes its midpoint at 250 + 50 x i ms (the ease is symmetric, so that is halfway down), and the next word starts
+         as the last letter of the word before it passes its midpoint. */
+      var at = BEHIND;
+      words(into.rows).forEach(function (w) {
+        run(w.spans, w.travel, at, -1, 0);
+        at += BASE / 2 + (STEP + GROW / 2) * (w.spans.length - 1);
+      });
+      root.classList.add('moving');
+      Promise.all(anims.map(function (a) { return a.finished; })).then(end, end);
+    };
+
+    var ready = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+    ready.then(function () {
+      align();
+      /* A resize during the move ends it at once, since the copies are set for the old size; at rest it re-aligns the landing headline (review 2026-11-27). */
+      window.addEventListener('resize', function () {
+        if (root.classList.contains('moving')) { anims.forEach(function (a) { a.finish(); }); return; }
+        align();
+      });
+      var wait = Math.max(0, DELAY - performance.now());
+      setTimeout(move, wait);
+    });
+  })();
 </script>
 </body>
 </html>
