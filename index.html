@@ -186,6 +186,52 @@
     .topbar-inner { align-content: flex-start; row-gap: var(--space-8); min-height: var(--space-144); }
   }
 
+
+  /* Email sign-up, top right (2026-11-27). A frost panel on the margin: the line in mono capitals, then the field and the Join button, 44 tall. */
+  .signup { flex-direction: column; align-items: stretch; gap: var(--space-8); margin-left: auto; width: 23.0625rem; padding: var(--space-13); }
+  .signup-line { font-family: var(--font-mono); font-size: var(--t-label); line-height: var(--lh-mid); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); }
+  .signup-row { display: flex; gap: var(--space-8); }
+  .signup input[type="email"] { flex: 1 1 auto; min-width: 0; height: 2.75rem; padding: 0 var(--space-13); border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); color: var(--ink); font-family: var(--font-sans); font-size: 1rem; }
+  .signup input[type="email"]::placeholder { color: var(--dusk); }
+  .signup button { flex: none; height: 2.75rem; padding: 0 var(--space-21); border: 0; border-radius: var(--radius); background: var(--ink); color: var(--white); font-family: var(--font-mono); font-size: var(--t-label); letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; }
+  .signup button:hover, .signup button:focus-visible { background: var(--blue); }
+  .signup button[disabled] { opacity: 0.6; cursor: default; }
+  .signup-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .signup-note { font-family: var(--font-mono); font-size: var(--t-label); line-height: var(--lh-mid); letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey); }
+  .signup-note:empty { display: none; }
+  .signup-project { align-self: flex-start; display: inline-flex; align-items: center; gap: var(--space-5); min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--blue); font-family: var(--font-mono); font-size: var(--t-label); letter-spacing: 0.1em; text-transform: uppercase; text-underline-offset: 0.35em; cursor: pointer; }
+  .signup-project:hover, .signup-project:focus-visible { text-decoration-line: underline; }
+  /* Project inquiry: a white sheet from the right, 610 wide on desktop (the golden step under 987), the full screen on phones. */
+  .inquiry { position: fixed; inset: 0 0 0 auto; margin: 0; width: min(38.125rem, 100vw); max-width: 100vw; height: 100%; max-height: 100%; padding: 0; border: 0; background: var(--white); color: var(--ink); overflow-y: auto; }
+  .inquiry::backdrop { background: rgba(14, 14, 20, 0.55); }
+  .inquiry[open] { animation: inquiry-in 0.5s cubic-bezier(0.76, 0, 0.24, 1); }
+  @keyframes inquiry-in { from { transform: translateX(100%); } to { transform: none; } }
+  .inquiry-body, .inquiry-done { display: flex; flex-direction: column; gap: var(--space-21); padding: var(--space-89) var(--space-34) var(--space-55); }
+  @media (max-width: 719px) { .inquiry-body, .inquiry-done { padding: var(--space-89) var(--margin) var(--space-34); } }
+  .inquiry h2 { font-family: var(--font-display); font-weight: 900; font-size: var(--t-section); line-height: var(--lh-tight); letter-spacing: -0.06em; text-transform: uppercase; }
+  .inquiry-intro { font-size: var(--t-body); line-height: var(--lh-mid); color: var(--grey); max-width: var(--measure); }
+  .inquiry-close { position: absolute; top: var(--space-21); right: var(--space-21); width: 2.75rem; height: 2.75rem; border: 0; border-radius: var(--radius); background: var(--frost); color: var(--ink); font-size: 1.5rem; line-height: 1; cursor: pointer; }
+  .inquiry .field { display: flex; flex-direction: column; gap: var(--space-8); margin: 0; padding: 0; border: 0; min-width: 0; }
+  .inquiry label:not(.pill), .inquiry legend { font-family: var(--font-mono); font-size: var(--t-label); line-height: var(--lh-mid); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); padding: 0; }
+  .inquiry legend { margin-bottom: var(--space-8); }
+  .inquiry input[type="text"], .inquiry input[type="email"], .inquiry textarea { width: 100%; min-height: 2.75rem; padding: var(--space-8) var(--space-13); border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); color: var(--ink); font-family: var(--font-sans); font-size: 1rem; line-height: var(--lh-mid); }
+  .inquiry textarea { resize: vertical; }
+  .inquiry input::placeholder { color: var(--dusk); }
+  .pills { display: flex; flex-wrap: wrap; gap: var(--space-8); }
+  .pill { position: relative; cursor: pointer; }
+  .pill input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .pill span { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 var(--space-13); border: 1px solid var(--line); border-radius: var(--radius); font-size: 1rem; }
+  .pill input:checked + span { background: var(--ink); border-color: var(--ink); color: var(--white); }
+  .pill input:focus-visible + span { outline: 2px solid var(--blue); outline-offset: 2px; }
+  .inquiry-send { align-self: flex-start; display: inline-flex; align-items: center; gap: var(--space-8); min-height: 2.75rem; padding: 0 var(--space-21); border: 0; border-radius: var(--radius); background: var(--ink); color: var(--white); font-family: var(--font-mono); font-size: var(--t-label); letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; }
+  .inquiry-send:hover, .inquiry-send:focus-visible { background: var(--blue); }
+  .inquiry-send[disabled] { opacity: 0.6; cursor: default; }
+  .inquiry-done[hidden], .inquiry-form[hidden] { display: none; }
+  .inquiry-foot, .inquiry-note { font-family: var(--font-mono); font-size: var(--t-label); line-height: var(--lh-mid); letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey); }
+  .inquiry-note:empty { display: none; }
+  @media (prefers-reduced-motion: reduce) { .inquiry[open] { animation: none; } }
+  /* Below 960 the sign-up takes the row under the logo, where the tabs were, across the margins. */
+  @media (max-width: 959px) { .signup { order: 2; flex-basis: 100%; width: auto; margin: 0 var(--margin); } }
   /* 1. Hero: the first screen is a golden rectangle, 1440 x 890 on desktop and 390 x 631 on the phone, never taller than the screen. Full-bleed media, the headline on its bottom edge. */
   .hero { position: relative; height: min(61.8vw, 100vh); height: min(61.8vw, 100svh); min-height: 23.5625rem; }
   @media (max-width: 719px) { .hero { height: min(161.8vw, 100vh); height: min(161.8vw, 100svh); } }
@@ -430,7 +476,7 @@
   <div class="topbar-inner">
     <!-- Logo v2 loop on transparent (sources: Website-assets/Logos-Website-2026/Oblique/): HEVC with alpha for Safari, VP9 WebM with alpha for Chrome, Edge and Firefox. Silent, loops, paused under prefers-reduced-motion; the transparent PNG poster is the still. -->
     <a class="panel wordmark" href="#main"><video class="logo-loop" poster="media/oblique-logo-v2-poster.png" autoplay muted loop playsinline disablepictureinpicture aria-hidden="true" tabindex="-1"><source src="media/oblique-logo-v2-loop.mov" type='video/quicktime; codecs="hvc1"'><source src="media/oblique-logo-v2-loop.webm" type="video/webm"></video><span class="vh">Oblique, back to top</span></a>
-    <nav class="tabs" aria-label="Sections">
+    <nav class="tabs" aria-label="Sections" hidden>
       <ul>
         <li><a href="#home" aria-current="true">Home</a></li>
         <li><a href="#partnerships">Partnerships</a></li>
@@ -440,11 +486,25 @@
       </ul>
     </nav>
     <p class="panel clock-panel label"><span class="vh">Time in Los Angeles: </span><time id="clock"></time></p>
+    <!-- Email sign-up (2026-11-27): Formspree sends each sign-up to hello@oblique.so. Form mwlojpbb, made by Josie 2026-11-27. -->
+    <form class="panel signup" id="signup" action="https://formspree.io/f/mwlojpbb" method="POST">
+      <label class="signup-line" for="signup-email">Build your customers&rsquo; world with our team</label>
+      <div class="signup-row">
+        <input id="signup-email" type="email" name="email" placeholder="Email address" autocomplete="email" required>
+        <input class="signup-trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="_subject" value="New sign-up from oblique.so">
+        <input type="hidden" name="form" value="Email sign-up">
+        <button type="submit">Join</button>
+      </div>
+      <p class="signup-note" id="signup-note" role="status" aria-live="polite"></p>
+      <button class="signup-project" type="button" id="inquiry-open" aria-haspopup="dialog">Start a project <span aria-hidden="true">&#8599;</span></button>
+    </form>
   </div>
 </header>
 
 <main id="main" tabindex="-1">
 
+  <!-- Hero only (Josie, 2026-11-27): everything below the hero, the footer and the section tabs are hidden until they are finished. Remove hidden to bring one back. -->
   <!-- 1. Hero -->
   <section class="hero" id="home" aria-labelledby="hero-title">
     <!-- Drop in: media/lead.mp4, the hero reel. The video below plays it as a muted loop (paused under prefers-reduced-motion) and the PLAY label restarts it.
@@ -459,7 +519,7 @@
   </section>
 
   <!-- 2. Intro statement: ink, then grey. Partner names are folded in here. Text as Josie wrote it in the Figma frames (2026-10-23, revised in the golden grid copy 2026-10-26). The brand word and the grey sentence are in Oblique Second to None. -->
-  <section class="wrap intro" aria-label="About Oblique">
+  <section class="wrap intro" aria-label="About Oblique" hidden>
     <p class="big"><a class="brand-word serif" href="/">Oblique</a> is a brand incubator where late night dreams, create irl relationships with both digital and analog. Building everything from websites, brands, strategy, video and brand events for consumer brands and the agencies they hire. <span class="grey serif">Los Angeles, New York, Atlanta. Recent Partnerships with Profitmind, Neutrogena, and Quote&nbsp;On.</span></p>
     <!-- Headline move: where the headline lands. Hidden until the move. aria-hidden: screen readers read the h1 in the hero, which stays there, invisible. -->
     <p class="intro-head" aria-hidden="true"><span>World</span><span>building</span><span>for <span class="serif">brands</span></span></p>
@@ -468,7 +528,7 @@
   <!-- 3. Partnerships: every client and case study is a partnership. Three to five. Copy one <article class="partner"> to add more, and update its ids. Partner three is hidden (the frame shows two): remove hidden to show it.
        Each line ends on two words in Oblique Second to None, and the result figure's number is in it too (any word after the number stays in the sans). -->
 
-  <section class="wrap work" id="partnerships" aria-labelledby="work-title">
+  <section class="wrap work" id="partnerships" aria-labelledby="work-title" hidden>
     <div class="work-head">
       <h2 class="label" id="work-title">Partnerships</h2>
     </div>
@@ -525,7 +585,7 @@
   </section>
 
   <!-- 4. Approach: Koto's news grid, one card per practice. Shown since 2026-10-26, as the golden grid copy shows it. -->
-  <section class="wrap practices approach" id="approach" aria-labelledby="practices-title">
+  <section class="wrap practices approach" id="approach" aria-labelledby="practices-title" hidden>
     <div class="practices-head">
       <h2 class="label" id="practices-title">Approach</h2>
       <p class="label">Digital, content and experiential</p>
@@ -559,7 +619,7 @@
   </section>
 
   <!-- 5. IRL: events, pop-ups and installations. Copy one <article> to add more, and update its ids. Shown since 2026-10-26, as the golden grid copy shows it. -->
-  <section class="wrap practices irl" id="irl" aria-labelledby="irl-title">
+  <section class="wrap practices irl" id="irl" aria-labelledby="irl-title" hidden>
     <div class="practices-head">
       <h2 class="label" id="irl-title">IRL</h2>
       <p class="label">Events, pop-ups and installations</p>
@@ -590,7 +650,7 @@
   </section>
 
   <!-- 6. Contact. How we work and the studio bio are folded in as rows. -->
-  <section class="wrap contact" id="contact" aria-labelledby="contact-title">
+  <section class="wrap contact" id="contact" aria-labelledby="contact-title" hidden>
     <div class="contact-grid">
       <div class="contact-left">
         <hgroup class="big">
@@ -637,7 +697,54 @@
 
 </main>
 
-<footer class="footer">
+<!-- Project inquiry (2026-11-27): opens from "Start a project" in the sign-up panel. Same Formspree form as the sign-up (mwlojpbb), sent to hello@oblique.so; the "form" field tells the two apart.
+     Budget tiers from agency benchmarks, 2026-11-27: Made for the World's live contact form (madefortheworld.studio/contact-us, GBP 5-10k to 50-100k) and Pentagram's $100K+ start (orbix.studio, best rebranding agencies). -->
+<dialog class="inquiry" id="inquiry" aria-labelledby="inquiry-title">
+  <form class="inquiry-form" id="inquiry-form" action="https://formspree.io/f/mwlojpbb" method="POST">
+    <button class="inquiry-close" type="button" id="inquiry-close"><span aria-hidden="true">&times;</span><span class="vh">Close</span></button>
+    <div class="inquiry-body">
+      <h2 id="inquiry-title">Let&rsquo;s make <span class="serif">something.</span></h2>
+      <p class="inquiry-intro">Tell us a little about what you&rsquo;re building, where you&rsquo;re headed, and how we can help.</p>
+      <div class="field"><label for="iq-name">Name <span aria-hidden="true">*</span></label><input id="iq-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="iq-email">Email <span aria-hidden="true">*</span></label><input id="iq-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="iq-company">Company / Project name</label><input id="iq-company" name="company" type="text" autocomplete="organization"></div>
+      <fieldset class="field"><legend>What are you looking for?</legend>
+        <div class="pills">
+          <label class="pill"><input type="checkbox" name="looking_for" value="Brand identity and strategy"><span>Brand identity &amp; strategy</span></label>
+          <label class="pill"><input type="checkbox" name="looking_for" value="Motion design and animation"><span>Motion design &amp; animation</span></label>
+          <label class="pill"><input type="checkbox" name="looking_for" value="Website and digital experience"><span>Website &amp; digital experience</span></label>
+          <label class="pill"><input type="checkbox" name="looking_for" value="Full rebrand"><span>Full rebrand</span></label>
+          <label class="pill"><input type="checkbox" name="looking_for" value="Something else"><span>Something else</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="field"><legend>Estimated project budget</legend>
+        <div class="pills">
+          <label class="pill"><input type="radio" name="budget" value="$5,000 to $10,000"><span>$5,000&ndash;$10,000</span></label>
+          <label class="pill"><input type="radio" name="budget" value="$10,000 to $25,000"><span>$10,000&ndash;$25,000</span></label>
+          <label class="pill"><input type="radio" name="budget" value="$25,000 to $50,000"><span>$25,000&ndash;$50,000</span></label>
+          <label class="pill"><input type="radio" name="budget" value="$50,000 to $100,000"><span>$50,000&ndash;$100,000</span></label>
+          <label class="pill"><input type="radio" name="budget" value="$100,000+"><span>$100,000+</span></label>
+          <label class="pill"><input type="radio" name="budget" value="Still figuring it out"><span>Still figuring it out</span></label>
+        </div>
+      </fieldset>
+      <div class="field"><label for="iq-launch">Desired launch date</label><input id="iq-launch" name="launch_date" type="text" placeholder="For example, spring 2027"></div>
+      <div class="field"><label for="iq-about">Tell us about your project <span aria-hidden="true">*</span></label><textarea id="iq-about" name="message" rows="5" required></textarea></div>
+      <input class="signup-trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="_subject" value="New project inquiry from oblique.so">
+      <input type="hidden" name="form" value="Project inquiry">
+      <button class="inquiry-send" type="submit">Start a conversation <span aria-hidden="true">&#8599;</span></button>
+      <p class="inquiry-foot">Good work starts with a conversation. No commitment necessary.</p>
+      <p class="inquiry-note" id="inquiry-note" role="status" aria-live="polite"></p>
+    </div>
+  </form>
+  <div class="inquiry-done" id="inquiry-done" hidden tabindex="-1">
+    <h2>Thank <span class="serif">you.</span></h2>
+    <p class="inquiry-intro">Your project is with us. We&rsquo;ll write back to you soon.</p>
+    <button class="inquiry-send" type="button" id="inquiry-done-close">Close</button>
+  </div>
+</dialog>
+
+<footer class="footer" hidden>
   <div class="clients" aria-label="Past clients">
     <div class="clients-track">
       <span class="client" role="img" aria-label="Estée Lauder" style="--ar:1.99;--m:url(media/clients/estee-lauder.svg)"></span>
@@ -898,7 +1005,7 @@
     var h1 = document.querySelector('.hero h1');
     var head = document.querySelector('.intro-head');
     var copy = document.querySelector('.intro p.big');
-    if (!hero || !heroText || !intro || !h1 || !head || !copy) return;
+    if (!hero || !heroText || !intro || !h1 || !head || !copy || intro.hidden) return;
     var wide = function () { return window.matchMedia('(min-width: 960px)').matches; };
     var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var ctx = document.createElement('canvas').getContext('2d');
@@ -1059,6 +1166,51 @@
       });
       var wait = Math.max(0, DELAY - performance.now());
       setTimeout(move, wait);
+    });
+  })();
+</script>
+<script>
+  /* Email sign-up (2026-11-27): sends to Formspree without leaving the page, and says so in the note. */
+  (function () {
+    var form = document.getElementById('signup');
+    if (!form || !window.fetch) return;
+    var note = document.getElementById('signup-note');
+    var btn = form.querySelector('button');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      btn.disabled = true; note.textContent = 'Sending';
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+        .then(function (r) {
+          if (!r.ok) throw new Error(r.status);
+          form.reset(); note.textContent = 'Thank you. We will be in touch.';
+        })
+        .catch(function () { note.textContent = 'That did not send. Write to hello@oblique.so'; })
+        .then(function () { btn.disabled = false; });
+    });
+  })();
+</script>
+<script>
+  /* Project inquiry (2026-11-27): opens as a modal sheet, sends to Formspree without leaving the page, then thanks. The ticked services go as one line. */
+  (function () {
+    var dlg = document.getElementById('inquiry'), open = document.getElementById('inquiry-open');
+    if (!dlg || !open || !dlg.showModal) { if (open) open.hidden = true; return; }
+    var form = document.getElementById('inquiry-form'), note = document.getElementById('inquiry-note'), done = document.getElementById('inquiry-done');
+    var send = form.querySelector('.inquiry-send');
+    var shut = function () { dlg.close(); };
+    open.addEventListener('click', function () { form.hidden = false; done.hidden = true; note.textContent = ''; dlg.showModal(); });
+    document.getElementById('inquiry-close').addEventListener('click', shut);
+    document.getElementById('inquiry-done-close').addEventListener('click', shut);
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) shut(); });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var data = new FormData(form);
+      var picks = data.getAll('looking_for'); data.delete('looking_for');
+      if (picks.length) data.append('looking_for', picks.join(', '));
+      send.disabled = true; note.textContent = 'Sending';
+      fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); form.hidden = true; done.hidden = false; done.focus(); })
+        .catch(function () { note.textContent = 'That did not send. Write to hello@oblique.so'; })
+        .then(function () { send.disabled = false; });
     });
   })();
 </script>
