@@ -194,13 +194,13 @@
   .signup input[type="email"] { flex: 1 1 auto; min-width: 0; height: 2.75rem; padding: 0 var(--space-13); border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); color: var(--ink); font-family: var(--font-sans); font-size: 1rem; }
   .signup input[type="email"]::placeholder { color: var(--dusk); }
   .signup button { flex: none; height: 2.75rem; padding: 0 var(--space-21); border: 0; border-radius: var(--radius); background: var(--ink); color: var(--white); font-family: var(--font-mono); font-size: var(--t-label); letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; }
-  .signup button:hover, .signup button:focus-visible { background: var(--blue); }
+  /* Button states (Josie, 2026-11-27: "use an outline if you want to establish button states"): the fill stays, a square ink outline 2 out marks hover; keyboard focus keeps the blue outline. */
+  .signup button:hover, .signup-project:hover, .inquiry-send:hover, .inquiry-close:hover, .play-btn:hover, .pill:hover, .pill span:hover { outline: 2px solid var(--ink); outline-offset: 2px; }
   .signup button[disabled] { opacity: 0.6; cursor: default; }
   .signup-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
   .signup-note { font-family: var(--font-mono); font-size: var(--t-label); line-height: var(--lh-mid); letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey); }
   .signup-note:empty { display: none; }
   .signup-project { align-self: flex-start; display: inline-flex; align-items: center; gap: var(--space-5); min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--blue); font-family: var(--font-mono); font-size: var(--t-label); letter-spacing: 0.1em; text-transform: uppercase; text-underline-offset: 0.35em; cursor: pointer; }
-  .signup-project:hover, .signup-project:focus-visible { text-decoration-line: underline; }
   /* Project inquiry: a white sheet from the right, 610 wide on desktop (the golden step under 987), the full screen on phones. */
   .inquiry { position: fixed; inset: 0 0 0 auto; margin: 0; width: min(38.125rem, 100vw); max-width: 100vw; height: 100%; max-height: 100%; padding: 0; border: 0; background: var(--white); color: var(--ink); overflow-y: auto; }
   .inquiry::backdrop { background: rgba(14, 14, 20, 0.55); }
@@ -224,7 +224,6 @@
   .pill input:checked + span { background: var(--ink); border-color: var(--ink); color: var(--white); }
   .pill input:focus-visible + span { outline: 2px solid var(--blue); outline-offset: 2px; }
   .inquiry-send { align-self: flex-start; display: inline-flex; align-items: center; gap: var(--space-8); min-height: 2.75rem; padding: 0 var(--space-21); border: 0; border-radius: var(--radius); background: var(--ink); color: var(--white); font-family: var(--font-mono); font-size: var(--t-label); letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; }
-  .inquiry-send:hover, .inquiry-send:focus-visible { background: var(--blue); }
   .inquiry-send[disabled] { opacity: 0.6; cursor: default; }
   .inquiry-done[hidden], .inquiry-form[hidden] { display: none; }
   .inquiry-foot, .inquiry-note { font-family: var(--font-mono); font-size: var(--t-label); line-height: var(--lh-mid); letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey); }
@@ -317,7 +316,6 @@
   /* The name's highlight is 1.2 em tall, as the frames draw it (56.4 at 47), and overhangs the 1.0 line without moving it. */
   .partner-name .hl, .partner-name .ph { display: inline-block; padding: 0.1em 0.18em; margin-block: -0.1em; }
   .pill { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 var(--space-21); background: var(--line); border-radius: 0; color: var(--ink); font-size: var(--t-body); font-weight: 500; line-height: var(--lh-tight); text-decoration: none; transition: background-color 200ms ease; }
-  .pill:hover { background: #CDCDC6; color: var(--ink); }
   .partner-media { grid-area: media; margin-top: var(--space-13); }
   /* Partner video 1.618:1 at every width (golden grid copy, 2026-10-26): 837 x 517.29 on desktop. */
   .slot-video { aspect-ratio: 1.618 / 1; }
