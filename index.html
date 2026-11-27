@@ -78,10 +78,10 @@
     /* Phones: margin 21, gutter 13, one column of 348 at 390. From 720 px: margin 34, gutter 21; from 960 px the side column (514) and the content column (837) split the inner width 0.382 to 0.618. */
     --margin: var(--space-21);
     --gap: var(--space-13);
-    /* Corners: 3 for highlights and chips, 5 for panels and buttons, 8 for media, full for pills. */
-    --radius-hl: 3px;
-    --radius: 5px;
-    --radius-media: 8px;
+    /* Corners: square everywhere (Josie, 2026-11-27: "no rounded edges for oblique ever"). The tokens stay so every rule follows them. */
+    --radius-hl: 0;
+    --radius: 0;
+    --radius-media: 0;
     /* Running text stops at 517, 0.618 of the content column: a width from phi, off the spacing run (logged in the Golden notes). */
     --measure: 32.3125rem;
   }
@@ -118,7 +118,7 @@
   .brand-word { color: inherit; text-decoration: none; }
   .brand-word:hover, .brand-word:focus-visible { text-decoration-line: underline; }
   /* Focus ring 2.618, the stroke run's step above 1.618 (Chrome draws it 2 px wide on standard screens). */
-  :focus-visible { outline: 2.618px solid var(--blue); outline-offset: 3px; border-radius: 2px; }
+  :focus-visible { outline: 2.618px solid var(--blue); outline-offset: 3px; border-radius: 0; }
   main:focus { outline: none; }
   .vh { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .skip { position: absolute; left: var(--margin); top: -5.5625rem; z-index: 100; padding: var(--space-8) var(--space-13); background: var(--ink); color: var(--white); border-radius: var(--radius); font-size: var(--t-body); text-decoration: none; }
@@ -316,7 +316,7 @@
   .partner-name { font-family: var(--font-cond); font-weight: 900; font-size: var(--t-section); line-height: var(--lh-tight); letter-spacing: -0.08em; text-transform: uppercase; color: var(--ink); }
   /* The name's highlight is 1.2 em tall, as the frames draw it (56.4 at 47), and overhangs the 1.0 line without moving it. */
   .partner-name .hl, .partner-name .ph { display: inline-block; padding: 0.1em 0.18em; margin-block: -0.1em; }
-  .pill { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 var(--space-21); background: var(--line); border-radius: 999px; color: var(--ink); font-size: var(--t-body); font-weight: 500; line-height: var(--lh-tight); text-decoration: none; transition: background-color 200ms ease; }
+  .pill { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 var(--space-21); background: var(--line); border-radius: 0; color: var(--ink); font-size: var(--t-body); font-weight: 500; line-height: var(--lh-tight); text-decoration: none; transition: background-color 200ms ease; }
   .pill:hover { background: #CDCDC6; color: var(--ink); }
   .partner-media { grid-area: media; margin-top: var(--space-13); }
   /* Partner video 1.618:1 at every width (golden grid copy, 2026-10-26): 837 x 517.29 on desktop. */
@@ -326,7 +326,7 @@
   .partner-stat { grid-area: stat; margin-top: var(--space-21); }
   .stat-figure { display: flex; align-items: center; gap: var(--space-8); font-family: var(--font-cond); font-weight: 700; font-size: var(--t-section); line-height: var(--lh-tight); letter-spacing: -0.01em; color: var(--ink); }
   /* Plus badge: a dark pill with a white cross, 1.618 to 1 at its figure's size, its cross 0.5 by 0.081 of its height (departures the Golden notes log). */
-  .plus { position: relative; flex: 0 0 auto; width: 1.618em; height: 1em; background: var(--ink); border-radius: 999px; }
+  .plus { position: relative; flex: 0 0 auto; width: 1.618em; height: 1em; background: var(--ink); border-radius: 0; }
   .plus::before, .plus::after { content: ""; position: absolute; left: 50%; top: 50%; width: 0.5em; height: 0.081em; background: var(--white); transform: translate(-50%, -50%); }
   .plus::after { transform: translate(-50%, -50%) rotate(90deg); }
   /* As a flex item the figure's highlight would sit flush with its 1.0 line; the frames draw it 1.2 em tall, so it overhangs 0.1 em each way without moving anything. */
