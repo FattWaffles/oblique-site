@@ -193,7 +193,6 @@
   .signup input[type="email"] { flex: 1 1 auto; min-width: 0; height: 2.75rem; padding: 0 var(--space-13); border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); color: var(--ink); font-family: var(--font-sans); font-size: 1rem; }
   .signup input[type="email"]::placeholder { color: var(--dusk); }
   .signup button { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-8); height: 2.75rem; padding: 0 var(--space-21); border: 0; border-radius: var(--radius); background: var(--ink); color: var(--white); font-family: var(--font-mono); font-size: var(--t-label); letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; cursor: pointer; }
-  .signup .contact-btn { align-self: flex-start; }
   /* Button states (Josie, 2026-11-27: "use an outline if you want to establish button states"): the fill stays, a square ink outline 2 out marks hover; keyboard focus keeps the blue outline. */
   .signup button:hover, .inquiry-send:hover, .inquiry-close:hover, .play-btn:hover, .pill:hover, .pill span:hover { outline: 2px solid var(--ink); outline-offset: 2px; }
   .signup button[disabled] { opacity: 0.6; cursor: default; }
@@ -491,18 +490,18 @@
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <!-- Email sign-up (2026-11-27): Formspree sends each sign-up to hello@oblique.so without leaving the page. Form mwlojpbb, made by Josie 2026-11-27. -->
+    <!-- Email and Contact us (2026-11-27, Josie: "keep their email even after they dont fill in the form and add them to a mailing list"): Contact us first sends the email
+         to Formspree form mwlojpbb (to hello@oblique.so, marked "Mailing list"), then opens the inquiry sheet with the email filled in. Nothing leaves the page. -->
     <form class="panel signup" id="signup" action="https://formspree.io/f/mwlojpbb" method="POST">
-      <label class="signup-line" for="signup-email">Build your customers&rsquo; world with our team</label>
+      <label class="signup-line" for="signup-email">Build your world with our team</label>
       <div class="signup-row">
         <input id="signup-email" type="email" name="email" placeholder="Email" autocomplete="email" required>
         <input class="signup-trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <input type="hidden" name="_subject" value="New sign-up from oblique.so">
-        <input type="hidden" name="form" value="Email sign-up">
-        <button type="submit">Join</button>
+        <input type="hidden" name="_subject" value="Mailing list: new email from oblique.so">
+        <input type="hidden" name="form" value="Mailing list">
+        <button class="contact-btn" type="submit" id="inquiry-open" aria-haspopup="dialog">Contact us</button>
       </div>
       <p class="signup-note" id="signup-note" role="status" aria-live="polite"></p>
-      <button class="contact-btn" type="button" id="inquiry-open" aria-haspopup="dialog">Contact us <span aria-hidden="true">&#8599;</span></button>
     </form>
   </div>
 </header>
@@ -1163,34 +1162,38 @@
     set();
     if (window.ResizeObserver) new ResizeObserver(set).observe(bar); else window.addEventListener('resize', set);
   })();
-  /* Email sign-up (2026-11-27): sends to Formspree without leaving the page, and says so in the note. */
+  /* Email, then Contact us (2026-11-27): the email goes to Formspree as a mailing-list entry the moment Contact us is pressed, so it is kept even if the
+     inquiry is never sent; then the inquiry sheet opens with the email filled in. Without the sheet, the note thanks them instead. */
   (function () {
     var form = document.getElementById('signup');
     if (!form || !window.fetch) return;
     var note = document.getElementById('signup-note');
-    var btn = form.querySelector('button[type="submit"]');
+    var email = document.getElementById('signup-email');
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      btn.disabled = true; note.textContent = 'Sending';
+      var value = email.value;
       fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
-        .then(function (r) {
-          if (!r.ok) throw new Error(r.status);
-          form.reset(); note.textContent = 'Thank you. We will be in touch.';
-        })
-        .catch(function () { note.textContent = 'That did not send. Write to hello@oblique.so'; })
-        .then(function () { btn.disabled = false; });
+        .then(function (r) { if (!r.ok) throw new Error(r.status); })
+        .catch(function () { note.textContent = 'That did not send. Write to hello@oblique.so'; });
+      if (window.obliqueInquiry) window.obliqueInquiry(value);
+      else note.textContent = 'Thank you. We will be in touch.';
     });
   })();
 </script>
 <script>
   /* Project inquiry (2026-11-27): opens as a modal sheet, sends to Formspree without leaving the page, then thanks. The ticked services go as one line. */
   (function () {
-    var dlg = document.getElementById('inquiry'), open = document.getElementById('inquiry-open');
-    if (!dlg || !open || !dlg.showModal) { if (open) open.hidden = true; return; }
+    var dlg = document.getElementById('inquiry');
+    if (!dlg || !dlg.showModal) return;
     var form = document.getElementById('inquiry-form'), note = document.getElementById('inquiry-note'), done = document.getElementById('inquiry-done');
     var send = form.querySelector('.inquiry-send');
     var shut = function () { dlg.close(); };
-    open.addEventListener('click', function () { form.hidden = false; done.hidden = true; note.textContent = ''; dlg.showModal(); });
+    /* Opened by Contact us in the top bar, with the email it just kept. */
+    window.obliqueInquiry = function (email) {
+      form.hidden = false; done.hidden = true; note.textContent = '';
+      var field = document.getElementById('iq-email'); if (email && field && !field.value) field.value = email;
+      dlg.showModal();
+    };
     document.getElementById('inquiry-close').addEventListener('click', shut);
     document.getElementById('inquiry-done-close').addEventListener('click', shut);
     dlg.addEventListener('click', function (e) { if (e.target === dlg) shut(); });
