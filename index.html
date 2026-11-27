@@ -230,10 +230,10 @@
   .inquiry-foot, .inquiry-note { font-family: var(--font-mono); font-size: var(--t-label); line-height: var(--lh-mid); letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey); }
   .inquiry-note:empty { display: none; }
   @media (prefers-reduced-motion: reduce) { .inquiry[open] { animation: none; } }
-  /* Below 960 the sign-up takes the row under the logo, where the tabs were, across the margins. */
-  /* Below 960 (2026-11-27, Josie): the sign-up stays top right, in the logo row; the line wraps when it runs out of room. Phones give it the rest of the row. */
+  /* Tablets, 720 to 959 (2026-11-27, Josie): the sign-up stays top right, in the logo row; the line wraps when it runs out of room.
+     Phones, under 720 (2026-11-27, Josie: "stack the logo on top and then the inquiry below"): the logo alone on the top row, the sign-up full width on the row under it, across the margins. */
   @media (max-width: 959px) { .signup { order: 1; margin: 0 var(--margin) 0 var(--space-13); } .clock-panel { margin-right: 0; } }
-  @media (max-width: 719px) { .signup { flex: 1 1 0; min-width: 0; width: auto; padding: var(--space-8); gap: var(--space-5); } .signup button { padding: 0 var(--space-13); } .signup-project { min-height: 2.125rem; } }
+  @media (max-width: 719px) { .signup { order: 2; flex: 0 0 calc(100% - 2 * var(--margin)); min-width: 0; width: auto; margin: 0 var(--margin); padding: var(--space-8); gap: var(--space-5); } .signup button { padding: 0 var(--space-13); } .signup-project { min-height: 2.125rem; } }
   /* 1. Hero: the first screen is a golden rectangle, 1440 x 890 on desktop and 390 x 631 on the phone, never taller than the screen. Full-bleed media, the headline on its bottom edge. */
   .hero { position: relative; height: min(61.8vw, 100vh); height: min(61.8vw, 100svh); min-height: 23.5625rem; }
   @media (max-width: 719px) { .hero { height: min(161.8vw, 100vh); height: min(161.8vw, 100svh); } }
