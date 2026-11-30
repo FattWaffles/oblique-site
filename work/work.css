@@ -148,6 +148,7 @@ figure.media-fig > figcaption { padding-top: var(--space-8); }
 .tile { padding: var(--space-21) 0; border-top: 1px solid var(--line); }
 .tile-figure { font-weight: 700; font-size: var(--t-section); line-height: var(--lh-tight); letter-spacing: -0.02em; color: var(--ink); }
 .tile-label { margin-top: var(--space-8); max-width: 22rem; }
+.tile-tag { margin-top: var(--space-8); display: inline-block; padding: 2px 6px; border: 1px solid var(--ink); color: var(--ink); }
 @media (min-width: 720px) { .proof { grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); } }
 
 /* The ask: a frost panel with the email field and a direct address. */
