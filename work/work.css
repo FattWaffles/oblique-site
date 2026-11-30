@@ -113,6 +113,23 @@ figure.media-fig > figcaption { padding-top: var(--space-8); }
   .chapter-label { padding-top: 0.5rem; }
 }
 
+/* Parts of the case study map (2026-11-30): a numbered rule opens each part. */
+.part { display: flex; align-items: baseline; gap: var(--space-21); margin-top: var(--space-144); padding-bottom: var(--space-13); border-bottom: 2px solid var(--ink); }
+.part-n { color: var(--dusk); }
+.part-name { font-weight: 900; font-size: var(--t-section); line-height: var(--lh-tight); letter-spacing: -0.04em; color: var(--ink); }
+.part + .chapter, .part + .gallery { padding-top: var(--space-55); }
+@media (min-width: 960px) { .part + .chapter, .part + .gallery { padding-top: var(--space-89); } }
+
+/* Mood statement: one large line under the hero. */
+.statement { padding-top: var(--space-144); }
+.statement-text { font-weight: 900; font-size: clamp(2.5rem, 8vw, 7rem); line-height: 0.95; letter-spacing: -0.05em; color: var(--ink); max-width: 14ch; }
+
+/* Palette swatches: square chips with name and value. */
+.palette { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-21) var(--gap); }
+.swatch .chip { display: block; aspect-ratio: 1 / 1; border: 1px solid var(--line); margin-bottom: var(--space-8); }
+.swatch .hex { color: var(--dusk); }
+@media (min-width: 720px) { .palette { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
 /* Decisions: numbered cards, two across from 720, three from 1200. */
 .decisions { display: grid; gap: var(--space-21) var(--gap); margin-top: var(--space-34); }
 .decision { padding-top: var(--space-13); border-top: 2px solid var(--ink); }
