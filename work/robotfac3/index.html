@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RobotFac3 browser concept study | Oblique</title>
+<meta name="description" content="RobotFac3, a hackathon concept led by Josie Rigali: a working browser prototype for people and AI agents with wallet-safe names, leak and prompt-injection guards and agent approvals.">
+<link rel="canonical" href="https://oblique.so/work/robotfac3/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Oblique">
+<meta property="og:title" content="RobotFac3 browser concept study | Oblique">
+<meta property="og:description" content="RobotFac3, a hackathon concept led by Josie Rigali: a working browser prototype for people and AI agents with wallet-safe names, leak and prompt-injection guards and agent approvals.">
+<meta property="og:url" content="https://oblique.so/work/robotfac3/">
+<meta property="og:image" content="https://oblique.so/media/work/robotfac3/01-hero-robotfac3-browser-home.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;900&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="/work/work.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="panel wordmark" href="/"><video class="logo-loop" poster="/media/oblique-logo-v2-poster.png" autoplay muted loop playsinline disablepictureinpicture aria-hidden="true" tabindex="-1"><source src="/media/oblique-logo-v2-loop.mov" type='video/quicktime; codecs="hvc1"'><source src="/media/oblique-logo-v2-loop.webm" type="video/webm"></video><span class="vh">Oblique, home</span></a>
+    <nav class="tabs" aria-label="Site"><ul><li><a href="/work/">Work</a></li></ul></nav>
+    <form class="panel signup" action="https://formspree.io/f/mwlojpbb" method="POST" data-send>
+      <label class="vh" for="signup-email">Email</label>
+      <div class="signup-row">
+        <input id="signup-email" type="email" name="email" placeholder="Email" autocomplete="email" required>
+        <input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="_subject" value="Mailing list: new email from oblique.so (RobotFac3 case study)">
+        <input type="hidden" name="form" value="Mailing list">
+        <button class="btn" type="submit">Contact us</button>
+      </div>
+      <p class="note" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="wrap cs-hero" aria-labelledby="cs-title">
+  <p class="label crumbs"><a href="/work/">Work</a><span class="kind">Concept study</span><span>2026</span><span>Web3 and AI agents</span></p>
+  <div class="cs-head">
+    <h1 class="cs-title" id="cs-title">RobotFac3</h1>
+    <p class="big cs-line">A browser for people and their AI agents, with <span class="serif">the same guardrails for both</span>.</p>
+  </div>
+  <div class="lead-media"><figure class="media"><img src="/media/work/robotfac3/01-hero-robotfac3-browser-home.jpg" alt="RobotFac3 browser home: dotted wordmark, A browser for agents and humans alike, a search bar, app tiles and the Agents panel" width="1440" height="900" fetchpriority="high"></figure></div>
+  <dl class="facts"><div class="fact"><dt class="label">Role</dt><dd>Project lead, design and build</dd></div><div class="fact"><dt class="label">Event</dt><dd>Colosseum World's Fair hackathon</dd></div><div class="fact"><dt class="label">Dates</dt><dd>September to October 2026</dd></div><div class="fact"><dt class="label">Status</dt><dd>Working prototype</dd></div></dl>
+</section>
+<section class="wrap chapter" aria-labelledby="ch-0"><h2 class="label chapter-label" id="ch-0">The idea</h2><div class="chapter-body"><p class="big">You browse. Your agent browses. Same browser, same guardrails.</p><p>RobotFac3 is a hybrid browser for the web, Web3 and AI agents, with security as the shared base. For the hackathon, Josie scoped the Web3 layer on Solana: she framed the product, wrote the build and submission outlines, designed the browser and the agent dashboard, and built the prototype with a security teammate reviewing each step.</p></div></section>
+<div class="wrap gallery"><figure class="media-fig"><div class="media"><img src="/media/work/robotfac3/02-robotfac3-agent-dashboard-concept.jpg" alt="Concept: the browser beside an Agents panel with Scout, Trader, Researcher and Security, each with a task, risk level and controls" width="1572" height="1001" loading="lazy" decoding="async"></div><figcaption class="label">The agent dashboard concept.</figcaption></figure></div>
+<section class="wrap chapter" aria-labelledby="ch-2"><h2 class="label chapter-label" id="ch-2">Design decisions</h2><div class="chapter-body"><p class="big">Every risky moment gets a visible stop.</p><div class="decisions"><article class="decision"><p class="label">01</p><h3>The wallet holds the keys</h3><p>RobotFac3 connects to the user's own wallet, which signs every transaction. The browser stores no keys.</p></article><article class="decision"><p class="label">02</p><h3>Catch the poisoned page</h3><p>Pages with hidden text aimed at AI agents are flagged before an agent reads them.</p></article><article class="decision"><p class="label">03</p><h3>Agents ask first</h3><p>Each agent works inside a spend cap, with approval cards, pause, stop and revoke.</p></article><article class="decision"><p class="label">04</p><h3>Check before you paste</h3><p>A leak check on the address bar stops private data from being sent by mistake.</p></article></div></div></section>
+<div class="wrap gallery two"><figure class="media-fig"><div class="media"><img src="/media/work/robotfac3/03-robotfac3-poisoned-page-injection-guard.jpg" alt="A fake airdrop page flagged for hidden text aimed at AI agents" width="1440" height="900" loading="lazy" decoding="async"></div><figcaption class="label">The prompt-injection guard on a test page.</figcaption></figure><figure class="media-fig"><div class="media"><img src="/media/work/robotfac3/05-robotfac3-multichain-networks.jpg" alt="Every Colosseum track chain, read live: block heights for seven chains" width="1440" height="900" loading="lazy" decoding="async"></div><figcaption class="label">Live reads from seven chains.</figcaption></figure></div>
+<section class="wrap chapter" aria-labelledby="ch-4"><h2 class="label chapter-label" id="ch-4">Build</h2><div class="chapter-body"><p class="big">A working prototype with no outside dependencies, tested by attack.</p><p>An adversarial review sent seven attackers at the build. Confirmed findings were fixed with regression tests. The prototype runs as a web app and a desktop app, with on-device search of Web3 projects. The agent is scripted for the demo, and the savings circle is a mock.</p><div class="proof"><div class="tile"><p class="tile-figure">35</p><p class="tile-label">Security findings confirmed and fixed</p></div><div class="tile"><p class="tile-figure">7</p><p class="tile-label">Chains read live</p></div><div class="tile"><p class="tile-figure">1,940</p><p class="tile-label">Web3 projects in on-device search</p></div></div></div></section>
+<div class="wrap gallery two"><figure class="media-fig"><div class="media"><img src="/media/work/robotfac3/06-robotfac3-v0-prototype-sep-18.jpg" alt="First prototype, 18 September: You browse. Your agent browses. Same browser. Same guardrails. with try-it cards and a security core panel" width="1600" height="1400" loading="lazy" decoding="async"></div><figcaption class="label">The first prototype, 18 September 2026.</figcaption></figure><figure class="media-fig"><div class="media"><img src="/media/work/robotfac3/04-robotfac3-susu-circle-mock.jpg" alt="Susu circle mock: a rotating savings circle with join and start controls" width="1440" height="900" loading="lazy" decoding="async"></div><figcaption class="label">A savings circle mock.</figcaption></figure></div>
+<section class="ask" aria-labelledby="ask-title">
+  <div class="ask-inner">
+    <h2 id="ask-title">Designing for AI agents?</h2>
+    <div>
+      <p>We design and prototype products where trust is the feature. Tell us what you are building.</p>
+      <form class="inquiry" action="https://formspree.io/f/mwlojpbb" method="POST" data-send style="margin-top: var(--space-21)">
+        <label class="label" for="ask-email">Your email</label>
+        <div class="inquiry-row">
+          <input id="ask-email" type="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+          <input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="_subject" value="Project inquiry from the RobotFac3 case study">
+          <input type="hidden" name="form" value="Case study inquiry: RobotFac3">
+          <button class="btn" type="submit">Start a project</button>
+        </div>
+        <p class="note" role="status" aria-live="polite"></p>
+      </form>
+      <p class="label" style="margin-top: var(--space-13)">Or write to <a href="mailto:hello@oblique.so?subject=RobotFac3%20case%20study">hello@oblique.so</a></p>
+    </div>
+  </div>
+</section>
+<nav class="wrap" aria-label="More work">
+  <a class="next" href="/work/neutrogena/"><span class="label">Next project</span><span class="next-name">Neutrogena</span></a>
+</nav>
+</main>
+<footer class="footer">
+  <div class="footer-inner label">
+    <p>© 2026 Oblique</p>
+    <p><a href="/work/">Work</a> &nbsp; <a href="mailto:hello@oblique.so">hello@oblique.so</a></p>
+  </div>
+</footer>
+<script src="/work/work.js" defer></script>
+</body>
+</html>

@@ -295,6 +295,9 @@
   .partner-media { grid-area: media; margin-top: var(--space-13); }
   /* Partner video 1.618:1 at every width (golden grid copy, 2026-10-26): 837 x 517.29 on desktop. */
   .slot-video { aspect-ratio: 1.618 / 1; }
+  /* Partner images (2026-11-30): the case study lead image at 1.618:1, linked to its page. */
+  .partner-media { display: block; }
+  .partner-img { display: block; width: 100%; aspect-ratio: 1.618 / 1; object-fit: cover; background: var(--frost); }
   /* The line is bare text, its last two words in Oblique Second to None. */
   .partner-line { grid-area: line; margin-top: var(--space-21); }
   .partner-stat { grid-area: stat; margin-top: var(--space-21); }
@@ -507,63 +510,54 @@
     <p class="intro-head" aria-hidden="true"><span>World</span><span>building</span><span>for <span class="serif">brands</span></span></p>
   </section>
 
-  <!-- 3. Partnerships: every client and case study is a partnership. Three to five. Copy one <article class="partner"> to add more, and update its ids. Partner three is hidden (the frame shows two): remove hidden to show it.
+  <!-- 3. Partnerships: every client and case study is a partnership. Three to five. Copy one <article class="partner"> to add more, and update its ids. Shown since 2026-11-30 with three cleared partners (Neutrogena, robin*, FoodKick); each links to its case study in /work/, and its figure is a counted deliverable, never a result claim.
        Each line ends on two words in Oblique Second to None, and the result figure's number is in it too (any word after the number stays in the sans). -->
 
-  <section class="wrap work" id="partnerships" aria-labelledby="work-title" hidden>
+  <section class="wrap work" id="partnerships" aria-labelledby="work-title">
     <div class="work-head">
       <h2 class="label" id="work-title">Partnerships</h2>
     </div>
 
     <article class="partner" id="project-1" aria-labelledby="project-1-name">
       <div class="partner-top">
-        <h3 class="partner-name" id="project-1-name"><span class="hl">PROFITMIND</span></h3>
-        <a class="pill" href="#" data-todo="case study page URL">More<span class="vh"> about Profitmind</span></a>
+        <h3 class="partner-name" id="project-1-name"><span class="hl">NEUTROGENA</span></h3>
+        <a class="pill" href="/work/neutrogena/">More<span class="vh"> about NEUTROGENA</span></a>
       </div>
-      <div class="partner-media">
-        <!-- Drop in: media/project-1.mp4, 1.618:1 promo video (muted, loop, playsinline, poster media/project-1.jpg, a visible pause button, paused under prefers-reduced-motion). -->
-        <div class="slot slot-video" role="img" aria-label="Profitmind promo video, [what it shows]"><span>[Promo video, 1.618:1]</span></div>
-      </div>
-      <p class="partner-line big"><span class="ph bare" data-todo="one sentence on what the partnership achieved">[One sentence on what the <span class="serif">partnership achieved</span>]</span></p>
+      <a class="partner-media" href="/work/neutrogena/" tabindex="-1" aria-hidden="true"><img class="partner-img" src="/media/work/neutrogena/01-hero-homepage-after-2023-12.jpg" alt="" loading="lazy" decoding="async"></a>
+      <p class="partner-line big">One accessible style for Neutrogena.com, from the homepage to email, with a spec <span class="serif">developers could build from</span>.</p>
       <div class="partner-stat">
-        <p class="stat-figure"><span class="plus" aria-hidden="true"></span><span class="ph serif" data-todo="result figure, with a real source and the partner's permission">[Result figure]</span></p>
-        <p class="stat-label"><span class="ph" data-todo="what the figure measures">[What the figure measures]</span></p>
+        <p class="stat-figure"><span class="serif">184</span></p>
+        <p class="stat-label">Pages of spec and redlines handed to development</p>
       </div>
     </article>
 
     <article class="partner" id="project-2" aria-labelledby="project-2-name">
       <div class="partner-top">
-        <h3 class="partner-name" id="project-2-name"><span class="ph" data-todo="partner name, with permission">[Partner two]</span></h3>
-        <a class="pill" href="#" data-todo="case study page URL">More<span class="vh"> about [Partner two]</span></a>
+        <h3 class="partner-name" id="project-2-name"><span class="hl">ROBIN*</span></h3>
+        <a class="pill" href="/work/robin/">More<span class="vh"> about ROBIN*</span></a>
       </div>
-      <div class="partner-media">
-        <!-- Drop in: media/project-2.mp4, 1.618:1 promo video (muted, loop, playsinline, poster media/project-2.jpg, a visible pause button, paused under prefers-reduced-motion). -->
-        <div class="slot slot-video" role="img" aria-label="[Partner two] promo video, [what it shows]"><span>[Promo video, 1.618:1]</span></div>
-      </div>
-      <p class="partner-line big"><span class="ph bare" data-todo="one sentence on what the partnership achieved">[One sentence on what the <span class="serif">partnership achieved</span>]</span></p>
+      <a class="partner-media" href="/work/robin/" tabindex="-1" aria-hidden="true"><img class="partner-img" src="/media/work/robin/01-hero-robin-v5-perps-and-friends-screens.jpg" alt="" loading="lazy" decoding="async"></a>
+      <p class="partner-line big">A trading app inside Telegram, redesigned around the chat where people <span class="serif">already talk trades</span>.</p>
       <div class="partner-stat">
-        <p class="stat-figure"><span class="plus" aria-hidden="true"></span><span class="ph serif" data-todo="result figure, with a real source and the partner's permission">[Result figure]</span></p>
-        <p class="stat-label"><span class="ph" data-todo="what the figure measures">[What the figure measures]</span></p>
+        <p class="stat-figure"><span class="serif">888</span></p>
+        <p class="stat-label">Design tokens named for web, iOS and Android</p>
       </div>
     </article>
 
-    <article class="partner" id="project-3" aria-labelledby="project-3-name" hidden>
+    <article class="partner" id="project-3" aria-labelledby="project-3-name">
       <div class="partner-top">
-        <h3 class="partner-name" id="project-3-name"><span class="ph" data-todo="partner name, with permission">[Partner three]</span></h3>
-        <a class="pill" href="#" data-todo="case study page URL">More<span class="vh"> about [Partner three]</span></a>
+        <h3 class="partner-name" id="project-3-name"><span class="hl">FOODKICK</span></h3>
+        <a class="pill" href="/work/foodkick/">More<span class="vh"> about FOODKICK</span></a>
       </div>
-      <div class="partner-media">
-        <!-- Drop in: media/project-3.mp4, 1.618:1 promo video (muted, loop, playsinline, poster media/project-3.jpg, a visible pause button, paused under prefers-reduced-motion). -->
-        <div class="slot slot-video" role="img" aria-label="[Partner three] promo video, [what it shows]"><span>[Promo video, 1.618:1]</span></div>
-      </div>
-      <p class="partner-line big"><span class="ph bare" data-todo="one sentence on what the partnership achieved">[One sentence on what the <span class="serif">partnership achieved</span>]</span></p>
+      <a class="partner-media" href="/work/foodkick/" tabindex="-1" aria-hidden="true"><img class="partner-img" src="/media/work/foodkick/06-citrus-taste-spectrum.jpg" alt="" loading="lazy" decoding="async"></a>
+      <p class="partner-line big">Marketing for FreshDirect&rsquo;s same-day delivery brand, made to feel <span class="serif">quick and local</span>.</p>
       <div class="partner-stat">
-        <p class="stat-figure"><span class="plus" aria-hidden="true"></span><span class="ph serif" data-todo="result figure, with a real source and the partner's permission">[Result figure]</span></p>
-        <p class="stat-label"><span class="ph" data-todo="what the figure measures">[What the figure measures]</span></p>
+        <p class="stat-figure"><span class="serif">5</span></p>
+        <p class="stat-label">Formats in one voice: email, social, banners, infographics and wraps</p>
       </div>
     </article>
 
-    <a class="more" href="#contact"><span class="label">Start a project</span></a>
+    <a class="more" href="/work/"><span class="label">All work</span></a>
   </section>
 
   <!-- 4. Approach: Koto's news grid, one card per practice. Shown since 2026-10-26, as the golden grid copy shows it. -->
