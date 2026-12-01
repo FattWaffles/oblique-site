@@ -242,3 +242,48 @@ figure.media-fig > figcaption { padding-top: var(--space-8); }
   .cs-head .cs-title { grid-column: 1 / -1; }
   .cs-head .cs-line { grid-column: 2; margin-top: var(--space-34); }
 }
+
+/* Charts drawn in the page (Cengage, 2026-11-30 late): confirmed figures as squares and bars on frost, square corners.
+   One grid per chart (rows are display: contents), so the label, track and value columns line up across rows. */
+.chart-wrap { display: grid; gap: var(--space-21); }
+.chart-title { font-weight: 700; font-size: var(--t-big); line-height: var(--lh-tight); letter-spacing: -0.01em; color: var(--ink); }
+.chart { display: grid; grid-template-columns: max-content minmax(0, 1fr) max-content; column-gap: var(--space-21); align-items: center; }
+.chart-row { display: contents; }
+.chart-row > .label { color: var(--dusk); }
+.chart-track { position: relative; height: var(--space-55); }
+.chart-n { font-weight: 700; font-size: var(--t-big); line-height: var(--lh-tight); color: var(--ink); white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
+/* Usability: a hairline scale; the average (dashed) and the goal (ink) run through every row. */
+.sus-track::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--line); }
+.sus .chart-row:not(.chart-scale) .chart-track { background: linear-gradient(var(--ink), var(--ink)) 85% 0 / 1px 100% no-repeat, repeating-linear-gradient(to bottom, var(--dusk) 0 3px, transparent 3px 7px) 68% 0 / 1px 100% no-repeat; }
+.chart-head .chart-track { height: 2.75rem; }
+.chart-mark { position: absolute; bottom: 0; left: calc(var(--x) * 1%); transform: translateX(-50%); padding: 0 var(--space-5); background: var(--frost); font-family: var(--font-mono); font-size: var(--t-label); line-height: var(--lh-mid); letter-spacing: 0.1em; text-transform: uppercase; color: var(--dusk); white-space: nowrap; }
+.chart-mark.goal { top: 0; bottom: auto; color: var(--ink); }
+.chart-dot { position: absolute; top: 50%; left: calc(var(--x) * 1%); width: var(--space-21); height: var(--space-21); transform: translate(-50%, -50%); background: var(--blue); }
+.chart-dot.was { background: var(--frost); box-shadow: inset 0 0 0 2px var(--ink); }
+.chart-span { position: absolute; top: 50%; left: calc(var(--from) * 1%); width: calc((var(--to) - var(--from)) * 1%); height: 3px; transform: translateY(-50%); background: var(--ink); }
+.chart-scale .chart-track { height: var(--space-21); }
+.chart-scale .chart-track span { position: absolute; top: var(--space-5); left: calc(var(--x) * 1%); transform: translateX(-50%); font-family: var(--font-mono); font-size: var(--t-label); line-height: var(--lh-mid); letter-spacing: 0.1em; color: var(--dusk); }
+.chart-scale .chart-track span:first-child { transform: none; }
+.chart-scale .chart-track span:last-child { transform: translateX(-100%); }
+.chart-key { display: flex; flex-wrap: wrap; gap: var(--space-8) var(--space-21); color: var(--dusk); }
+.chart-key span { display: inline-flex; align-items: center; gap: var(--space-8); }
+.chart-key .k { display: inline-block; width: var(--space-13); height: var(--space-13); background: var(--blue); }
+.chart-key .k.was { background: var(--frost); box-shadow: inset 0 0 0 2px var(--ink); }
+/* Time on task: each pair to its own scale, the first test in hairline grey, the latest in blue (3 px at least, so it shows). */
+.tot { row-gap: var(--space-8); }
+.tot .chart-track { height: var(--space-34); }
+.chart-bar { position: absolute; left: 0; top: 0; bottom: 0; width: max(3px, calc(var(--w) * 1%)); background: var(--line); }
+.chart-row.after .chart-bar { background: var(--blue); }
+.chart-task > * { padding-top: var(--space-34); }
+.chart-task:first-child > * { padding-top: 0; }
+.chart-task-name { grid-column: 1 / 3; font-weight: 700; line-height: var(--lh-mid); color: var(--ink); }
+.chart-less { grid-column: 3; text-align: right; color: var(--blue); }
+@media (max-width: 719px) {
+  .chart { grid-template-columns: minmax(0, 1fr) max-content; column-gap: var(--space-13); }
+  .chart-row > .label:not(.chart-less) { grid-column: 1 / -1; }
+  .sus .chart-row > .label { margin-top: var(--space-13); }
+  .chart-head > span:first-child, .chart-scale > span:first-child { display: none; }
+  .chart-n { font-size: var(--t-body); }
+  .chart-task-name { grid-column: 1; }
+  .chart-less { grid-column: 2; }
+}
