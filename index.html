@@ -180,6 +180,9 @@
     .tabs ul { gap: var(--space-21); }
     /* The phone frame 374:62 (Josie, 2026-10-27: phones follow it, the hero stays 60): the tab row 8 under the logo, the white bar 144 tall. */
     .topbar-inner { align-content: flex-start; row-gap: var(--space-8); min-height: var(--space-144); }
+    /* One Work tab (2026-11-30): it sits on the logo row at the right margin, as on the case study pages, so the white bar keeps its height. */
+    .tabs { order: 1; flex-basis: auto; margin-left: auto; margin-right: var(--margin); overflow: visible; }
+    .tabs ul { padding-inline: 0; }
   }
 
 
@@ -462,13 +465,11 @@
   <div class="topbar-inner">
     <!-- Logo v2 loop on transparent (sources: Website-assets/Logos-Website-2026/Oblique/): HEVC with alpha for Safari, VP9 WebM with alpha for Chrome, Edge and Firefox. Silent, loops, paused under prefers-reduced-motion; the transparent PNG poster is the still. -->
     <a class="panel wordmark" href="#main"><video class="logo-loop" poster="media/oblique-logo-v2-poster.png" autoplay muted loop playsinline disablepictureinpicture aria-hidden="true" tabindex="-1"><source src="media/oblique-logo-v2-loop.mov" type='video/quicktime; codecs="hvc1"'><source src="media/oblique-logo-v2-loop.webm" type="video/webm"></video><span class="vh">Oblique, back to top</span></a>
-    <nav class="tabs" aria-label="Sections" hidden>
+    <!-- Tabs back (Josie, 2026-11-30, "Yes, publish"): one Work tab to /work/, the same nav as the case study pages. Approach, IRL and Contact come back as tabs
+         when their sections are shown again: <li><a href="#approach">Approach</a></li>, <li><a href="#irl">IRL</a></li>, <li><a href="#contact">Contact</a></li>. -->
+    <nav class="tabs" aria-label="Site">
       <ul>
-        <li><a href="#home" aria-current="true">Home</a></li>
-        <li><a href="#partnerships">Partnerships</a></li>
-        <li><a href="#approach">Approach</a></li>
-        <li><a href="#irl">IRL</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="/work/">Work</a></li>
       </ul>
     </nav>
     <!-- Email and Contact us (2026-11-27, Josie: "keep their email even after they dont fill in the form and add them to a mailing list"): Contact us first sends the email
