@@ -1,0 +1,5 @@
+# oblique.so (2026-12-01). Every public page is open to search and answer engines.
+User-agent: *
+Allow: /
+
+Sitemap: https://oblique.so/sitemap.xml

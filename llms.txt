@@ -1,0 +1,35 @@
+# Oblique
+
+> Oblique is an independent design and technology studio in Los Angeles, founded by Josie Rigali. It works across research and strategy, brand and identity, digital products, motion and content, development and AI, and experiential design.
+
+Oblique is a founder-led studio, not a conventional marketing agency. It works with founders, brands, product teams and creative agencies. Projects begin with a conversation about objectives, constraints and opportunities; engagements are focused projects, creative sprints and ongoing studio partnerships. Contact: hello@oblique.so.
+
+## Practices
+
+- [Research & Strategy](https://oblique.so/services/research-and-strategy/): Understanding the relationship between people, products and businesses. User research, competitive analysis, usability testing, UX audits, brand positioning and product strategy.
+- [Brand & Identity](https://oblique.so/services/brand-and-identity/): Developing visual and verbal systems that give businesses a recognizable point of view. Brand identity, art direction, typography, creative direction, brand guidelines and campaign development.
+- [Digital Products](https://oblique.so/services/digital-products/): Designing technology around the people who use it. UX/UI design, digital product strategy, e-commerce, design systems, interactive websites and prototyping.
+- [Motion & Content](https://oblique.so/services/motion-and-content/): Extending identity through movement, narrative and visual experimentation. Motion graphics, 3D animation, brand films, product demonstrations, editorial content and digital campaigns.
+- [Development & AI](https://oblique.so/services/development-and-ai/): Exploring the space between design and engineering. Creative development, AI-powered interfaces, agentic applications, workflow automation and technology integrations.
+- [Experiential](https://oblique.so/services/experiential-design/): Bringing digital identities into physical environments. Brand activations, installations, exhibitions, pop-ups, environmental graphics and event experiences.
+
+## Case studies
+
+Each case study states its engagement: Oblique client work, or Josie Rigali's work before Oblique (in house, contract or freelance).
+
+- [slop.date](https://oblique.so/work/slopdate/): A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion. (Oblique client engagement for The Network, 2026, ongoing)
+- [ProfitMind](https://oblique.so/work/profitmind/): UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films. (UX research from December 2025, before Oblique; brand exploration by Oblique, 2026, 2025 to 2026)
+- [Neutrogena](https://oblique.so/work/neutrogena/): An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development. (Completed during Josie's tenure at Kenvue, 2023 to 2024)
+- [SalonCentric](https://oblique.so/work/saloncentric/): Catalog, new arrivals and marketing emails for L'Oréal USA's professional beauty distributor. (Completed during Josie's tenure at SalonCentric, 2020 to 2022)
+- [robin*](https://oblique.so/work/robin/): A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens. (Oblique client engagement, 2026, ongoing)
+- [Sapphire Studios](https://oblique.so/work/sapphire/): Agency and creator portals for a TikTok Marketing Partner. (Part-time role at Sapphire Studios, before Oblique, 2024 to 2025)
+- [FoodKick](https://oblique.so/work/foodkick/): Email, social, launch banners and infographics for FreshDirect's same-day delivery service. (Completed during Josie's tenure at FreshDirect, 2016 to 2019)
+- [Brew Dr.](https://oblique.so/work/brewdr/): Responsive flavor pages for Brew Dr. Kombucha's 2023 brand refresh. (Freelance engagement, before Oblique, 2023)
+- [Cengage](https://oblique.so/work/cengage/): Interviews, usability tests and accessibility evaluation across three learning platforms, in a 104-page report. (Contract research for Cengage, before Oblique, 2024 to 2025)
+- [Selig Sealing](https://oblique.so/work/selig/): A ranked UX audit of a B2B manufacturer's lead-generation website. (Freelance engagement, before Oblique, 2022)
+
+## Studio
+
+- [About Oblique and its founder, Josie Rigali](https://oblique.so/about/)
+- [Approach](https://oblique.so/services/)
+- [Partnerships](https://oblique.so/work/)

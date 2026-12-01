@@ -52,7 +52,7 @@
       button.disabled = true; note.textContent = 'Sending';
       fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
         .then(function (r) { if (!r.ok) throw new Error(r.status); email.value = ''; note.textContent = 'Thank you. We will be in touch.'; })
-        .catch(function () { note.textContent = 'That did not send. Write to hello@oblique.so'; })
+        .catch(function () { note.textContent = 'The message did not send. Please write to hello@oblique.so.'; })
         .then(function () { button.disabled = false; });
     });
   });

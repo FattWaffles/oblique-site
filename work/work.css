@@ -407,3 +407,37 @@ figure.media-fig > figcaption, figure.diagram > figcaption { padding-top: var(--
 .next .label { color: var(--ink); }
 .next-name { font-weight: 700; font-size: var(--t-head); line-height: var(--lh-tight); letter-spacing: -0.02em; }
 .footer { padding-top: var(--space-89); }
+
+/* ===== SEO and copy pass (2026-12-01) =====
+   The Approach page (/services/) and the practice cards, as the home page's Approach section draws them; the engagement line under each
+   partner card; footer links; two tabs on phones. Same tokens, grid and type as the rules above. */
+.work-head .work-note { color: var(--grey); }
+.partner-kind { margin-top: var(--space-13); color: var(--grey); }
+.footer-links { display: flex; flex-wrap: wrap; gap: var(--space-5) var(--space-21); }
+@media (max-width: 719px) { .tabs ul { gap: var(--space-21); } }
+.approach { padding-top: var(--space-55); }
+.approach-intro { display: grid; gap: var(--space-13); padding-top: var(--space-21); padding-bottom: var(--space-34); border-top: 1px solid var(--line); }
+.approach-intro p:not(.big) { max-width: var(--measure); }
+.cards { display: grid; gap: var(--space-34) var(--gap); margin-top: var(--space-21); }
+.card-media { display: block; }
+.card-img { display: block; width: 100%; height: auto; aspect-ratio: 1.618 / 1; object-fit: cover; background: var(--frost); }
+.practice h2, .practice h3 { margin-top: var(--space-13); font-weight: 900; font-size: var(--t-big); line-height: var(--lh-mid); text-transform: uppercase; color: var(--ink); }
+.practice h2 a, .practice h3 a { color: inherit; text-decoration: none; }
+.practice h2 a:hover, .practice h3 a:hover, .practice h2 a:focus-visible, .practice h3 a:focus-visible { text-decoration-line: underline; }
+.practice p { margin-top: var(--space-5); max-width: var(--measure); }
+.practice .services { color: var(--dusk); }
+.chip-row { display: flex; align-items: center; gap: var(--space-8); margin-top: var(--space-13); }
+.chip-row .chip { display: inline-block; padding: 0.1875rem var(--space-5); background: var(--frost); color: var(--ink); }
+@media (min-width: 720px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 960px) {
+  .approach { padding-top: var(--space-89); }
+  .approach-intro { grid-template-columns: minmax(0, 514fr) minmax(0, 837fr); column-gap: var(--gap); }
+  .approach-intro > * { grid-column: 2; }
+  .cards { grid-template-columns: minmax(0, 514fr) minmax(0, 408fr) minmax(0, 408fr); }
+}
+/* "Start a conversation" is wider than the old "Start a project": on phones the email field and the button share the row only while they fit, then the button takes its own row. */
+@media (max-width: 719px) { .inquiry-row { flex-wrap: wrap; } .inquiry-row input[type="email"] { flex: 1 1 12rem; } .inquiry-row .btn { flex: 1 0 auto; } }
+/* Under 360 wide the two tabs no longer fit beside the logo: they take their own row under it, as the home page's tabs do on phones. */
+@media (max-width: 359px) { .tabs { order: 2; flex-basis: 100%; margin-left: 0; } .signup { order: 3; } }
+/* Phones: the email field's built-in width (its default size) held the panel at 333 px; it now starts from zero and fills the row, as on the home page. */
+@media (max-width: 719px) { .signup { min-width: 0; } .signup input[type="email"] { width: 0; } }
