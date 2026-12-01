@@ -6,6 +6,20 @@
   var logo = document.querySelector('.logo-loop');
   if (logo && still) { logo.removeAttribute('autoplay'); logo.pause(); }
 
+  /* Partner cards on the Partnerships index (2026-11-30), as on the home page: each film loads only when its card comes on screen, loops muted there
+     and pauses off screen; under reduced motion the poster stands still. */
+  if (!still) {
+    var films = Array.prototype.slice.call(document.querySelectorAll('video.partner-video'));
+    var playFilm = function (v) { var p = v.play(); if (p && p.catch) p.catch(function () {}); };
+    if (!('IntersectionObserver' in window)) films.forEach(playFilm);
+    else {
+      var fio = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) playFilm(e.target); else e.target.pause(); });
+      }, { threshold: 0.25 });
+      films.forEach(function (v) { fio.observe(v); });
+    }
+  }
+
   document.querySelectorAll('video.loop').forEach(function (v) {
     var btn = v.parentNode.querySelector('.vid-toggle');
     var label = function () { if (btn) btn.firstChild.textContent = v.paused ? 'Play' : 'Pause'; };
