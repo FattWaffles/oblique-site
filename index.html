@@ -298,7 +298,8 @@
   .partner-media { grid-area: media; margin-top: var(--space-13); }
   /* Partner video 1.618:1 at every width (golden grid copy, 2026-10-26): 837 x 517.29 on desktop. */
   .slot-video { aspect-ratio: 1.618 / 1; }
-  /* Partner images (2026-11-30): the case study lead image at 1.618:1, linked to its page. */
+  /* Partner images (2026-11-30): the case study lead image at 1.618:1, linked to its page. Where the case study has a cleared film, the card plays it instead
+     (.partner-video, same box, cropped to fill); the script plays it muted while on screen. */
   .partner-media { display: block; }
   .partner-img { display: block; width: 100%; aspect-ratio: 1.618 / 1; object-fit: cover; background: var(--frost); }
   /* The line is bare text, its last two words in Oblique Second to None. */
@@ -524,7 +525,7 @@
         <h3 class="partner-name" id="project-1-name"><span class="hl">PROFITMIND</span></h3>
         <a class="pill" href="/work/profitmind/">More<span class="vh"> about PROFITMIND</span></a>
       </div>
-      <a class="partner-media" href="/work/profitmind/" tabindex="-1" aria-hidden="true"><img class="partner-img" src="/media/work/profitmind/01-hero-dashboard-ai-card-key-visual.jpg" alt="" loading="lazy" decoding="async"></a>
+      <a class="partner-media" href="/work/profitmind/" tabindex="-1" aria-hidden="true"><video class="partner-img partner-video" src="/media/work/profitmind/video-01-key-visual-final.mp4" poster="/media/work/profitmind/video-01-key-visual-final-poster.jpg" muted loop playsinline preload="none" disablepictureinpicture></video></a>
       <p class="partner-line big">UX research for a retail AI platform, and a brand built on a brain mark <span class="serif">people can trust</span>.</p>
       <div class="partner-stat">
         <p class="stat-figure"><span class="serif">8</span></p>
@@ -537,7 +538,7 @@
         <h3 class="partner-name" id="project-2-name"><span class="hl">NEUTROGENA</span></h3>
         <a class="pill" href="/work/neutrogena/">More<span class="vh"> about NEUTROGENA</span></a>
       </div>
-      <a class="partner-media" href="/work/neutrogena/" tabindex="-1" aria-hidden="true"><img class="partner-img" src="/media/work/neutrogena/01-hero-homepage-after-2023-12.jpg" alt="" loading="lazy" decoding="async"></a>
+      <a class="partner-media" href="/work/neutrogena/" tabindex="-1" aria-hidden="true"><video class="partner-img partner-video" src="/media/work/neutrogena/08-colour-sizzle-loop.mp4" poster="/media/work/neutrogena/08-colour-sizzle-loop-poster.jpg" muted loop playsinline preload="none" disablepictureinpicture></video></a>
       <p class="partner-line big">One accessible style for Neutrogena.com, from the homepage to email, with a spec <span class="serif">developers could build from</span>.</p>
       <div class="partner-stat">
         <p class="stat-figure"><span class="serif">184</span></p>
@@ -738,6 +739,20 @@
   (function () {
     var v = document.querySelector('.logo-loop');
     if (v && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); }
+  })();
+
+  /* Partner films (2026-11-30): each card's case study film loads only when its card comes on screen, loops muted there and pauses off screen.
+     Under prefers-reduced-motion the poster stands still. */
+  (function () {
+    var films = Array.prototype.slice.call(document.querySelectorAll('.partner-video'));
+    if (!films.length) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var play = function (v) { var p = v.play(); if (p && p.catch) p.catch(function () {}); };
+    if (!('IntersectionObserver' in window)) { films.forEach(play); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) play(e.target); else e.target.pause(); });
+    }, { threshold: 0.25 });
+    films.forEach(function (v) { io.observe(v); });
   })();
 
 (function () {
