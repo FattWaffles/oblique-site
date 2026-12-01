@@ -457,6 +457,21 @@
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition: none !important; animation: none !important; }
   }
+
+  /* Figma pass (2026-11-30, late; Josie: "build the website out like the figma file. dont change content"): Approach, IRL, Contact, the footer and their tabs
+     are shown again, as the V2 frames draw them (Style Guide page 03, desktop 508:1580 and phone 508:2102; the same as Website - Live 464:62 and 464:617).
+     V2 sets the Approach and IRL card titles and the Contact row titles in the file's Card title style (Black 29, capitals) and the Contact heading in its
+     Contact heading style (Black 47, capitals). Copy unchanged; square corners kept. */
+  .practice h3, .approach .practice h3 { font-weight: 900; text-transform: uppercase; }
+  .contact h2 { font-weight: 900; text-transform: uppercase; }
+  .row h3 { font-weight: 900; text-transform: uppercase; }
+  /* Phones: four tabs no longer fit on the logo row, so they take the row under the logo (scrolling sideways when they run out of room), as the phone frame
+     sets them, and the sign-up panel takes the row below. */
+  @media (max-width: 719px) {
+    .tabs { order: 2; flex-basis: 100%; margin: 0; overflow-x: auto; }
+    .tabs ul { padding-inline: var(--margin); }
+    .signup { order: 3; }
+  }
 </style>
 </head>
 <body>
@@ -471,6 +486,9 @@
     <nav class="tabs" aria-label="Site">
       <ul>
         <li><a href="/work/">Partnerships</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#irl">IRL</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
     <!-- Email and Contact us (2026-11-27, Josie: "keep their email even after they dont fill in the form and add them to a mailing list"): Contact us first sends the email
@@ -491,7 +509,7 @@
 
 <main id="main" tabindex="-1">
 
-  <!-- Hero only (Josie, 2026-11-27): everything below the hero, the footer and the section tabs are hidden until they are finished; the intro copy and the headline move came back the same day. Remove hidden to bring one back. -->
+  <!-- Hero only (Josie, 2026-11-27): everything below the hero, the footer and the section tabs were hidden; the intro copy and the headline move came back the same day, Partnerships on 2026-11-30. Approach, IRL, Contact, the footer and their tabs are shown again since 2026-11-30 late (Josie: "build the website out like the figma file. dont change content"), as the V2 frames draw them; their placeholders are still in brackets. Add hidden to a section to take it off again. -->
   <!-- 1. Hero -->
   <section class="hero" id="home" aria-labelledby="hero-title">
     <!-- Drop in: media/lead.mp4, the hero reel. The video below plays it as a muted loop (paused under prefers-reduced-motion) and the PLAY label restarts it.
@@ -589,7 +607,7 @@
   </section>
 
   <!-- 4. Approach: Koto's news grid, one card per practice. Shown since 2026-10-26, as the golden grid copy shows it. -->
-  <section class="wrap practices approach" id="approach" aria-labelledby="practices-title" hidden>
+  <section class="wrap practices approach" id="approach" aria-labelledby="practices-title">
     <div class="practices-head">
       <h2 class="label" id="practices-title">Approach</h2>
       <p class="label">Digital, content and experiential</p>
@@ -623,7 +641,7 @@
   </section>
 
   <!-- 5. IRL: events, pop-ups and installations. Copy one <article> to add more, and update its ids. Shown since 2026-10-26, as the golden grid copy shows it. -->
-  <section class="wrap practices irl" id="irl" aria-labelledby="irl-title" hidden>
+  <section class="wrap practices irl" id="irl" aria-labelledby="irl-title">
     <div class="practices-head">
       <h2 class="label" id="irl-title">IRL</h2>
       <p class="label">Events, pop-ups and installations</p>
@@ -654,7 +672,7 @@
   </section>
 
   <!-- 6. Contact. How we work and the studio bio are folded in as rows. -->
-  <section class="wrap contact" id="contact" aria-labelledby="contact-title" hidden>
+  <section class="wrap contact" id="contact" aria-labelledby="contact-title">
     <div class="contact-grid">
       <div class="contact-left">
         <hgroup class="big">
@@ -701,7 +719,7 @@
 
 </main>
 
-<footer class="footer" hidden>
+<footer class="footer">
   <div class="clients" aria-label="Past clients">
     <div class="clients-track">
       <span class="client" role="img" aria-label="Estée Lauder" style="--ar:1.99;--m:url(media/clients/estee-lauder.svg)"></span>
