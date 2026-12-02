@@ -637,7 +637,7 @@
         <h3 class="partner-name" id="project-1-name"><span class="hl">PROFITMIND</span></h3>
         <a class="pill" href="/work/profitmind/">More<span class="vh"> about PROFITMIND</span></a>
       </div>
-      <a class="partner-media" href="/work/profitmind/" tabindex="-1" aria-hidden="true"><video class="partner-img partner-video" src="/media/work/profitmind/video-01-key-visual-final.mp4" data-poster="/media/work/profitmind/video-01-key-visual-final-poster.jpg" muted loop playsinline preload="none" disablepictureinpicture></video></a>
+      <a class="partner-media" href="/work/profitmind/" tabindex="-1" aria-hidden="true"><video class="partner-img partner-video" data-poster="/media/work/profitmind/video-01-key-visual-final-poster.jpg" muted loop playsinline preload="none" disablepictureinpicture><source src="/media/work/profitmind/video-01-key-visual-final.mp4" type="video/mp4" media="(min-width: 720px)"><source src="/media/work/profitmind/video-01-key-visual-final-720.mp4" type="video/mp4"></video></a>
       <p class="partner-line big">UX research and brand exploration for an AI-powered <span class="serif">retail intelligence platform</span>.</p>
       <div class="partner-stat">
         <p class="stat-figure"><span class="serif">8</span></p>
@@ -679,7 +679,7 @@
         <h3 class="partner-name" id="project-3-name"><span class="hl">ROBIN*</span></h3>
         <a class="pill" href="/work/robin/">More<span class="vh"> about ROBIN*</span></a>
       </div>
-      <a class="partner-media" href="/work/robin/" tabindex="-1" aria-hidden="true"><video class="partner-img partner-video" src="/media/work/robin/10-robin-sizzle-v4.mp4" data-poster="/media/work/robin/10-robin-sizzle-v4-poster.jpg" muted loop playsinline preload="none" disablepictureinpicture></video></a>
+      <a class="partner-media" href="/work/robin/" tabindex="-1" aria-hidden="true"><video class="partner-img partner-video" data-poster="/media/work/robin/10-robin-sizzle-v4-poster.jpg" muted loop playsinline preload="none" disablepictureinpicture><source src="/media/work/robin/10-robin-sizzle-v4.mp4" type="video/mp4" media="(min-width: 720px)"><source src="/media/work/robin/10-robin-sizzle-v4-540.mp4" type="video/mp4"></video></a>
       <p class="partner-line big">A trading app inside Telegram, redesigned around the conversations where <span class="serif">trading already happens</span>.</p>
       <div class="partner-stat">
         <p class="stat-figure"><span class="serif">888</span></p>
@@ -915,7 +915,8 @@
   /* Partner films (2026-11-30): each card's case study film loads only when its card comes on screen, loops muted there and pauses off screen.
      Under prefers-reduced-motion the poster stands still.
      Posters (2026-12-02): they wait in data-poster and load as a card comes within 600 px of the screen, so the five posters below the fold
-     (about 630 KB) no longer compete with the first screen on a phone. */
+     (about 630 KB) no longer compete with the first screen on a phone.
+     Phone films (2026-12-02): the ProfitMind and robin* cards list a lighter file for screens under 720 px after the full one (encode_phone_films.sh). */
   (function () {
     var films = Array.prototype.slice.call(document.querySelectorAll('.partner-video'));
     if (!films.length) return;
