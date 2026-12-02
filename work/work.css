@@ -441,3 +441,40 @@ figure.media-fig > figcaption, figure.diagram > figcaption { padding-top: var(--
 @media (max-width: 359px) { .tabs { order: 2; flex-basis: 100%; margin-left: 0; } .signup { order: 3; } }
 /* Phones: the email field's built-in width (its default size) held the panel at 333 px; it now starts from zero and fills the row, as on the home page. */
 @media (max-width: 719px) { .signup { min-width: 0; } .signup input[type="email"] { width: 0; } }
+
+/* Oblique Insights (2026-12-02): the article page and the index, from the case study parts. Running text keeps the measure and the 1.618 line;
+   headings use the card title weights; quotes take the ink rule the decisions use; references and the transcript sit in the same chapter grid. */
+.prose > * + * { margin-top: var(--space-21); }
+.prose h2 { margin-top: var(--space-55); font-weight: 900; font-size: var(--t-big); line-height: var(--lh-mid); letter-spacing: -0.02em; color: var(--ink); }
+.prose h3 { margin-top: var(--space-34); font-weight: 700; font-size: var(--t-body); line-height: var(--lh-mid); color: var(--ink); }
+.prose h2 + *, .prose h3 + * { margin-top: var(--space-13); }
+.prose p, .prose ul, .prose ol, .prose blockquote, .prose details { max-width: var(--measure); }
+.prose ul { list-style: disc; padding-left: 1.2em; }
+.prose ol { list-style: decimal; padding-left: 1.4em; }
+.prose li + li { margin-top: var(--space-8); }
+.prose strong { font-weight: 700; color: var(--ink); }
+.prose blockquote { margin: var(--space-34) 0 0; padding: var(--space-13) 0 0 var(--space-21); border-left: 2px solid var(--ink); color: var(--ink); font-size: var(--t-big); font-weight: 500; line-height: var(--lh-mid); }
+.prose figure, .prose .gallery { margin-top: var(--space-34); padding-top: 0; }
+.prose :target, .refs :target { scroll-margin-top: var(--space-89); }
+sup.cite { font-family: var(--font-mono); font-size: 0.7em; line-height: 0; }
+sup.cite a { text-decoration: none; padding: 0 0.15em; color: var(--blue); }
+.refs { list-style: decimal; padding-left: 1.4em; max-width: var(--measure); }
+.refs li { padding: var(--space-8) 0; border-top: 1px solid var(--line); color: var(--ink); }
+.refs li:last-child { border-bottom: 1px solid var(--line); }
+.refs li:target { background: var(--frost); }
+.refs .back { margin-left: var(--space-8); font-family: var(--font-mono); font-size: var(--t-label); letter-spacing: 0.1em; text-transform: uppercase; color: var(--dusk); }
+.transcript summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; font-family: var(--font-mono); font-size: var(--t-label); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); }
+.transcript[open] summary { margin-bottom: var(--space-13); }
+.transcript p + p { margin-top: var(--space-13); }
+.film video { width: 100%; height: auto; background: var(--ink); }
+.post-list { display: grid; gap: 0; }
+.post-card { padding: var(--space-21) 0; border-top: 1px solid var(--line); }
+.post-card:last-child { border-bottom: 1px solid var(--line); }
+.post-card .label { display: flex; flex-wrap: wrap; gap: var(--space-13); color: var(--dusk); }
+.post-card h3 { margin-top: var(--space-8); font-weight: 900; font-size: var(--t-big); line-height: var(--lh-mid); letter-spacing: -0.02em; text-transform: uppercase; color: var(--ink); }
+.post-card h3 a { text-decoration: none; }
+.post-card h3 a:hover, .post-card h3 a:focus-visible { text-decoration-line: underline; }
+.post-card p:not(.label) { margin-top: var(--space-8); max-width: var(--measure); }
+/* Responsive stills (2026-12-02): the builder wraps case study images in <picture> for WebP; the picture adds no box of its own. */
+picture { display: contents; }
+main:has(> .post > .cs-hero) { --cols: minmax(0, 472fr) minmax(0, 769fr); }

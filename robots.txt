@@ -1,4 +1,33 @@
-# oblique.so (2026-12-01). Every public page is open to search and answer engines.
+# oblique.so robots.txt (2026-12-02)
+# Every public page is open to search engines and to AI answer engines, which read pages to answer a question and link back to them.
+# Model-training crawlers are listed in their own group. They are allowed, as they were before this file named them.
+# To keep the site out of model training but in search and AI answers, change "Allow: /" to "Disallow: /" in that group only.
+
+# Search engines
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: DuckDuckBot
+Allow: /
+
+# AI search and answer engines
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# Model training
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+Allow: /
+
 User-agent: *
 Allow: /
 
