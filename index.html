@@ -560,7 +560,7 @@
 <header class="topbar">
   <div class="topbar-inner">
     <!-- Logo v2 loop on transparent (sources: Website-assets/Logos-Website-2026/Oblique/): HEVC with alpha for Safari, VP9 WebM with alpha for Chrome, Edge and Firefox. Silent, loops, paused under prefers-reduced-motion; the transparent PNG poster is the still. -->
-    <a class="panel wordmark" href="#main"><video class="logo-loop" poster="media/oblique-logo-v2-poster.png" autoplay muted loop playsinline disablepictureinpicture aria-hidden="true" tabindex="-1"><source src="media/oblique-logo-v2-loop.mov" type='video/quicktime; codecs="hvc1"'><source src="media/oblique-logo-v2-loop.webm" type="video/webm"></video><span class="vh">Oblique, back to top</span></a>
+    <a class="panel wordmark" href="#main"><video class="logo-loop" poster="media/oblique-logo-v2-poster.webp" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1"><source src="media/oblique-logo-v2-loop.mov" type='video/quicktime; codecs="hvc1"'><source src="media/oblique-logo-v2-loop.webm" type="video/webm"></video><span class="vh">Oblique, back to top</span></a>
     <!-- Tabs back (Josie, 2026-11-30, "Yes, publish"): one tab to /work/, the same nav as the case study pages; it reads Partnerships since 2026-11-30 (Josie: "work should say partnerships"). Approach, IRL and Contact come back as tabs
          when their sections are shown again: <li><a href="#approach">Approach</a></li>, <li><a href="#irl">IRL</a></li>, <li><a href="#contact">Contact</a></li>. -->
     <nav class="tabs" aria-label="Site">
@@ -906,10 +906,14 @@
     }
   })();
 
-  /* Logo loop: paused under prefers-reduced-motion, where the poster stands still. */
+  /* Logo loop: under prefers-reduced-motion the poster stands still.
+     2026-12-02: no autoplay and preload none, so its 448 KB waits for the page's load event instead of competing with the hero reel on a
+     phone; the poster is the same logo until it starts. */
   (function () {
     var v = document.querySelector('.logo-loop');
-    if (v && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); }
+    if (!v || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    var start = function () { var p = v.play(); if (p && p.catch) p.catch(function () {}); };
+    if (document.readyState === 'complete') start(); else window.addEventListener('load', start);
   })();
 
   /* Partner films (2026-11-30): each card's case study film loads only when its card comes on screen, loops muted there and pauses off screen.
