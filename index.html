@@ -569,38 +569,6 @@
       height: min(max(161.8vw, calc(var(--reel-top) + 56.25vw + var(--reel-foot))), 100svh);
     }
   }
-
-  /* Frame and golden grid (Josie, 2026-12-08: "the blue accents that measure the width of the screen as well as the grids", from Website - Live V2, 464:62 and 464:617).
-     The hero carries the Figma selection: a 1 px electric blue border, four 8 px square handles (white, blue edge) and the size tag 8 under the bottom right,
-     IBM Plex Mono 11 tracked 10%, reading the first screen's live size. The page carries the frame's layout grid: 21 columns between the margins, the side
-     column (514) in coral and the content column (837) in blue, the same split the sections use. Lines draw in on load, top down, 34 ms apart, 610 ms each;
-     while the window is resized the grid and the frame brighten and the tag counts, then settle after 610 ms. Reduced motion: no drawing, no brightening. */
-  .measure { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
-  .measure-border { position: absolute; inset: 0; border: 1px solid var(--blue); opacity: 0.618; transition: opacity 377ms ease; }
-  .measure-handle { position: absolute; width: 8px; height: 8px; background: var(--white); border: 1px solid var(--blue); }
-  .measure-handle:nth-of-type(2) { left: 0; top: 0; }
-  .measure-handle:nth-of-type(3) { right: 0; top: 0; }
-  .measure-handle:nth-of-type(4) { left: 0; bottom: 0; }
-  .measure-handle:nth-of-type(5) { right: 0; bottom: 0; }
-  .measure-size { position: absolute; right: var(--margin); top: calc(100% + 8px); padding: 3px 5px; background: var(--blue); color: var(--white); font-family: "IBM Plex Mono", var(--font-mono); font-size: var(--t-label); line-height: 14px; letter-spacing: 0.1em; white-space: nowrap; font-variant-numeric: tabular-nums; }
-  .golden-grid { position: fixed; inset: 0; z-index: 15; pointer-events: none; }
-  .golden-grid-inner { position: relative; height: 100%; max-width: 1680px; margin-inline: auto; }
-  .golden-grid i { position: absolute; top: 0; bottom: 0; width: 1px; margin-left: -0.5px; background: var(--blue); opacity: 0.08; transform-origin: top; transition: opacity 377ms ease; }
-  .golden-grid i.gg-side { background: #FF543D; opacity: 0.16; }
-  .golden-grid i.gg-content { opacity: 0.14; }
-  .is-resizing .golden-grid i { opacity: 0.22; }
-  .is-resizing .golden-grid i.gg-side { opacity: 0.38; }
-  .is-resizing .measure-border { opacity: 1; }
-  @media (prefers-reduced-motion: no-preference) {
-    .golden-grid i { animation: gg-draw 610ms cubic-bezier(0.382, 0, 0.236, 1) both; animation-delay: calc(var(--n) * 34ms); }
-    .measure-border { animation: gg-fade 987ms ease both; }
-    .measure-handle, .measure-size { animation: gg-pop 377ms cubic-bezier(0.382, 0, 0.236, 1.618) both; animation-delay: 610ms; }
-    .measure-size { animation-delay: 754ms; }
-  }
-  @media (prefers-reduced-motion: reduce) { .golden-grid i, .measure-border { transition: none; } }
-  @keyframes gg-draw { from { transform: scaleY(0); } to { transform: scaleY(1); } }
-  @keyframes gg-fade { from { opacity: 0; } }
-  @keyframes gg-pop { from { opacity: 0; transform: scale(0.618); } }
 </style>
 </head>
 <body>
@@ -665,8 +633,6 @@
     <p class="vh">A silent reel loops behind the headline: the Oblique logo builds, then work for Cengage, Pureology, ProfitMind, FoodKick and robin*.</p>
     <button class="play play-btn" type="button" data-state="play" hidden><svg class="play-icon" viewBox="0 0 10 12" aria-hidden="true" focusable="false"><path class="i-play" d="M0 0L10 6L0 12Z"/><path class="i-pause" d="M0 0H3.5V12H0ZM6.5 0H10V12H6.5Z"/></svg><span class="play-text">Play</span><span class="vh"> the video</span></button>
     <div class="play-cursor" aria-hidden="true" hidden><span class="play" data-state="play"><svg class="play-icon" viewBox="0 0 10 12" aria-hidden="true" focusable="false"><path class="i-play" d="M0 0L10 6L0 12Z"/><path class="i-pause" d="M0 0H3.5V12H0ZM6.5 0H10V12H6.5Z"/></svg><span class="play-text">Play</span></span></div>
-    <!-- Frame: the Figma selection around the first screen; the script at the end fills in the size. -->
-    <div class="measure" aria-hidden="true"><span class="measure-border"></span><span class="measure-handle"></span><span class="measure-handle"></span><span class="measure-handle"></span><span class="measure-handle"></span><span class="measure-size">1440 x 890</span></div>
   </section>
 
   <!-- 2. Intro statement: ink, then grey. Partner names are folded in here. Text as Josie wrote it in the Figma frames (2026-10-23, revised in the golden grid copy 2026-10-26). The brand word and the grey sentence are in Oblique Second to None. -->
@@ -1412,40 +1378,6 @@
     });
   })();
 </script>
-<script>
-  /* Golden grid and frame size (2026-12-08). The grid's lines sit where the Figma layout grid puts them: the margins, 21 equal columns between them,
-     and the side and content column edges (514 and 837 with the gutter between, scaled to the inner width). The script builds them, places them in pixels from the live margin and gutter, and keeps the size tag true on every resize. */
-  (function () {
-    var hero = document.querySelector('.hero'), tag = document.querySelector('.measure-size');
-    var grid = document.createElement('div'); grid.className = 'golden-grid'; grid.setAttribute('aria-hidden', 'true');
-    var inner = document.createElement('div'); inner.className = 'golden-grid-inner'; grid.appendChild(inner);
-    var lines = [], n = 0;
-    function line(cls) { var i = document.createElement('i'); if (cls) i.className = cls; i.style.setProperty('--n', n++); inner.appendChild(i); lines.push(i); return i; }
-    for (var k = 0; k <= 21; k++) line(k === 0 || k === 21 ? 'gg-side' : '').dataset.col = k;
-    var sideEnd = line('gg-side'), contentStart = line('gg-content');
-    document.body.appendChild(grid);
-    function place() {
-      var cs = getComputedStyle(document.documentElement);
-      var m = parseFloat(getComputedStyle(document.querySelector('.wrap')).paddingLeft) || 34;
-      var gap = parseFloat(cs.getPropertyValue('--gap')) * 16 || 21;
-      var w = inner.clientWidth, iw = w - 2 * m;
-      lines.forEach(function (i) { if (i.dataset.col != null) i.style.left = (m + iw * i.dataset.col / 21) + 'px'; });
-      var side = (iw - gap) * 514 / 1351;
-      sideEnd.style.left = (m + side) + 'px';
-      contentStart.style.left = (m + side + gap) + 'px';
-      if (hero && tag) { var r = hero.getBoundingClientRect(); tag.textContent = Math.round(r.width) + ' x ' + Math.round(r.height); }
-    }
-    place();
-    var settle, root = document.documentElement;
-    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    window.addEventListener('resize', function () {
-      place();
-      if (reduce) return;
-      root.classList.add('is-resizing');
-      clearTimeout(settle); settle = setTimeout(function () { root.classList.remove('is-resizing'); }, 610);
-    });
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
-  })();
-</script>
+<script src="/golden-grid.js?v=1d4999d177" defer></script>
 </body>
 </html>
