@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>Oblique Articles</title>
+  <link>https://oblique.so/articles/</link>
+  <description>Research, analysis and perspectives on user experience, product design, artificial intelligence and branding from Oblique, a Los Angeles design studio.</description>
+  <language>en-us</language>
+  <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <atom:link href="https://oblique.so/articles/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Can AI Design Your Whole Website? Where a Designer Earns Their Fee</title>
+    <link>https://oblique.so/articles/can-ai-design-your-website/</link>
+    <guid isPermaLink="true">https://oblique.so/articles/can-ai-design-your-website/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <description>AI can build a working website. Learn which tasks to automate, how to protect brand originality and what to ask a designer who uses AI.</description>
+    <category>Creative Technology</category>
+    <dc:creator>Oblique</dc:creator>
+  </item>
+  <item>
+    <title>What Is a UX Audit and When Does Your Business Need One?</title>
+    <link>https://oblique.so/articles/what-is-a-ux-audit/</link>
+    <guid isPermaLink="true">https://oblique.so/articles/what-is-a-ux-audit/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <description>See how a UX audit identifies usability problems, ranks fixes and helps you decide when to test with users before investing in a redesign.</description>
+    <category>UX Research</category>
+    <dc:creator>Oblique</dc:creator>
+  </item>
+  <item>
+    <title>How Much Does a UX Audit Cost?</title>
+    <link>https://oblique.so/articles/ux-audit-cost/</link>
+    <guid isPermaLink="true">https://oblique.so/articles/ux-audit-cost/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Estimate a UX audit budget using worked examples for expert review, user testing and retesting. Compare quotes by scope and deliverables.</description>
+    <category>UX Research</category>
+    <dc:creator>Oblique</dc:creator>
+  </item>
+  <item>
+    <title>How to Design AI Products That Users Can Understand and Trust</title>
+    <link>https://oblique.so/articles/ai-product-design-user-trust/</link>
+    <guid isPermaLink="true">https://oblique.so/articles/ai-product-design-user-trust/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Design AI interfaces that help people inspect evidence, catch mistakes and override recommendations. Follow a worked pricing dashboard example.</description>
+    <category>Artificial Intelligence</category>
+    <dc:creator>Oblique</dc:creator>
+  </item>
+  <item>
+    <title>UX Research Methods for Startups With Limited Time and Budget</title>
+    <link>https://oblique.so/articles/ux-research-for-startups/</link>
+    <guid isPermaLink="true">https://oblique.so/articles/ux-research-for-startups/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Choose between interviews, usability tests and analytics. Use a sample one-week research plan to decide what your startup should build next.</description>
+    <category>UX Research</category>
+    <dc:creator>Oblique</dc:creator>
+  </item>
+  <item>
+    <title>When Does Your Company Need a Design System?</title>
+    <link>https://oblique.so/articles/when-to-build-a-design-system/</link>
+    <guid isPermaLink="true">https://oblique.so/articles/when-to-build-a-design-system/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Decide whether a design system is worth maintaining. Audit repeated components, plan a pilot and measure adoption across design and engineering.</description>
+    <category>Design Systems</category>
+    <dc:creator>Oblique</dc:creator>
+  </item>
+  <item>
+    <title>Brand Strategy and UX Design: Why Businesses Need Both</title>
+    <link>https://oblique.so/articles/brand-strategy-and-ux-design/</link>
+    <guid isPermaLink="true">https://oblique.so/articles/brand-strategy-and-ux-design/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Turn a brand promise into navigation, content and interaction decisions. See how to brief a combined branding and UX design project.</description>
+    <category>Brand Strategy</category>
+    <dc:creator>Oblique</dc:creator>
+  </item>
+  <item>
+    <title>How to Integrate AI Into Existing Business Workflows</title>
+    <link>https://oblique.so/articles/ai-integration-business-workflows/</link>
+    <guid isPermaLink="true">https://oblique.so/articles/ai-integration-business-workflows/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Map a workflow, compare AI with simpler automation and calculate review costs before rolling out an AI integration across your business.</description>
+    <category>Artificial Intelligence</category>
+    <dc:creator>Oblique</dc:creator>
+  </item>
+  <item>
+    <title>How to Evaluate AI-Generated Recommendations in Product Interfaces</title>
+    <link>https://oblique.so/articles/evaluating-ai-generated-recommendations/</link>
+    <guid isPermaLink="true">https://oblique.so/articles/evaluating-ai-generated-recommendations/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Use a practical scorecard to test correct acceptance, harmful reliance, comprehension and recovery in AI-assisted product decisions.</description>
+    <category>UX Research</category>
+    <dc:creator>Oblique</dc:creator>
+  </item>
+</channel>
+</rss>

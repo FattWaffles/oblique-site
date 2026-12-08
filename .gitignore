@@ -15,11 +15,13 @@
 !/robots.txt
 !/sitemap.xml
 !/llms.txt
-# SEO, AEO and mobile pass (2026-12-02): the favicons, and Oblique Insights (the builder writes /insights/ only once an article is published).
+# SEO, AEO and mobile pass (2026-12-02): the favicons.
 !/favicon.svg
 !/favicon-96.png
 !/apple-touch-icon.png
-!/insights/
+# Articles (2026-12-07, in place of Oblique Insights): the builder writes /articles/ only once an article is published.
+# Drafts are built only into the local preview, /drafts/preview/, which this file keeps out of the repo like everything else not listed here.
+!/articles/
 # Held media (2026-11-30): not cleared to publish. ProfitMind and Quote On wait for approval; Cengage report pages, the FoodKick bus photos,
 # the robin* KIM-avatar home, web app capture and sizzle clip, and the AI-made RobotFac3 logo stay local.
 /media/work/quoteon/

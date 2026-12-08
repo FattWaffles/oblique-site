@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When to Build a Design System and Where to Start | Oblique</title>
+<meta name="description" content="Decide whether a design system is worth maintaining. Audit repeated components, plan a pilot and measure adoption across design and engineering.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://oblique.so/articles/when-to-build-a-design-system/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Oblique">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="When to Build a Design System and Where to Start | Oblique">
+<meta property="og:description" content="Decide whether a design system is worth maintaining. Audit repeated components, plan a pilot and measure adoption across design and engineering.">
+<meta property="og:url" content="https://oblique.so/articles/when-to-build-a-design-system/">
+<meta property="og:image" content="https://oblique.so/media/work/robin/08-robin-brand-guide-controls.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1285">
+<meta property="og:image:alt" content="Brand guide page: yellow, blue, green and red buttons, toggles, segmented controls and the tab bar">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="When to Build a Design System and Where to Start | Oblique">
+<meta name="twitter:description" content="Decide whether a design system is worth maintaining. Audit repeated components, plan a pilot and measure adoption across design and engineering.">
+<meta name="twitter:image" content="https://oblique.so/media/work/robin/08-robin-brand-guide-controls.jpg">
+<meta name="twitter:image:alt" content="Brand guide page: yellow, blue, green and red buttons, toggles, segmented controls and the tab bar">
+<meta name="author" content="Oblique">
+<meta property="article:published_time" content="2026-12-07">
+<meta property="article:modified_time" content="2026-12-07">
+<meta property="article:author" content="https://oblique.so/about/">
+<meta property="article:section" content="Design Systems">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Oblique Articles" href="/articles/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;900&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="/work/work.css?v=b37d6b8ecb">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://oblique.so/articles/when-to-build-a-design-system/#webpage", "url": "https://oblique.so/articles/when-to-build-a-design-system/", "name": "When to Build a Design System and Where to Start | Oblique", "description": "Decide whether a design system is worth maintaining. Audit repeated components, plan a pilot and measure adoption across design and engineering.", "isPartOf": {"@id": "https://oblique.so/#website"}, "breadcrumb": {"@id": "https://oblique.so/articles/when-to-build-a-design-system/#breadcrumb"}, "inLanguage": "en-US", "dateModified": "2026-12-07", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://oblique.so/media/work/robin/08-robin-brand-guide-controls.jpg"}, "mainEntity": {"@id": "https://oblique.so/articles/when-to-build-a-design-system/#article"}, "datePublished": "2026-12-07"}, {"@type": "BreadcrumbList", "@id": "https://oblique.so/articles/when-to-build-a-design-system/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://oblique.so/"}, {"@type": "ListItem", "position": 2, "name": "Articles", "item": "https://oblique.so/articles/"}, {"@type": "ListItem", "position": 3, "name": "When Does Your Company Need a Design System?", "item": "https://oblique.so/articles/when-to-build-a-design-system/"}]}, {"@type": "BlogPosting", "@id": "https://oblique.so/articles/when-to-build-a-design-system/#article", "headline": "When Does Your Company Need a Design System?", "description": "Decide whether a design system is worth maintaining. Audit repeated components, plan a pilot and measure adoption across design and engineering.", "url": "https://oblique.so/articles/when-to-build-a-design-system/", "mainEntityOfPage": {"@id": "https://oblique.so/articles/when-to-build-a-design-system/#webpage"}, "image": {"@type": "ImageObject", "url": "https://oblique.so/media/work/robin/08-robin-brand-guide-controls.jpg", "caption": "Brand guide page: yellow, blue, green and red buttons, toggles, segmented controls and the tab bar", "width": 1600, "height": 1285}, "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@id": "https://oblique.so/#organization"}, "publisher": {"@id": "https://oblique.so/#organization"}, "isPartOf": {"@id": "https://oblique.so/articles/#blog"}, "articleSection": "Design Systems", "wordCount": 571, "timeRequired": "PT2M", "inLanguage": "en-US", "mentions": [{"@id": "https://oblique.so/work/neutrogena/#work"}, {"@id": "https://oblique.so/work/robin/#work"}, {"@id": "https://oblique.so/work/sapphire/#work"}]}, {"@type": "Organization", "@id": "https://oblique.so/#organization", "name": "Oblique", "url": "https://oblique.so/", "alternateName": "Oblique Studio", "description": "Oblique is an independent design and technology studio in Los Angeles, founded by Josie Rigali. It works across research and strategy, brand and identity, digital products, motion and content, development and AI, and experiential design.", "slogan": "World building for brands.", "email": "hello@oblique.so", "logo": {"@type": "ImageObject", "url": "https://oblique.so/media/oblique-logo-v2.png", "width": 2048, "height": 860}, "image": "https://oblique.so/media/lead-poster.jpg", "founder": {"@id": "https://oblique.so/about/#josie"}, "address": {"@type": "PostalAddress", "addressLocality": "Los Angeles", "addressRegion": "CA", "addressCountry": "US"}, "areaServed": [{"@type": "Country", "name": "United States"}, "Los Angeles", "New York", "Valencia", "Tokyo"], "contactPoint": {"@type": "ContactPoint", "contactType": "New projects", "email": "hello@oblique.so", "areaServed": "US", "availableLanguage": "English", "url": "https://oblique.so/#contact"}, "audience": {"@type": "Audience", "audienceType": "Founders, brands, product teams and creative agencies"}, "knowsAbout": ["User research", "Competitive analysis", "Usability testing", "UX audits", "Brand positioning", "Product strategy", "Brand identity", "Art direction", "Typography", "Creative direction", "Brand guidelines", "Campaign development", "UX/UI design", "Digital product strategy", "E-commerce", "Design systems", "Interactive websites", "Prototyping", "Motion graphics", "3D animation", "Brand films", "Product demonstrations", "Editorial content", "Digital campaigns", "Creative development", "AI-powered interfaces", "Agentic applications", "Workflow automation", "Technology integrations", "Brand activations", "Installations", "Exhibitions", "Pop-ups", "Environmental graphics", "Event experiences"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Practices", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "@id": "https://oblique.so/services/research-and-strategy/#service", "name": "Research & Strategy", "url": "https://oblique.so/services/research-and-strategy/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "@id": "https://oblique.so/services/brand-and-identity/#service", "name": "Brand & Identity", "url": "https://oblique.so/services/brand-and-identity/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "@id": "https://oblique.so/services/digital-products/#service", "name": "Digital Products", "url": "https://oblique.so/services/digital-products/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "@id": "https://oblique.so/services/motion-and-content/#service", "name": "Motion & Content", "url": "https://oblique.so/services/motion-and-content/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "@id": "https://oblique.so/services/development-and-ai/#service", "name": "Development & AI", "url": "https://oblique.so/services/development-and-ai/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "@id": "https://oblique.so/services/experiential-design/#service", "name": "Experiential", "url": "https://oblique.so/services/experiential-design/"}}]}}, {"@type": "Person", "@id": "https://oblique.so/about/#josie", "name": "Josie Rigali", "jobTitle": "Founder", "worksFor": {"@id": "https://oblique.so/#organization"}, "url": "https://oblique.so/about/"}, {"@type": "WebSite", "@id": "https://oblique.so/#website", "name": "Oblique", "url": "https://oblique.so/", "publisher": {"@id": "https://oblique.so/#organization"}, "inLanguage": "en-US"}]}</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="panel wordmark" href="/"><video class="logo-loop" poster="/media/oblique-logo-v2-poster.webp" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1"><source src="/media/oblique-logo-v2-loop.mov" type='video/quicktime; codecs="hvc1"'><source src="/media/oblique-logo-v2-loop.webm" type="video/webm"></video><span class="vh">Oblique, home</span></a>
+    <nav class="tabs" aria-label="Site"><ul><li><a href="/work/">Partnerships</a></li><li><a href="/services/">Approach</a></li><li><a href="/articles/" aria-current="page">Articles</a></li></ul></nav>
+    <form class="panel signup" action="https://formspree.io/f/mwlojpbb" method="POST" data-send>
+      <label class="vh" for="signup-email">Email</label>
+      <div class="signup-row">
+        <input id="signup-email" type="email" name="email" placeholder="Email" autocomplete="email" required>
+        <input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="_subject" value="Mailing list: new email from oblique.so (Article: When Does Your Company Need a Design System?)">
+        <input type="hidden" name="form" value="Mailing list">
+        <button class="btn" type="submit">Contact us</button>
+      </div>
+      <p class="note" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="post" aria-labelledby="cs-title">
+<section class="wrap cs-hero post-hero" aria-label="Article heading">
+  <p class="label crumbs"><a href="/articles/">Articles</a><span class="kind">Design Systems</span><span>2 min read</span></p>
+  <div class="cs-head">
+    <h1 class="cs-title post-title" id="cs-title">When Does Your Company Need a Design System?</h1>
+    <p class="big cs-line">Decide whether a design system is worth maintaining. Audit repeated components, plan a pilot and measure adoption across design and engineering.</p>
+  </div>
+  <div class="lead-media"><figure class="media-fig"><div class="media fit-wide"><picture><source type="image/webp" srcset="/media/work/robin/08-robin-brand-guide-controls.webp 1600w, /media/work/robin/08-robin-brand-guide-controls-960.webp 960w" sizes="(min-width: 960px) 62vw, 100vw"><img src="/media/work/robin/08-robin-brand-guide-controls.jpg" alt="Brand guide page: yellow, blue, green and red buttons, toggles, segmented controls and the tab bar" width="1600" height="1285" style="object-position: 50% 0" fetchpriority="high"></picture></div><figcaption class="label">Buttons and controls from the <a href="/work/robin/">robin*</a> brand guide, an Oblique client engagement.</figcaption></figure></div>
+  <dl class="facts"><div class="fact"><dt class="label">By</dt><dd><a href="/about/" rel="author">Oblique</a></dd></div><div class="fact"><dt class="label">Published</dt><dd><time datetime="2026-12-07">December 7, 2026</time></dd></div><div class="fact"><dt class="label">Reading time</dt><dd>2 min</dd></div><div class="fact"><dt class="label">Category</dt><dd><a href="/articles/#design-systems">Design Systems</a></dd></div></dl>
+</section>
+<section class="wrap chapter post-body" aria-label="Article text">
+  <div class="chapter-label post-side"><nav class="toc" aria-labelledby="toc-title"><h2 class="label" id="toc-title">In this article</h2><ol><li><a href="#what-makes-a-component-library-a-design-system">What makes a component library a design system?</a></li><li><a href="#how-do-you-assess-readiness">How do you assess readiness?</a></li><li><a href="#what-should-the-first-release-include">What should the first release include?</a></li><li><a href="#who-maintains-the-system">Who maintains the system?</a></li><li><a href="#how-do-you-measure-the-return">How do you measure the return?</a></li></ol></nav></div>
+  <div class="chapter-body prose">
+<p>Build a design system when teams repeatedly solve the same interface problems and someone can maintain the shared solution. Company size is a weak threshold. A small team shipping several related products may benefit sooner than a large team running one stable marketing site.</p>
+<p>Look at the last accessibility fix. How many places did someone have to update, and how many did they miss?</p>
+<h2 id="what-makes-a-component-library-a-design-system">What makes a component library a design system?</h2>
+<p>A library supplies reusable parts. A design system also describes when to use those parts, how they behave, what happens when content changes and who resolves exceptions. Its value depends on whether those decisions survive implementation.</p>
+<p>Take a date field. Figma may show its default, focused and error states. Engineering still needs to know which formats are accepted, how an invalid date is announced, whether typed input survives an error and what happens when a date crosses a time zone.</p>
+<p>A shared specification makes those decisions inspectable. A tested implementation makes them reusable.</p>
+<h2 id="how-do-you-assess-readiness">How do you assess readiness?</h2>
+<p>Review a recent release with design, engineering and support. Collect examples from production alongside the source files. Group components by purpose before comparing appearance.</p>
+<div class="table-wrap t-fit" data-label="Table 1"><table role="table"><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Signal</th><th scope="col" role="columnheader">Useful response</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell" data-label="Signal">Similar controls behave differently across teams</td><td role="cell" data-label="Useful response">Document the expected interaction and assign ownership</td></tr><tr role="row"><td role="cell" data-label="Signal">Every campaign needs new colors in dozens of files</td><td role="cell" data-label="Useful response">Introduce semantic design tokens for recurring roles</td></tr><tr role="row"><td role="cell" data-label="Signal">The same accessibility defect keeps returning</td><td role="cell" data-label="Useful response">Repair the shared implementation and add regression coverage</td></tr><tr role="row"><td role="cell" data-label="Signal">Product structure changes weekly</td><td role="cell" data-label="Useful response">Standardize stable foundations and defer unstable patterns</td></tr><tr role="row"><td role="cell" data-label="Signal">Nobody has time to maintain releases</td><td role="cell" data-label="Useful response">Limit the scope until ownership is funded</td></tr></tbody></table></div>
+<p>Some differences are legitimate. A destructive account action and a routine preference change may look similar while requiring different confirmation behavior. Record why the exception exists.</p>
+<h2 id="what-should-the-first-release-include">What should the first release include?</h2>
+<p>Choose a frequently used component with a known failure. A form field is often more informative than a logo or a color palette because it requires decisions across design, content, engineering and accessibility.</p>
+<p>Define labels, hints, validation timing, error recovery, keyboard behavior, focus visibility and long translations. Map Figma variants to component properties. Use semantic tokens such as text-error so a theme change can preserve intent. Test contrast in every supported theme.</p>
+<p>Publish a working example, usage guidance and a migration note. Pilot it in two different journeys. If the second team needs to detach the component immediately, investigate the missing requirement before expanding the library.</p>
+<p>The <a href="https://designsystem.digital.gov/maturity-model/" rel="noopener">U.S. Web Design System maturity model</a> offers a reference for incremental adoption. Use <a href="https://www.w3.org/TR/WCAG22/" rel="noopener">WCAG 2.2</a> when defining accessibility checks. Test assembled pages too. Accessible components can still appear in a confusing reading order.</p>
+<h2 id="who-maintains-the-system">Who maintains the system?</h2>
+<p>Name a design owner and an engineering owner. Give product teams a way to propose changes with a real use case. Record decisions, release changes with migration guidance and give deprecated versions an explicit retirement plan.</p>
+<p>Budget for documentation, support, testing and migration. A beautifully organized file can create extra work if production continues to use older components indefinitely.</p>
+<h2 id="how-do-you-measure-the-return">How do you measure the return?</h2>
+<p>Count eligible production instances using the supported version. Track repeat defects, implementation time for comparable tasks and unresolved exceptions. Include maintenance hours. A rising component count can simply mean the library is accumulating duplicates.</p>
+<p><a href="#contact">Ask Oblique to review one repeated interaction</a> across your product. The resulting inventory can help determine whether a shared component, a smaller set of standards or a full design system warrants investment.</p>
+  </div>
+</section>
+<section class="wrap chapter" id="share" aria-labelledby="share-title">
+  <h2 class="label chapter-label" id="share-title">Share</h2>
+  <div class="chapter-body"><ul class="share" role="list"><li><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Foblique.so%2Farticles%2Fwhen-to-build-a-design-system%2F" target="_blank" rel="noopener">LinkedIn<span class="vh"> (share this article, opens in a new tab)</span></a></li><li><a href="https://x.com/intent/post?url=https%3A%2F%2Foblique.so%2Farticles%2Fwhen-to-build-a-design-system%2F&amp;text=When%20Does%20Your%20Company%20Need%20a%20Design%20System%3F" target="_blank" rel="noopener">X<span class="vh"> (share this article, opens in a new tab)</span></a></li><li><!--email_off--><a href="mailto:?subject=When%20Does%20Your%20Company%20Need%20a%20Design%20System%3F&amp;body=When%20Does%20Your%20Company%20Need%20a%20Design%20System%3F%3A%20https%3A%2F%2Foblique.so%2Farticles%2Fwhen-to-build-a-design-system%2F">Email<span class="vh"> (share this article)</span></a><!--/email_off--></li><li><button class="copy-link" type="button" data-url="https://oblique.so/articles/when-to-build-a-design-system/" hidden>Copy link</button></li></ul><p class="vh" role="status" aria-live="polite" id="copy-status"></p></div>
+</section>
+<section class="wrap chapter" id="author" aria-labelledby="author-title">
+  <h2 class="label chapter-label" id="author-title">About the author</h2>
+  <div class="chapter-body"><p class="big">Oblique</p><p>Oblique is an independent design and technology studio in Los Angeles, founded by Josie Rigali. It works across research and strategy, brand and identity, digital products, motion and content, development and AI, and experiential design.</p><p><a href="/about/">About Oblique and its founder</a></p></div>
+</section>
+</article>
+<section class="wrap chapter" aria-labelledby="related-services"><h2 class="label chapter-label" id="related-services">Related services</h2><div class="chapter-body"><ul class="ticks"><li><a href="/services/digital-products/">Digital Products</a>: UX/UI design, digital product strategy, e-commerce, design systems, interactive websites and prototyping.</li></ul></div></section>
+<section class="wrap chapter" aria-labelledby="related-work"><h2 class="label chapter-label" id="related-work">Related case studies</h2><div class="chapter-body"><ul class="ticks"><li><a href="/work/neutrogena/">Neutrogena</a>: An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development. Completed during Josie's tenure at Kenvue.</li><li><a href="/work/robin/">robin*</a>: A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens. Oblique client engagement.</li><li><a href="/work/sapphire/">Sapphire Studios</a>: Agency and creator portals for a TikTok Marketing Partner. Part-time role at Sapphire Studios, before Oblique.</li></ul></div></section>
+<section class="ask" id="contact" aria-labelledby="ask-title">
+  <div class="ask-inner">
+    <h2 id="ask-title">Review one repeated interaction</h2>
+    <div>
+      <p>Ask Oblique to review one repeated interaction across your product. Projects begin with a conversation about your objectives, constraints and opportunities.</p>
+      <form class="inquiry" action="https://formspree.io/f/mwlojpbb" method="POST" data-send style="margin-top: var(--space-21)">
+        <label class="label" for="ask-email">Your email</label>
+        <div class="inquiry-row">
+          <input id="ask-email" type="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+          <input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="_subject" value="Article inquiry: Review one repeated interaction (from When Does Your Company Need a Design System?)">
+          <input type="hidden" name="form" value="Article inquiry: when-to-build-a-design-system">
+          <button class="btn" type="submit">Talk to Oblique about your project</button>
+        </div>
+        <p class="note" role="status" aria-live="polite"></p>
+      </form>
+      <p class="label" style="margin-top: var(--space-13)">Or write to <!--email_off--><a href="mailto:hello@oblique.so?subject=Review%20one%20repeated%20interaction">hello@oblique.so</a><!--/email_off--></p>
+    </div>
+  </div>
+</section>
+<section class="wrap chapter related-articles" aria-labelledby="related-articles-title">
+  <h2 class="label chapter-label" id="related-articles-title">Related articles</h2>
+  <div class="chapter-body"><div class="cards article-cards">
+<article class="practice article-card" data-cat="ux-research" aria-labelledby="card-what-is-a-ux-audit">
+  <a class="card-media" href="/articles/what-is-a-ux-audit/" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="/media/work/selig/01-audit-pages.webp 1600w, /media/work/selig/01-audit-pages-960.webp 960w" sizes="(min-width: 960px) 36vw, (min-width: 720px) 50vw, 100vw"><img class="card-img" src="/media/work/selig/01-audit-pages.jpg" alt="" width="1600" height="989" loading="lazy" decoding="async"></picture></a>
+  <p class="label card-meta"><span class="card-cat">UX Research</span><time datetime="2026-12-07">December 7, 2026</time><span>3 min read</span></p>
+  <h3 id="card-what-is-a-ux-audit"><a href="/articles/what-is-a-ux-audit/">What Is a UX Audit and When Does Your Business Need One?</a></h3>
+  <p>See how a UX audit identifies usability problems, ranks fixes and helps you decide when to test with users before investing in a redesign.</p>
+</article>
+<article class="practice article-card" data-cat="brand-strategy" aria-labelledby="card-brand-strategy-and-ux-design">
+  <a class="card-media" href="/articles/brand-strategy-and-ux-design/" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="/media/work/slopdate/06-slopdate-v1-brand-board.webp 1600w, /media/work/slopdate/06-slopdate-v1-brand-board-960.webp 960w" sizes="(min-width: 960px) 36vw, (min-width: 720px) 50vw, 100vw"><img class="card-img" src="/media/work/slopdate/06-slopdate-v1-brand-board.jpg" alt="" width="1600" height="1000" loading="lazy" decoding="async"></picture></a>
+  <p class="label card-meta"><span class="card-cat">Brand Strategy</span><time datetime="2026-12-07">December 7, 2026</time><span>3 min read</span></p>
+  <h3 id="card-brand-strategy-and-ux-design"><a href="/articles/brand-strategy-and-ux-design/">Brand Strategy and UX Design: Why Businesses Need Both</a></h3>
+  <p>Turn a brand promise into navigation, content and interaction decisions. See how to brief a combined branding and UX design project.</p>
+</article>
+  </div><p><a href="/articles/">All articles</a></p></div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="footer-inner label">
+    <p>© 2026 Oblique</p>
+    <nav class="footer-links" aria-label="Footer"><a href="/work/">Partnerships</a> <a href="/services/">Approach</a> <a href="/articles/">Articles</a> <a href="/about/">About</a> <!--email_off--><a href="mailto:hello@oblique.so">hello@oblique.so</a><!--/email_off--></nav>
+  </div>
+</footer>
+<script src="/work/work.js?v=9f781df221" defer></script>
+</body>
+</html>

@@ -442,39 +442,150 @@ figure.media-fig > figcaption, figure.diagram > figcaption { padding-top: var(--
 /* Phones: the email field's built-in width (its default size) held the panel at 333 px; it now starts from zero and fills the row, as on the home page. */
 @media (max-width: 719px) { .signup { min-width: 0; } .signup input[type="email"] { width: 0; } }
 
-/* Oblique Insights (2026-12-02): the article page and the index, from the case study parts. Running text keeps the measure and the 1.618 line;
-   headings use the card title weights; quotes take the ink rule the decisions use; references and the transcript sit in the same chapter grid. */
+/* Articles (2026-12-07; first written as Oblique Insights, 2026-12-02): the article page, the landing page and the cards, from the case
+   study parts and the practice cards. Running text keeps the measure and the 1.618 line; tables and figures take the content column. */
 .prose > * + * { margin-top: var(--space-21); }
-.prose h2 { margin-top: var(--space-55); font-weight: 900; font-size: var(--t-big); line-height: var(--lh-mid); letter-spacing: -0.02em; color: var(--ink); }
+.prose h2 { margin-top: var(--space-55); font-weight: 700; font-size: var(--t-big); line-height: var(--lh-mid); letter-spacing: -0.01em; color: var(--ink); text-wrap: balance; }
 .prose h3 { margin-top: var(--space-34); font-weight: 700; font-size: var(--t-body); line-height: var(--lh-mid); color: var(--ink); }
 .prose h2 + *, .prose h3 + * { margin-top: var(--space-13); }
-.prose p, .prose ul, .prose ol, .prose blockquote, .prose details { max-width: var(--measure); }
+.prose > :first-child { margin-top: 0; }
+.prose p, .prose ul, .prose ol, .prose blockquote, .prose h2, .prose h3 { max-width: var(--measure); }
+.prose a { color: var(--ink); }
+.prose a:hover { color: var(--blue); }
 .prose ul { list-style: disc; padding-left: 1.2em; }
 .prose ol { list-style: decimal; padding-left: 1.4em; }
-.prose li + li { margin-top: var(--space-8); }
+.prose li + li, .prose li > ul, .prose li > ol { margin-top: var(--space-8); }
+.prose ul.checklist { list-style: none; padding-left: 0; }
+.prose .checklist li { display: grid; grid-template-columns: 1.5em minmax(0, 1fr); padding: var(--space-8) 0; border-top: 1px solid var(--line); color: var(--ink); }
+.prose .checklist li + li { margin-top: 0; }
+.prose .checklist li:last-child { border-bottom: 1px solid var(--line); }
+.prose .box { color: var(--dusk); }
 .prose strong { font-weight: 700; color: var(--ink); }
-.prose blockquote { margin: var(--space-34) 0 0; padding: var(--space-13) 0 0 var(--space-21); border-left: 2px solid var(--ink); color: var(--ink); font-size: var(--t-big); font-weight: 500; line-height: var(--lh-mid); }
+.prose code { padding: 0.1em 0.3em; background: var(--frost); font-family: var(--font-mono); font-size: 0.88em; color: var(--ink); }
+.prose blockquote { margin: var(--space-34) 0 0; padding: var(--space-5) 0 var(--space-5) var(--space-21); border-left: 2px solid var(--ink); color: var(--ink); font-size: var(--t-big); font-weight: 500; line-height: var(--lh-mid); }
+.prose .callout { max-width: var(--measure); padding: var(--space-21); background: var(--frost); color: var(--ink); }
 .prose figure, .prose .gallery { margin-top: var(--space-34); padding-top: 0; }
-.prose :target, .refs :target { scroll-margin-top: var(--space-89); }
+.prose :target, .refs :target { scroll-margin-top: var(--space-34); }
+/* Tables: an ink rule on top, hairline rows, mono column heads. Should a table ever be wider than its box it scrolls sideways inside it,
+   and work.js then lets the box take keyboard focus. */
+.table-wrap { margin-top: var(--space-34); overflow-x: auto; border-top: 2px solid var(--ink); }
+.prose table { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: var(--lh-mid); }
+@media (min-width: 720px) { .prose table { min-width: 30rem; } }
+.prose caption { caption-side: bottom; padding-top: var(--space-13); text-align: left; font-size: var(--t-label); line-height: var(--lh-text); color: var(--grey); }
+.prose th, .prose td { padding: var(--space-13) var(--space-21) var(--space-13) 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.prose th { font-family: var(--font-mono); font-size: var(--t-label); font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); }
+.prose td:first-child { color: var(--ink); font-weight: 500; }
+.prose th:last-child, .prose td:last-child { padding-right: 0; }
+.prose .right { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.prose .center { text-align: center; }
+/* Phones: figures tables and two-column tables fit the screen as they are; a table of three or more text columns is set row by row,
+   each cell under its column's name, so nothing is scrolled sideways. */
+@media (max-width: 719px) {
+  .prose th, .prose td { padding-right: var(--space-13); }
+  .t-stack thead { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .t-stack table, .t-stack tbody, .t-stack tr, .t-stack td { display: block; }
+  .t-stack tr { padding: var(--space-13) 0; border-bottom: 1px solid var(--line); }
+  .t-stack td { padding: var(--space-5) 0; border: 0; }
+  .t-stack td::before { content: attr(data-label); display: block; font-family: var(--font-mono); font-size: var(--t-label); font-weight: 400; line-height: var(--lh-mid); letter-spacing: 0.1em; text-transform: uppercase; color: var(--dusk); }
+  .t-stack td:first-child { font-size: var(--t-body); }
+}
 sup.cite { font-family: var(--font-mono); font-size: 0.7em; line-height: 0; }
 sup.cite a { text-decoration: none; padding: 0 0.15em; color: var(--blue); }
 .refs { list-style: decimal; padding-left: 1.4em; max-width: var(--measure); }
-.refs li { padding: var(--space-8) 0; border-top: 1px solid var(--line); color: var(--ink); }
+.refs li { padding: var(--space-8) 0; border-top: 1px solid var(--line); color: var(--ink); font-size: 1rem; line-height: var(--lh-mid); }
 .refs li:last-child { border-bottom: 1px solid var(--line); }
 .refs li:target { background: var(--frost); }
-.refs .back { margin-left: var(--space-8); font-family: var(--font-mono); font-size: var(--t-label); letter-spacing: 0.1em; text-transform: uppercase; color: var(--dusk); }
-.transcript summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; font-family: var(--font-mono); font-size: var(--t-label); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); }
-.transcript[open] summary { margin-bottom: var(--space-13); }
-.transcript p + p { margin-top: var(--space-13); }
 .film video { width: 100%; height: auto; background: var(--ink); }
-.post-list { display: grid; gap: 0; }
-.post-card { padding: var(--space-21) 0; border-top: 1px solid var(--line); }
-.post-card:last-child { border-bottom: 1px solid var(--line); }
-.post-card .label { display: flex; flex-wrap: wrap; gap: var(--space-13); color: var(--dusk); }
-.post-card h3 { margin-top: var(--space-8); font-weight: 900; font-size: var(--t-big); line-height: var(--lh-mid); letter-spacing: -0.02em; text-transform: uppercase; color: var(--ink); }
-.post-card h3 a { text-decoration: none; }
-.post-card h3 a:hover, .post-card h3 a:focus-visible { text-decoration-line: underline; }
-.post-card p:not(.label) { margin-top: var(--space-8); max-width: var(--measure); }
+
+/* The article heading: the case study panel, with the title in sentence case at a size a long question can hold, and no first-screen
+   height, so the text starts sooner. */
+main:has(> .post > .cs-hero) { --cols: minmax(0, 472fr) minmax(0, 769fr); }
+@media (min-width: 960px) { main:has(> .post > .cs-hero) { --margin: var(--space-55); } }
+@media (min-width: 1200px) { main:has(> .post > .cs-hero) { --margin: var(--space-89); } }
+.cs-hero .post-title { max-width: 24ch; font-size: clamp(2rem, 4.4vw, 3.75rem); line-height: 1.05; letter-spacing: -0.03em; text-transform: none; overflow-wrap: break-word; text-wrap: balance; }
+.post-hero > .cs-head { min-height: 0; gap: var(--space-34); padding-top: var(--space-34); }
+@media (min-width: 960px) { .post-hero > .cs-head { padding-top: var(--space-55); } }
+.post-hero .fact a { color: inherit; }
+.draft-banner { margin-top: var(--space-13); padding-block: var(--space-13); background: var(--ink); color: var(--white); }
+.draft-banner a { color: var(--white); }
+.draft-banner a:hover { color: var(--line); }
+.review-anchor { scroll-margin-top: var(--space-34); }
+
+/* The text: the contents list in the side column (it stays in view on wide screens), the text in the content column as one block. */
+.post-body > .chapter-body { min-width: 0; }
+.toc ol { margin-top: var(--space-13); list-style: none; padding: 0; }
+.toc li { border-top: 1px solid var(--line); }
+.toc li:last-child { border-bottom: 1px solid var(--line); }
+.toc a { display: block; padding: var(--space-8) 0; color: var(--grey); font-family: var(--font-sans); font-size: 1rem; line-height: var(--lh-mid); letter-spacing: 0; text-transform: none; text-decoration: none; }
+.toc a:hover, .toc a:focus-visible, .toc a[aria-current="true"] { color: var(--ink); text-decoration-line: underline; }
+.toc h2 { color: var(--ink); }
+@media (min-width: 960px) {
+  .post-body > .chapter-body { display: block; grid-column: 2; grid-row: 1; }
+  .post-side { align-self: start; position: sticky; top: var(--space-34); max-height: calc(100vh - 2 * var(--space-34)); overflow-y: auto; padding-right: var(--space-34); }
+}
+.share { display: flex; flex-wrap: wrap; gap: var(--space-5) var(--space-34); }
+.share a, .copy-link { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--ink); font-family: var(--font-mono); font-size: var(--t-label); letter-spacing: 0.1em; text-transform: uppercase; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 0.35em; cursor: pointer; }
+.share a:hover, .copy-link:hover { color: var(--blue); }
+
+/* Cards: the practice card (image at 1.618:1, title, text) with a label row for category, date and reading time, and the title in sentence case. */
+.practice .card-meta { display: flex; flex-wrap: wrap; gap: var(--space-5) var(--space-13); margin-top: var(--space-13); max-width: none; color: var(--dusk); }
+.card-meta .card-cat { color: var(--ink); }
+.article-card h2, .article-card h3 { margin-top: var(--space-8); font-weight: 700; font-size: 1.375rem; line-height: var(--lh-mid); letter-spacing: -0.01em; text-transform: none; text-wrap: balance; }
+.articles-list { padding-top: var(--space-21); }
+.list-title { padding: var(--space-21) 0 0; border-top: 1px solid var(--line); color: var(--ink); }
+@media (min-width: 960px) { .related-articles .chapter-body > .cards { grid-column: 1 / -1; margin-top: var(--space-34); } }
+.related-articles .cards { margin-top: 0; }
+
+/* The landing page: intro, the category filter, the featured article beside its image, then the grid. */
+.articles-top .approach-intro { padding-bottom: var(--space-21); }
+.filter { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-8) var(--space-21); min-width: 0; margin: 0; padding: var(--space-13) 0 var(--space-21); border: 0; border-top: 1px solid var(--line); }
+.filter legend { float: left; padding: 0; color: var(--dusk); }
+.filter-row { display: flex; flex-wrap: wrap; gap: var(--space-8); }
+.filter-chip { position: relative; display: inline-flex; }
+.filter-chip input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.filter-chip > span { display: inline-flex; align-items: center; gap: var(--space-8); min-height: 2.75rem; padding: 0 var(--space-13); background: var(--frost); color: var(--ink); font-family: var(--font-mono); font-size: var(--t-label); letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; }
+.filter-chip .n { color: var(--dusk); }
+.filter-chip:hover > span { outline: 2px solid var(--ink); outline-offset: 2px; }
+.filter-chip input:checked + span { background: var(--ink); color: var(--white); }
+.filter-chip input:checked + span .n { color: var(--line); }
+.filter-chip input:focus-visible + span { outline: 2.618px solid var(--blue); outline-offset: 3px; }
+.featured { display: grid; grid-template-areas: "media" "text"; gap: var(--space-21) var(--gap); padding: var(--space-21) 0 var(--space-34); border-top: 1px solid var(--line); }
+.featured-media { grid-area: media; display: block; }
+.featured-text { grid-area: text; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-13); }
+.featured .card-meta { display: flex; flex-wrap: wrap; gap: var(--space-5) var(--space-13); color: var(--dusk); }
+.featured h2 { font-weight: 700; font-size: var(--t-section); line-height: 1.05; letter-spacing: -0.03em; color: var(--ink); text-wrap: balance; }
+.featured h2 a { color: inherit; text-decoration: none; }
+.featured h2 a:hover, .featured h2 a:focus-visible { text-decoration-line: underline; text-decoration-thickness: 2px; }
+.featured p:not(.label) { max-width: var(--measure); }
+@media (min-width: 960px) {
+  .featured { grid-template-columns: minmax(0, 514fr) minmax(0, 837fr); grid-template-areas: "text media"; padding-bottom: var(--space-55); }
+  .featured-text { padding-right: var(--space-34); }
+  .featured-text > p:last-child { margin-top: auto; }
+}
+/* The filter without scripts: the checked category hides the other cards. The featured article sits above the grid while All is on;
+   under a category it gives way to its own card in the grid, so a category shows every article it holds and nothing else. */
+.article-card.is-featured { display: none; }
+.articles:has(.filter input:not(#f-all):checked) .article-card.is-featured { display: block; }
+.articles:has(.filter input:not(#f-all):checked) .featured-wrap { display: none; }
+.articles:has(.filter input:not(#f-all):checked) .list-title { border-top: 0; padding-top: 0; }
+.articles:has(#f-ux-research:checked) .article-card:not([data-cat="ux-research"]),
+.articles:has(#f-product-design:checked) .article-card:not([data-cat="product-design"]),
+.articles:has(#f-artificial-intelligence:checked) .article-card:not([data-cat="artificial-intelligence"]),
+.articles:has(#f-brand-strategy:checked) .article-card:not([data-cat="brand-strategy"]),
+.articles:has(#f-motion-design:checked) .article-card:not([data-cat="motion-design"]),
+.articles:has(#f-design-systems:checked) .article-card:not([data-cat="design-systems"]),
+.articles:has(#f-creative-technology:checked) .article-card:not([data-cat="creative-technology"]),
+.articles:has(#f-culture:checked) .article-card:not([data-cat="culture"]) { display: none !important; }
+
+/* Newsletter (Substack): a chapter with the ink button. Until the publication address is set it is built hidden; on this computer the
+   script shows it with a dashed outline and the reason, as the home page shows its unfinished parts. */
+.newsletter .btn { margin-top: var(--space-8); }
+.newsletter-more { display: flex; flex-wrap: wrap; gap: var(--space-5) var(--space-21); }
+.substack-embed { display: block; width: 100%; max-width: 30rem; border: 1px solid var(--line); background: var(--white); }
+.is-draft { outline: 1px dashed var(--dusk); outline-offset: 4px; }
+.is-draft[data-draft]::after { content: "Hidden on the live site. It needs: " attr(data-draft); grid-column: 1 / -1; margin-top: var(--space-21); font-family: var(--font-mono); font-size: var(--t-label); line-height: var(--lh-mid); letter-spacing: 0.1em; text-transform: uppercase; color: var(--red); }
+
+/* Three tabs (Articles joins Partnerships and Approach): below 480 they no longer fit beside the logo, so they take their own row under it. */
+@media (max-width: 479px) { .tabs { order: 2; flex-basis: 100%; margin-left: 0; overflow-x: auto; scrollbar-width: none; } .tabs::-webkit-scrollbar { display: none; } .signup { order: 3; } }
 /* Responsive stills (2026-12-02): the builder wraps case study images in <picture> for WebP; the picture adds no box of its own. */
 picture { display: contents; }
-main:has(> .post > .cs-hero) { --cols: minmax(0, 472fr) minmax(0, 769fr); }

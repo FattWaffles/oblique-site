@@ -58,6 +58,58 @@
     label();
   });
 
+  /* Unfinished parts (2026-12-07, as on the home page): built hidden with data-draft, so the live site never shows them; on this computer
+     (localhost, 127.0.0.1, a file) or with ?drafts in the address they show, outlined, with what they need. */
+  var host = location.hostname;
+  if (location.protocol === 'file:' || host === 'localhost' || host === '127.0.0.1' || host === '[::1]' || /[?&]drafts\b/.test(location.search)) {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-draft][hidden]'), function (el) { el.hidden = false; el.classList.add('is-draft'); });
+  }
+
+  /* Articles (2026-12-07). The category filter works without this script (radio buttons and CSS); here it gains a spoken count and an
+     address per category (/articles/#ux-research), which the category links on article pages use. */
+  var filter = document.querySelector('.filter');
+  if (filter) {
+    var status = document.getElementById('filter-status');
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.articles-list .article-card'));
+    var tell = function (input, speak) {
+      var all = input.value === 'all';
+      var n = cards.filter(function (c) { return all || c.getAttribute('data-cat') === input.value; }).length;
+      var name = input.parentNode.textContent.replace(/\s*\d+\s*$/, '').trim();
+      if (speak && status) status.textContent = all ? 'Showing all ' + n + ' articles' : 'Showing ' + n + (n === 1 ? ' article' : ' articles') + ' in ' + name;
+      if (window.history && history.replaceState) history.replaceState(null, '', all ? location.pathname + location.search : '#' + input.value);
+    };
+    filter.addEventListener('change', function (e) { if (e.target && e.target.name === 'category') tell(e.target, true); });
+    var wanted = location.hash ? document.getElementById('f-' + location.hash.slice(1)) : null;
+    if (wanted && wanted.name === 'category') wanted.checked = true;
+  }
+
+  /* Tables: a table wider than its box scrolls sideways inside it. Only then does the box become a named region that takes keyboard
+     focus, so the arrow keys can scroll it; a table that fits adds no stop to the tab order. */
+  var wraps = Array.prototype.slice.call(document.querySelectorAll('.table-wrap'));
+  var fitTables = function () {
+    wraps.forEach(function (w) {
+      if (w.scrollWidth > w.clientWidth + 1) { w.tabIndex = 0; w.setAttribute('role', 'region'); w.setAttribute('aria-label', w.getAttribute('data-label') || 'Table'); }
+      else { w.removeAttribute('tabindex'); w.removeAttribute('role'); w.removeAttribute('aria-label'); }
+    });
+  };
+  if (wraps.length) { fitTables(); window.addEventListener('resize', fitTables); }
+
+  /* Copy link: shown only where the clipboard can be written. */
+  document.querySelectorAll('.copy-link').forEach(function (btn) {
+    if (!navigator.clipboard || !navigator.clipboard.writeText) return;
+    var said = document.getElementById('copy-status');
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      var say = function (text) {
+        btn.textContent = text; if (said) said.textContent = text;
+        setTimeout(function () { btn.textContent = 'Copy link'; if (said) said.textContent = ''; }, 3000);
+      };
+      /* A browser can refuse the clipboard: say so, so the press is never met with silence. */
+      navigator.clipboard.writeText(btn.getAttribute('data-url')).then(function () { say('Link copied'); })
+        .catch(function () { say('Could not copy'); });
+    });
+  });
+
   if (!window.fetch) return;
   document.querySelectorAll('form[data-send]').forEach(function (form) {
     var note = form.querySelector('.note');
