@@ -288,6 +288,8 @@
      (review 2026-11-27: at a fixed 97 they wrapped to four lines below about 1,436 wide). */
   /* Phones and tablets since 2026-11-27 (Josie: "the mobile version needs the same animation for the hero copy"): the headline lands stacked above the copy,
      34 above it, sized so FOR BRANDS fills the column, at most the hero's own size (60 on a 390 phone, where the column gives 63). */
+  /* Phones and tablets again since 2026-12-08 (Josie: "we don't need the text animation for the hero type on mobile"): below 960 the headline stays in the
+     hero and the landing copy is not drawn, so the intro starts with the copy. */
   .intro { position: relative; container-type: inline-size; }
   .intro > .intro-head { display: block; font-family: var(--font-display); font-weight: 900; font-size: min(var(--t-hero), calc(100cqi / 5.29)); line-height: var(--lh-tight); letter-spacing: -0.08em; text-transform: uppercase; color: var(--ink); visibility: hidden; }
   @media (max-width: 959px) {
@@ -295,6 +297,10 @@
     .intro > .intro-head { order: -1; margin-bottom: var(--space-34); }
   }
   .intro-head > span { display: block; white-space: nowrap; }
+  @media (max-width: 959px) {
+    .intro > .intro-head { display: none; }
+    html.moving .hero h1, html.moved .hero h1 { opacity: 1; }
+  }
   html.moved .intro-head { visibility: visible; }
   /* Opacity, so screen readers keep the one h1 in its place; the landed copy and the rolling letters are aria-hidden (review 2026-11-27). */
   html.moving .hero h1, html.moved .hero h1 { opacity: 0; }
@@ -1164,7 +1170,7 @@
 </script>
 
 <script>
-  /* Headline move (2026-11-27). Desktop only (960 and up).
+  /* Headline move (2026-11-27). Desktop only (960 and up); below 960 it does not run (Josie, 2026-12-08).
      Each letter slides inside a mask cut to its line, from the tops of the capitals to the lowest point of the round letters, and keeps its size,
      colour and opacity. Letter i of a run (spaces take no slot): delay 10 ms x i, duration 500 + 80 x i ms, ease in-out quart. Each later letter
      starts a moment later and travels longer, so the letters pass their midpoints 50 ms apart and the run settles from the left.
@@ -1307,6 +1313,7 @@
       align();
     };
     var move = function () {
+      if (!wide()) return;
       align();
       if (still) { root.classList.add('moved'); return; }
       var floor = hero.getBoundingClientRect().bottom;
@@ -1378,6 +1385,6 @@
     });
   })();
 </script>
-<script src="/golden-grid.js?v=1d4999d177" defer></script>
+<script src="/golden-grid.js?v=d69f9acd83" defer></script>
 </body>
 </html>

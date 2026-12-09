@@ -2,7 +2,11 @@
 
    Grid: the frames' layout grid, the rule in the golden-ratio-design skill (references/05-website-layout.md). 21 equal columns with no gutter between the
    margins (34 from 720 px, 21 below), so the golden split falls on a column edge; the side column (514) in coral and the content column (837) in blue,
-   with the gutter (21, or 13 on phones) between, the same 514fr / 837fr split the sections use. Inside the 1680 wrap, like the pages.
+   with the gutter (21) between, the same 514fr / 837fr split the sections use. Inside the 1680 wrap, like the pages.
+   Phones (below 720, Josie 2026-12-08: "make the mobile version of the grids make sense"): 21 columns in a 348 px screen drew a line every 16 px and read
+   as a dark hatch. Phones get the common phone layout grid instead, 4 columns, on the golden spacing: margins 21 and gutters 13, each column drawn at both
+   edges as Figma draws a column grid, the outer edges in coral. Sections stack on phones, so the 514 / 837 split is not drawn there.
+   Tone (2026-12-08, "like a Figma background"): hairlines at 4 to 8 percent, faint enough to sit behind text at every width.
    It sits under everything (Josie: "underneath the videos"): a fixed layer at z-index -1 over the white page, so text, panels, images and films cover it,
    and it shows through wherever a film is transparent. A film's frost placeholder clears once the film has loaded, for the same reason.
 
@@ -21,9 +25,13 @@
     'html.gg-on body { background: transparent; }',
     '.gg-grid { position: fixed; inset: 0; z-index: -1; pointer-events: none; }',
     '.gg-grid-inner { position: relative; height: 100%; max-width: 1680px; margin-inline: auto; }',
-    '.gg-grid i { position: absolute; top: 0; bottom: 0; width: 1px; margin-left: -0.5px; background: ' + BLUE + '; opacity: 0.09; transform-origin: top; transition: opacity 377ms ease; }',
-    '.gg-grid i.gg-side { background: ' + CORAL + '; opacity: 0.2; }',
-    '.gg-grid i.gg-content { opacity: 0.16; }',
+    '.gg-grid i { position: absolute; top: 0; bottom: 0; width: 1px; margin-left: -0.5px; background: ' + BLUE + '; opacity: 0.045; transform-origin: top; transition: opacity 377ms ease; }',
+    '.gg-grid i.gg-side { background: ' + CORAL + '; opacity: 0.1; }',
+    '.gg-grid i.gg-content { opacity: 0.08; }',
+    '.gg-grid i.gg-phone { display: none; }',
+    'html.gg-narrow .gg-grid i { display: none; }',
+    'html.gg-narrow .gg-grid i.gg-phone { display: block; opacity: 0.06; }',
+    'html.gg-narrow .gg-grid i.gg-phone.gg-side { opacity: 0.1; }',
     '.gg-media-clear { background: transparent !important; }',
     '.gg-media-clear > .slot { background: transparent !important; border-color: transparent !important; }',
     '.gg-frames { position: absolute; left: 0; top: 0; width: 0; height: 0; z-index: 14; pointer-events: none; }',
@@ -34,8 +42,8 @@
     '.gg-frame b:nth-of-type(1) { left: 0; top: 0; } .gg-frame b:nth-of-type(2) { right: 0; top: 0; }',
     '.gg-frame b:nth-of-type(3) { left: 0; bottom: 0; } .gg-frame b:nth-of-type(4) { right: 0; bottom: 0; }',
     '.gg-tag { position: absolute; top: calc(100% + 8px); padding: 3px 5px; background: ' + BLUE + '; color: #FFFFFF; font-family: "IBM Plex Mono", "FK Grotesk Mono", ui-monospace, Menlo, monospace; font-size: 11px; line-height: 14px; letter-spacing: 0.1em; white-space: nowrap; font-variant-numeric: tabular-nums; }',
-    'html.gg-resizing .gg-grid i { opacity: 0.24; }',
-    'html.gg-resizing .gg-grid i.gg-side { opacity: 0.42; }',
+    'html.gg-resizing .gg-grid i, html.gg-resizing.gg-narrow .gg-grid i.gg-phone { opacity: 0.14; }',
+    'html.gg-resizing .gg-grid i.gg-side, html.gg-resizing.gg-narrow .gg-grid i.gg-phone.gg-side { opacity: 0.24; }',
     'html.gg-resizing .gg-frame-border { opacity: 1; }',
     '@media (prefers-reduced-motion: no-preference) {',
     '  .gg-grid i { animation: gg-draw 610ms cubic-bezier(0.382, 0, 0.236, 1) both; animation-delay: calc(var(--n) * 34ms); }',
@@ -61,6 +69,10 @@
     function line(cls) { var i = document.createElement('i'); if (cls) i.className = cls; i.style.setProperty('--n', n++); inner.appendChild(i); return i; }
     for (var k = 0; k <= 21; k++) { var c = line(k === 0 || k === 21 ? 'gg-side' : ''); c.dataset.col = k; cols.push(c); }
     var sideEnd = line('gg-side'), contentStart = line('gg-content');
+    /* Phone grid: 4 columns, both edges of each. */
+    n = 0;
+    var phone = [];
+    for (var j = 0; j < 8; j++) phone.push(line('gg-phone' + (j === 0 || j === 7 ? ' gg-side' : '')));
     body.insertBefore(grid, body.firstChild);
 
     function px(name, fallback) {
@@ -74,6 +86,12 @@
       margin = px('--margin', wide ? 34 : 21);
       var gap = px('--gap', wide ? 21 : 13);
       var iw = inner.clientWidth - 2 * margin;
+      root.classList.toggle('gg-narrow', !wide);
+      if (!wide) {
+        var cw = (iw - 3 * gap) / 4;
+        phone.forEach(function (l, j) { l.style.left = (margin + Math.floor(j / 2) * (cw + gap) + (j % 2) * cw) + 'px'; });
+        return;
+      }
       cols.forEach(function (c) { c.style.left = (margin + iw * c.dataset.col / 21) + 'px'; });
       var side = (iw - gap) * 514 / 1351;
       sideEnd.style.left = (margin + side) + 'px';
