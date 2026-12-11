@@ -14,7 +14,7 @@ Oblique is a founder-led studio, not a conventional marketing agency. It works w
 - LinkedIn: https://www.linkedin.com/company/obliqueso/
 - Practices: Research & Strategy, Brand & Identity, Digital Products, Motion & Content, Development & AI, Experiential
 - Works with: founders, brands, product teams and creative agencies
-- Experience: Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system; Senior Graphic Designer at SalonCentric, part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick. She has also conducted contract UX research for Cengage, designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind.
+- Experience: Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system; Senior Graphic Designer at SalonCentric, part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick. She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind.
 - How to start: write to hello@oblique.so or use the inquiry form on any page; projects begin with a conversation.
 
 ## Practices
@@ -35,7 +35,6 @@ Each case study states its engagement: Oblique client work, or Josephine Rigali'
 - [Neutrogena](https://oblique.so/work/neutrogena/): An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development. (Completed during Josie's tenure at Kenvue, 2023 to 2024)
 - [SalonCentric](https://oblique.so/work/saloncentric/): Catalog, new arrivals and marketing emails for L'Oréal USA's professional beauty distributor. (Completed during Josie's tenure at SalonCentric, 2020 to 2022)
 - [robin*](https://oblique.so/work/robin/): A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens. (Oblique client engagement, 2026, ongoing)
-- [Sapphire Studios](https://oblique.so/work/sapphire/): Agency and creator portals for a TikTok Marketing Partner. (Part-time role at Sapphire Studios, before Oblique, 2024 to 2025)
 - [FoodKick](https://oblique.so/work/foodkick/): Email, social, launch banners and infographics for FreshDirect's same-day delivery service. (Completed during Josie's tenure at FreshDirect, 2016 to 2019)
 - [Brew Dr.](https://oblique.so/work/brewdr/): Responsive flavor pages for Brew Dr. Kombucha's 2023 brand refresh. (Freelance engagement, before Oblique, 2023)
 - [Cengage](https://oblique.so/work/cengage/): Interviews, usability tests and accessibility evaluation across three learning platforms, in a 104-page report. (Contract research for Cengage, before Oblique, 2024 to 2025)

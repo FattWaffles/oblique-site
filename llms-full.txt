@@ -14,7 +14,7 @@ Oblique is a founder-led studio, not a conventional marketing agency. It works w
 - LinkedIn: https://www.linkedin.com/company/obliqueso/
 - Practices: Research & Strategy, Brand & Identity, Digital Products, Motion & Content, Development & AI, Experiential
 - Works with: founders, brands, product teams and creative agencies
-- Experience: Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system; Senior Graphic Designer at SalonCentric, part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick. She has also conducted contract UX research for Cengage, designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind.
+- Experience: Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system; Senior Graphic Designer at SalonCentric, part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick. She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind.
 - How to start: write to hello@oblique.so or use the inquiry form on any page; projects begin with a conversation.
 
 ## Practices
@@ -35,7 +35,6 @@ Each case study states its engagement: Oblique client work, or Josephine Rigali'
 - [Neutrogena](https://oblique.so/work/neutrogena/): An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development. (Completed during Josie's tenure at Kenvue, 2023 to 2024)
 - [SalonCentric](https://oblique.so/work/saloncentric/): Catalog, new arrivals and marketing emails for L'Oréal USA's professional beauty distributor. (Completed during Josie's tenure at SalonCentric, 2020 to 2022)
 - [robin*](https://oblique.so/work/robin/): A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens. (Oblique client engagement, 2026, ongoing)
-- [Sapphire Studios](https://oblique.so/work/sapphire/): Agency and creator portals for a TikTok Marketing Partner. (Part-time role at Sapphire Studios, before Oblique, 2024 to 2025)
 - [FoodKick](https://oblique.so/work/foodkick/): Email, social, launch banners and infographics for FreshDirect's same-day delivery service. (Completed during Josie's tenure at FreshDirect, 2016 to 2019)
 - [Brew Dr.](https://oblique.so/work/brewdr/): Responsive flavor pages for Brew Dr. Kombucha's 2023 brand refresh. (Freelance engagement, before Oblique, 2023)
 - [Cengage](https://oblique.so/work/cengage/): Interviews, usability tests and accessibility evaluation across three learning platforms, in a 104-page report. (Contract research for Cengage, before Oblique, 2024 to 2025)
@@ -226,12 +225,6 @@ A trading app inside Telegram, redesigned around the conversations where trading
 888
 Design tokens named for web, iOS and Android
 Oblique client, 2026, ongoing
-
-### SAPPHIRE STUDIOS More about Sapphire Studios
-Agency and creator portals for a TikTok Marketing Partner, with casting, campaigns, scripts and payments in one place .
-4
-Workflows in one platform: casting, campaigns, scripts and payments
-Before Oblique, 2024 to 2025
 
 ### FOODKICK More about FoodKick
 Campaign design for FreshDirect's same-day delivery service, built to feel quick and local .
@@ -590,7 +583,7 @@ Independent portfolio case study of work completed at Kenvue. Neutrogena and Ski
 ### Related work
 ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films.
 robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens.
-Sapphire Studios : Agency and creator portals for a TikTok Marketing Partner.
+Selig Sealing : A ranked UX audit of a B2B manufacturer's lead-generation website.
 
 ### Does your store need one system?
 We design e-commerce systems that teams can build, maintain and extend. Tell us about your site.
@@ -800,112 +793,6 @@ SalonCentric : Catalog, new arrivals and marketing emails for L'Oréal USA's pro
 
 ### Building a product people use inside a conversation?
 We design products, brands and the documentation that gets them built. Tell us what you are working on.
-Or write to hello@oblique.so
-
----
-URL: https://oblique.so/work/sapphire/
-
-Partnerships Product design 2024 to 2025 Creator marketing
-
-## Sapphire Studios : product design case study
-Digital product design for a creator marketing and campaign management platform .
-The agency portal: creators as cards, for casting. Every screen shows sample data.
-Role
-UX Designer and Project Manager, part time
-Dates
-2024 to 2025
-Teams
-Creative, data and strategy
-Scope
-UX/UI design, enterprise workflows, information architecture, design systems and cross-functional project management
-Engagement
-Part-time role at Sapphire Studios, before Oblique
-Practices
-Digital Products , Research & Strategy
-Designing for both sides of the relationship.
-01
-The problem
-
-### The challenge
-Creator marketing involves a complex relationship between agencies, brands and independent creators.
-Campaign management requires coordination across casting, communication, creative approvals, deliverables and payments.
-The objective was to consolidate these workflows into a coherent digital experience.
-Sapphire Studios produces creator video ads for brands as an official TikTok Marketing Partner . Josie designed web and mobile screens for both sides of the platform and, as project manager, ran timelines, deliverables and handoffs across the creative, data and strategy teams.
-02
-Process
-
-### Product strategy
-Two interconnected portals were designed around the distinct requirements of agency teams and creators.
-The agency experience prioritizes operational visibility and campaign management, while the creator experience reduces complexity and emphasizes relevant information.
-03
-The system
-
-### Interface design
-Flexible data presentation, customizable casting lists and centralized campaign information allow users to adapt the platform to different operational requirements.
-01
-
-#### Faces for casting, rows for administration
-Creators appear as a mosaic of cards for casting, with tags for languages and what they own, and as a list of the same people for bulk work.
-02
-
-#### Casting lists shaped by switches
-Twelve switches determine what a casting list shows, from age and country to TikTok follower count, shoe size and an example video.
-03
-
-#### One page per campaign
-Cost, projected, accepted and paid figures sit at the top. Tabs hold the campaign, scripts, creators, content and payments; the brief sits beside budget, length, format and due dates.
-04
-
-#### Alerts set at the start
-When a campaign is created, each role, from talent managers to account managers, receives its own SMS and email settings.
-05
-
-#### One feed for creators
-The creator portal uses a dark theme and fewer choices, and an announcements feed labels each post as a portal or agency update.
-A new casting list, with the twelve switches.
-The same creators as a list.
-
-### Design system
-A shared visual and functional language establishes consistency across both experiences while accommodating their different information architectures.
-Every input state is drawn once, enabled, disabled, active and error, and every button has its enabled and hover state.
-04
-Product
-Campaign details.
-Create campaign, with notifications for each role.
-Creator profile.
-The creator portal: announcements.
-
-### Login v2
-A calmer entry point, with a creator's own words beside the form.
-The same form runs in a single column on a phone.
-Login v2, desktop.
-Login v2, phone.
-05
-Results
-
-### Deliverables
-An agency portal for web and mobile
-A creator portal
-Login v2 for desktop and phone
-A shared style guide of colors, inputs and buttons
-Timelines, deliverables and handoffs across creative, data and strategy teams
-
-### Scope
-2
-Portals on one style guide: agency and creator
-12
-Switches that shape a casting list
-3
-Teams in every handoff: creative, data and strategy
-Independent portfolio case study of work completed at Sapphire Studios. Sapphire Studios and TikTok are trademarks of their owners, as are any client names in the sample data. Screens show sample data.
-
-### Related work
-Neutrogena : An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development.
-robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens.
-Selig Sealing : A ranked UX audit of a B2B manufacturer's lead-generation website.
-
-### Building a platform with two audiences?
-We design products that serve a team and its partners at once. Tell us who uses yours.
 Or write to hello@oblique.so
 
 ---
@@ -1323,7 +1210,7 @@ Independent portfolio case study of freelance work. Selig is a trademark of its 
 ### Related work
 Neutrogena : An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development.
 robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens.
-Sapphire Studios : Agency and creator portals for a TikTok Marketing Partner.
+slop.date : A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion.
 
 ### Is your website costing you leads?
 We audit websites page by page and rank every finding for your developers. Tell us about your site.
@@ -1647,7 +1534,7 @@ Founders, brands, product teams and creative agencies
 Engagements
 Focused projects, creative sprints and ongoing studio partnerships
 Related work
-robin* , Neutrogena , Sapphire Studios
+robin* , Neutrogena
 01
 What it is
 
@@ -1674,7 +1561,7 @@ Annotated frames, named tokens and specifications with redlines accompany every 
 04
 
 #### Two audiences on one platform
-Experiences designed side by side share one system while serving different needs, as in the Sapphire Studios agency and creator portals.
+Experiences designed side by side share one system while serving different needs.
 03
 Deliverables
 
@@ -1691,7 +1578,6 @@ Industries
 ### Industries and work
 Fintech: robin*
 Skincare e-commerce: Neutrogena
-Creator marketing: Sapphire Studios
 Beverage: Brew Dr.
 Professional beauty: SalonCentric
 05
@@ -1721,10 +1607,8 @@ Related work
 ### Case studies
 robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens.
 Neutrogena : An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development.
-Sapphire Studios : Agency and creator portals for a TikTok Marketing Partner.
 robin*
 Neutrogena
-Sapphire Studios
 07
 Questions
 
@@ -2143,10 +2027,10 @@ Founder
 Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology.
 Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
 She founded Oblique to bring these disciplines into a single creative practice, exploring the space between design, human behavior and technology.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 
 ### Work on this site
-Oblique's studio work includes robin* , slop.date and the 2026 ProfitMind brand exploration. The ProfitMind case study also covers Josephine Rigali's earlier UX research for the company. Other selected work comes from her roles at Kenvue, SalonCentric and FreshDirect, contract research for Cengage, a part-time role at Sapphire Studios, and freelance projects for Brew Dr. and Selig Sealing.
+Oblique's studio work includes robin* , slop.date and the 2026 ProfitMind brand exploration. The ProfitMind case study also covers Josephine Rigali's earlier UX research for the company. Other selected work comes from her roles at Kenvue, SalonCentric and FreshDirect, contract research for Cengage, and freelance projects for Brew Dr. and Selig Sealing.
 03
 Working together
 
@@ -2297,7 +2181,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
@@ -2376,7 +2260,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
@@ -2451,7 +2335,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
@@ -2530,7 +2414,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
@@ -2607,7 +2491,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
@@ -2687,7 +2571,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
@@ -2696,7 +2580,6 @@ Digital Products : UX/UI design, digital product strategy, e-commerce, design sy
 ### Related case studies
 Neutrogena : An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development. Completed during Josie's tenure at Kenvue.
 robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens. Oblique client engagement.
-Sapphire Studios : Agency and creator portals for a TikTok Marketing Partner. Part-time role at Sapphire Studios, before Oblique.
 
 ### Review one repeated interaction
 Ask Oblique to review one repeated interaction across your product. Projects begin with a conversation about your objectives, constraints and opportunities.
@@ -2760,7 +2643,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
@@ -2795,7 +2678,7 @@ Articles Artificial Intelligence 2 min read
 
 ## How to Integrate AI Into Existing Business Workflows
 Map a workflow, compare AI with simpler automation and calculate review costs before rolling out an AI integration across your business.
-The campaign setup form from the agency portal Josie designed at Sapphire Studios , before Oblique.
+A billboard from Oblique's 2026 brand exploration for ProfitMind , an AI-powered retail intelligence platform.
 By
 Josephine Rigali , Founder of Oblique
 Published
@@ -2840,14 +2723,13 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
 Development & AI : Creative development, AI-powered interfaces, agentic applications, workflow automation and technology integrations.
 
 ### Related case studies
-Sapphire Studios : Agency and creator portals for a TikTok Marketing Partner. Part-time role at Sapphire Studios, before Oblique.
 ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films. UX research from December 2025, before Oblique; brand exploration by Oblique, 2026.
 
 ### Discuss an AI integration
@@ -2918,7 +2800,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
