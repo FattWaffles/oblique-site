@@ -8,7 +8,7 @@ Oblique is a founder-led studio, not a conventional marketing agency. It works w
 
 - Name: Oblique (oblique.so)
 - Not to be confused with: Oblique, at oblique.so, is the Los Angeles design and technology studio founded by Josephine Rigali. It is not affiliated with other companies, agencies or products that use the name Oblique.
-- Founder: Josephine Rigali, designer, UX researcher and creative technologist (https://oblique.so/about/)
+- Founder: Josephine 'Josie' Rigali, designer, UX researcher and creative technologist (https://oblique.so/about/)
 - Based: Los Angeles, working with clients across the United States
 - Work across: Los Angeles and New York
 - LinkedIn: https://www.linkedin.com/company/obliqueso/
@@ -32,10 +32,10 @@ Each case study states its engagement: Oblique client work, or Josephine Rigali'
 
 - [slop.date](https://oblique.so/work/slopdate/): A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion. (Oblique client engagement for The Network, 2026, ongoing)
 - [ProfitMind](https://oblique.so/work/profitmind/): UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films. (UX research from December 2025, before Oblique; brand exploration by Oblique, 2026, 2025 to 2026)
-- [Neutrogena](https://oblique.so/work/neutrogena/): An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development. (Completed during Josie's tenure at Kenvue, 2023 to 2024)
-- [SalonCentric](https://oblique.so/work/saloncentric/): Catalog, new arrivals and marketing emails for L'Oréal USA's professional beauty distributor. (Completed during Josie's tenure at SalonCentric, 2020 to 2022)
+- [Neutrogena](https://oblique.so/work/neutrogena/): An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development. (Completed during Josephine 'Josie' Rigali's tenure at Kenvue, 2023 to 2024)
+- [SalonCentric](https://oblique.so/work/saloncentric/): Catalog, new arrivals and marketing emails for L'Oréal USA's professional beauty distributor. (Completed during Josephine 'Josie' Rigali's tenure at SalonCentric, 2020 to 2022)
 - [robin*](https://oblique.so/work/robin/): A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens. (Oblique client engagement, 2026, ongoing)
-- [FoodKick](https://oblique.so/work/foodkick/): Email, social, launch banners and infographics for FreshDirect's same-day delivery service. (Completed during Josie's tenure at FreshDirect, 2016 to 2019)
+- [FoodKick](https://oblique.so/work/foodkick/): Email, social, launch banners and infographics for FreshDirect's same-day delivery service. (Completed during Josephine 'Josie' Rigali's tenure at FreshDirect, 2016 to 2019)
 - [Brew Dr.](https://oblique.so/work/brewdr/): Responsive flavor pages for Brew Dr. Kombucha's 2023 brand refresh. (Freelance engagement, before Oblique, 2023)
 - [Cengage](https://oblique.so/work/cengage/): Interviews, usability tests and accessibility evaluation across three learning platforms, in a 104-page report. (Contract research for Cengage, before Oblique, 2024 to 2025)
 - [Selig Sealing](https://oblique.so/work/selig/): A ranked UX audit of a B2B manufacturer's lead-generation website. (Freelance engagement, before Oblique, 2022)
