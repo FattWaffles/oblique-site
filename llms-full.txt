@@ -1,0 +1,2950 @@
+# Oblique
+
+> Oblique is an independent design and technology studio in Los Angeles, founded by Josephine Rigali. It works across research and strategy, brand and identity, digital products, motion and content, development and AI, and experiential design.
+
+Oblique is a founder-led studio, not a conventional marketing agency. It works with founders, brands, product teams and creative agencies. Projects begin with a conversation about objectives, constraints and opportunities; engagements are focused projects, creative sprints and ongoing studio partnerships. Contact: hello@oblique.so.
+
+## Key facts
+
+- Name: Oblique (oblique.so)
+- Not to be confused with: Oblique, at oblique.so, is the Los Angeles design and technology studio founded by Josephine Rigali. It is not affiliated with other companies, agencies or products that use the name Oblique.
+- Founder: Josephine Rigali, designer, UX researcher and creative technologist (https://oblique.so/about/)
+- Based: Los Angeles, working with clients across the United States
+- Work across: Los Angeles and New York
+- LinkedIn: https://www.linkedin.com/company/obliqueso/
+- Practices: Research & Strategy, Brand & Identity, Digital Products, Motion & Content, Development & AI, Experiential
+- Works with: founders, brands, product teams and creative agencies
+- Experience: Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system; Senior Graphic Designer at SalonCentric, part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick. She has also conducted contract UX research for Cengage, designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind.
+- How to start: write to hello@oblique.so or use the inquiry form on any page; projects begin with a conversation.
+
+## Practices
+
+- [Research & Strategy](https://oblique.so/services/research-and-strategy/): Understanding the relationship between people, products and businesses. User research, competitive analysis, usability testing, UX audits, brand positioning and product strategy.
+- [Brand & Identity](https://oblique.so/services/brand-and-identity/): Developing visual and verbal systems that give businesses a recognizable point of view. Brand identity, art direction, typography, creative direction, brand guidelines and campaign development.
+- [Digital Products](https://oblique.so/services/digital-products/): Designing technology around the people who use it. UX/UI design, digital product strategy, e-commerce, design systems, interactive websites and prototyping.
+- [Motion & Content](https://oblique.so/services/motion-and-content/): Extending identity through movement, narrative and visual experimentation. Motion graphics, 3D animation, brand films, product demonstrations, editorial content and digital campaigns.
+- [Development & AI](https://oblique.so/services/development-and-ai/): Exploring the space between design and engineering. Creative development, AI-powered interfaces, agentic applications, workflow automation and technology integrations.
+- [Experiential](https://oblique.so/services/experiential-design/): Bringing digital identities into physical environments. Brand activations, installations, exhibitions, pop-ups, environmental graphics and event experiences.
+
+## Case studies
+
+Each case study states its engagement: Oblique client work, or Josephine Rigali's work before Oblique (in house, contract or freelance).
+
+- [slop.date](https://oblique.so/work/slopdate/): A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion. (Oblique client engagement for The Network, 2026, ongoing)
+- [ProfitMind](https://oblique.so/work/profitmind/): UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films. (UX research from December 2025, before Oblique; brand exploration by Oblique, 2026, 2025 to 2026)
+- [Neutrogena](https://oblique.so/work/neutrogena/): An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development. (Completed during Josie's tenure at Kenvue, 2023 to 2024)
+- [SalonCentric](https://oblique.so/work/saloncentric/): Catalog, new arrivals and marketing emails for L'Oréal USA's professional beauty distributor. (Completed during Josie's tenure at SalonCentric, 2020 to 2022)
+- [robin*](https://oblique.so/work/robin/): A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens. (Oblique client engagement, 2026, ongoing)
+- [Sapphire Studios](https://oblique.so/work/sapphire/): Agency and creator portals for a TikTok Marketing Partner. (Part-time role at Sapphire Studios, before Oblique, 2024 to 2025)
+- [FoodKick](https://oblique.so/work/foodkick/): Email, social, launch banners and infographics for FreshDirect's same-day delivery service. (Completed during Josie's tenure at FreshDirect, 2016 to 2019)
+- [Brew Dr.](https://oblique.so/work/brewdr/): Responsive flavor pages for Brew Dr. Kombucha's 2023 brand refresh. (Freelance engagement, before Oblique, 2023)
+- [Cengage](https://oblique.so/work/cengage/): Interviews, usability tests and accessibility evaluation across three learning platforms, in a 104-page report. (Contract research for Cengage, before Oblique, 2024 to 2025)
+- [Selig Sealing](https://oblique.so/work/selig/): A ranked UX audit of a B2B manufacturer's lead-generation website. (Freelance engagement, before Oblique, 2022)
+
+## Articles
+
+Research, analysis and perspectives on user experience, product design, artificial intelligence, branding and emerging technology from Oblique, a Los Angeles-based design studio. Written by Josephine Rigali.
+
+- [Can AI Design Your Whole Website? Where a Designer Earns Their Fee](https://oblique.so/articles/can-ai-design-your-website/): AI can build a working website. Learn which tasks to automate, how to protect brand originality and what to ask a designer who uses AI. (Creative Technology, 2026-12-03)
+- [What Is a UX Audit and When Does Your Business Need One?](https://oblique.so/articles/what-is-a-ux-audit/): See how a UX audit identifies usability problems, ranks fixes and helps you decide when to test with users before investing in a redesign. (UX Research, 2026-11-12)
+- [How Much Does a UX Audit Cost?](https://oblique.so/articles/ux-audit-cost/): Estimate a UX audit budget using worked examples for expert review, user testing and retesting. Compare quotes by scope and deliverables. (UX Research, 2026-10-22)
+- [How to Design AI Products That Users Can Understand and Trust](https://oblique.so/articles/ai-product-design-user-trust/): Design AI interfaces that help people inspect evidence, catch mistakes and override recommendations. Follow a worked pricing dashboard example. (Artificial Intelligence, 2026-10-01)
+- [UX Research Methods for Startups With Limited Time and Budget](https://oblique.so/articles/ux-research-for-startups/): Choose between interviews, usability tests and analytics. Use a sample one-week research plan to decide what your startup should build next. (UX Research, 2026-09-10)
+- [When Does Your Company Need a Design System?](https://oblique.so/articles/when-to-build-a-design-system/): Decide whether a design system is worth maintaining. Audit repeated components, plan a pilot and measure adoption across design and engineering. (Design Systems, 2026-08-19)
+- [Brand Strategy and UX Design: Why Businesses Need Both](https://oblique.so/articles/brand-strategy-and-ux-design/): Turn a brand promise into navigation, content and interaction decisions. See how to brief a combined branding and UX design project. (Brand Strategy, 2026-07-28)
+- [How to Integrate AI Into Existing Business Workflows](https://oblique.so/articles/ai-integration-business-workflows/): Map a workflow, compare AI with simpler automation and calculate review costs before rolling out an AI integration across your business. (Artificial Intelligence, 2026-07-09)
+- [How to Evaluate AI-Generated Recommendations in Product Interfaces](https://oblique.so/articles/evaluating-ai-generated-recommendations/): Use a practical scorecard to test correct acceptance, harmful reliance, comprehension and recovery in AI-assisted product decisions. (UX Research, 2026-06-16)
+
+## Studio
+
+- [About Oblique and its founder, Josephine Rigali](https://oblique.so/about/)
+- [Approach](https://oblique.so/services/)
+- [Partnerships](https://oblique.so/work/)
+- [Articles](https://oblique.so/articles/)
+- [Articles feed (RSS)](https://oblique.so/articles/feed.xml)
+
+# Full text of every page
+
+---
+URL: https://oblique.so/
+
+## World building for brands : Oblique, a branding, UX and creative studio in Los Angeles
+A silent reel loops behind the headline: the Oblique logo builds, then work for Cengage, Pureology, ProfitMind, FoodKick and robin*. Play
+Oblique is a brand incubator where late night dreams, create irl relationships in both digital and analog. Building everything from websites, brands, strategy, video and brand events for consumer brands and the agencies they hire. Los Angeles, New York. Recent Partnerships with Profitmind, Neutrogena, and Quote On.
+World building for brands
+
+### Partnerships
+
+#### PROFITMIND More about PROFITMIND
+UX research and brand exploration for an AI-powered retail intelligence platform .
+8
+Iterations of the brain mark
+Research before Oblique, brand by Oblique, 2025 to 2026
+
+#### NEUTROGENA More about NEUTROGENA
+An accessible e-commerce design system for Neutrogena.com, documented for development at scale .
+184
+Pages of specification handed to development
+Before Oblique, 2023 to 2024
+
+#### SALONCENTRIC More about SALONCENTRIC
+A modular email system for L’Oréal USA’s professional beauty distributor, with the call to action in the first screen .
+18
+Emails across catalog, new arrivals and marketing templates
+Before Oblique, 2020 to 2022
+
+#### ROBIN* More about ROBIN*
+A trading app inside Telegram, redesigned around the conversations where trading already happens .
+888
+Design tokens named for web, iOS and Android
+Oblique client, 2026, ongoing
+
+#### FOODKICK More about FOODKICK
+Campaign design for FreshDirect’s same-day delivery service, built to feel quick and local .
+5
+Formats in one voice: email, social, banners, infographics and wraps
+Before Oblique, 2016 to 2019 All case studies
+
+### Approach
+Design is a form of thinking. The medium is secondary.
+Our practice brings together research, strategy, creative direction and technology to understand problems, develop ideas and build the systems that bring them to life.
+
+#### Research & Strategy
+Understanding the relationship between people, products and businesses.
+User research, competitive analysis, usability testing, UX audits, brand positioning and product strategy.
+Example Selig Sealing
+
+#### Brand & Identity
+Developing visual and verbal systems that give businesses a recognizable point of view.
+Brand identity, art direction, typography, creative direction, brand guidelines and campaign development.
+Example ProfitMind
+
+#### Digital Products
+Designing technology around the people who use it.
+UX/UI design, digital product strategy, e-commerce, design systems, interactive websites and prototyping.
+Example robin*
+
+#### Motion & Content
+Extending identity through movement, narrative and visual experimentation.
+Motion graphics, 3D animation, brand films, product demonstrations, editorial content and digital campaigns.
+Example slop.date
+
+#### Development & AI
+Exploring the space between design and engineering.
+Creative development, AI-powered interfaces, agentic applications, workflow automation and technology integrations.
+Example Pattern generator
+
+#### Experiential
+Bringing digital identities into physical environments.
+Brand activations, installations, exhibitions, pop-ups, environmental graphics and event experiences.
+Example Neutrogena The full approach
+
+### IRL
+Events, pop-ups and installations
+The internet is not the only place brands exist.
+We explore how visual identities and digital experiences translate into physical environments through installations, exhibitions, events and brand activations.
+Spaces create opportunities for interaction that cannot be replicated through a screen. Experiential design at Oblique .
+
+####
+,
+
+####
+,
+
+####
+,
+
+### Articles
+Research, analysis and perspectives
+Featured Creative Technology December 3, 2026 4 min read
+
+#### Can AI Design Your Whole Website? Where a Designer Earns Their Fee
+AI can build a working website. Learn which tasks to automate, how to protect brand originality and what to ask a designer who uses AI.
+UX Research November 12, 2026 3 min read
+
+#### What Is a UX Audit and When Does Your Business Need One?
+See how a UX audit identifies usability problems, ranks fixes and helps you decide when to test with users before investing in a redesign.
+UX Research October 22, 2026 2 min read
+
+#### How Much Does a UX Audit Cost?
+Estimate a UX audit budget using worked examples for expert review, user testing and retesting. Compare quotes by scope and deliverables. View all articles
+
+### What are you building?
+Start a conversation.
+Josephine Rigali, founder
+hello@oblique.so
+
+#### New projects
+We work with founders, brands, product teams and creative agencies on projects that require independent thinking and multidisciplinary execution.
+Whether you’re developing a new identity, reconsidering an existing product or exploring an emerging technology, we’d like to hear about it.
+hello@oblique.so Book a call
+
+#### Working together
+Projects begin with a conversation about your objectives, constraints and opportunities.
+We offer focused project engagements, creative sprints and ongoing studio partnerships.
+
+#### Studio
+Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development. She founded Oblique to bring these disciplines into a single creative practice, exploring the space between design, human behavior and technology.
+About Oblique and its founder
+
+#### Channels
+LinkedIn
+Instagram
+
+---
+URL: https://oblique.so/work/
+
+## Partnerships : case studies
+Oblique client engagements, and Josie's earlier work in house, on contract and freelance
+
+### SLOP.DATE More about slop.date
+A brand exploration for an AI dating service, built from glass, chrome and inflated hearts .
+3
+User interviews before any design
+Oblique client, 2026, ongoing
+
+### PROFITMIND More about ProfitMind
+UX research and brand exploration for an AI-powered retail intelligence platform .
+8
+Iterations of the brain mark
+Research before Oblique, brand by Oblique, 2025 to 2026
+
+### NEUTROGENA More about Neutrogena
+An accessible e-commerce design system for Neutrogena.com, documented for development at scale .
+184
+Pages of specification handed to development
+Before Oblique, 2023 to 2024
+
+### SALONCENTRIC More about SalonCentric
+A modular email system for L'Oréal USA's professional beauty distributor, with the call to action in the first screen .
+18
+Emails across catalog, new arrivals and marketing templates
+Before Oblique, 2020 to 2022
+
+### ROBIN* More about robin*
+A trading app inside Telegram, redesigned around the conversations where trading already happens .
+888
+Design tokens named for web, iOS and Android
+Oblique client, 2026, ongoing
+
+### SAPPHIRE STUDIOS More about Sapphire Studios
+Agency and creator portals for a TikTok Marketing Partner, with casting, campaigns, scripts and payments in one place .
+4
+Workflows in one platform: casting, campaigns, scripts and payments
+Before Oblique, 2024 to 2025
+
+### FOODKICK More about FoodKick
+Campaign design for FreshDirect's same-day delivery service, built to feel quick and local .
+5
+Formats in one voice: email, social, banners, infographics and wraps
+Before Oblique, 2016 to 2019
+
+### BREW DR. More about Brew Dr.
+Responsive flavor pages for Brew Dr. Kombucha's 2023 brand refresh, built on its illustrated world .
+4
+Taste notes rated on every flavor page: fruity, spicy, floral and herbal
+Before Oblique, 2023
+
+### CENGAGE More about Cengage
+Before
+8 clicks
+After
+2 clicks
+An Open eBook button in the main navigation
+Enterprise UX research across three learning platforms, synthesized into scorecards for setting priorities .
+104
+Pages in the research report
+Before Oblique, 2024 to 2025
+
+### SELIG SEALING More about Selig Sealing
+A B2B website UX audit for a packaging manufacturer, with every finding ranked for developers .
+31
+Findings, ranked for developer handoff
+Before Oblique, 2022
+
+### What are you building?
+We work with founders, brands, product teams and creative agencies on projects that require independent thinking and multidisciplinary execution.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/work/slopdate/
+
+Partnerships Brand exploration 2026, ongoing Consumer AI
+
+## slop.date : brand exploration case study
+A brand exploration investigating human connection in the age of artificial intelligence .
+Client
+The Network
+Started
+October 2026, ongoing
+Status
+An ongoing brand exploration, in review
+Scope
+User research, brand positioning, verbal identity, art direction, 3D visual development and motion design
+Engagement
+Oblique client engagement for The Network
+Practices
+Brand & Identity , Research & Strategy , Motion & Content , Development & AI
+Synthetic objects. Real feelings.
+01
+The problem
+
+### The premise
+Online dating has become an exercise in self-presentation. People construct profiles, curate personalities and make increasingly consequential decisions through interfaces designed around limited information.
+slop.date introduces AI into that existing dynamic, raising questions about authenticity, compatibility and how people communicate who they are.
+On slop.date, people paste one prompt into their AI agent, and the agent drafts their profile and signs them up.
+02
+Process
+
+### Research
+Initial user interviews explored perceptions of AI-mediated dating, existing frustrations with dating platforms and barriers to understanding the product.
+The research identified a need to communicate the value of the experience before introducing its technical mechanics.
+Three interviews and a map of the live product came before any design.
+
+### Positioning
+Rather than presenting artificial intelligence as a solution to human relationships, the brand acknowledges the absurdity of using technology to navigate something fundamentally human.
+Less performance. More personality.
+03
+The mark
+
+### The first direction
+Brand v1, October 2026: a melted glass wordmark in electric blue.
+The October wordmark and the November heart objects are both in review with the client.
+04
+The system
+
+### Visual language
+Glass, chrome and inflated heart forms contrast synthetic materials with familiar symbols of affection.
+The identity moves between digital abstraction and the intimacy of ordinary life, exploring the tension between artificial environments and genuine emotion.
+01
+
+#### Hearts as the system
+A family of chrome, glass and inflated hearts, designed and art directed by Oblique, carries the brand across screens, posters and film.
+02
+
+#### A voice with less performance
+The proposed lines are plain and dry: less performance, more personality.
+The heart objects.
+Lens windows render each heart as pixels, halftone or contour.
+05
+Out in the world
+
+### Motion
+Three-dimensional objects become a flexible visual vocabulary through movement, distortion and changes in perspective.
+The motion system extends this language into digital campaigns, product experiences and brand communications.
+The studies were made in Blender: the hearts turn in open sky while lens windows appear and disappear.
+The heart cluster loop. The lens-window composition follows a study by Luis Bizarro.
+06
+Results
+
+### Deliverables
+Three user interviews and a map of the live product
+Positioning and verbal identity
+Brand v1: a melted glass wordmark
+A family of chrome, glass and inflated heart objects
+Blender motion studies, seven versions of the heart cluster film
+
+### Results
+2 of 2
+People interviewed whose hand-off to their AI agent stalled before any value
+2 of 2
+Said the home page does not explain what slop.date is or who it is for
+
+### Scope
+3
+User interviews before any design
+30
+Hearts in the cluster film
+7
+Versions of the heart cluster film
+An ongoing brand exploration. The heart objects were produced as AI models from Oblique's designs.
+
+### Related work
+ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films.
+robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens.
+SalonCentric : Catalog, new arrivals and marketing emails for L'Oréal USA's professional beauty distributor.
+
+### Introducing something new?
+We develop brands from the first interview to the launch film. Tell us what you are starting.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/work/profitmind/
+
+Partnerships UX research and brand exploration 2025 to 2026 Retail AI
+
+## ProfitMind : UX research and brand exploration case study
+UX research and brand exploration for an AI-powered retail intelligence platform .
+Role
+UX Researcher, from December 2025
+Brand work
+Oblique exploration, October 2026
+Status
+Brand exploration
+Scope
+AI UX research, brand identity exploration, creative direction, product visualization, motion design and launch assets
+Engagement
+UX research from December 2025, before Oblique; brand exploration by Oblique, 2026
+Practices
+Research & Strategy , Brand & Identity , Development & AI , Motion & Content , Experiential
+Making intelligence actionable.
+01
+The problem
+
+### The challenge
+Retail businesses operate within an increasingly complex ecosystem of pricing, merchandising and inventory decisions. The challenge is not necessarily a lack of data, but the ability to interpret it and determine what requires action.
+ProfitMind uses AI agents to identify and prioritize commercial opportunities within that ecosystem.
+02
+Process
+
+### Research
+The research investigated how retail professionals interact with AI-generated recommendations, how trust is established within an interface and what information users need before making a business decision.
+These considerations informed the visual exploration and communication strategy.
+Josie worked with ProfitMind as a UX researcher from December 2025, on AI prompting research and usability work. In October 2026, Oblique developed the brand exploration around the product's ranked list of opportunities.
+03
+The mark
+
+### Visual identity
+The identity explores the relationship between computational intelligence and human decision-making.
+The existing brain mark was reconstructed through eight iterations, establishing a geometric foundation that could translate across digital interfaces, motion and physical environments.
+Every curve now sits on a construction circle, so the mark holds its shape from a browser tab to a booth wall.
+04
+The system
+
+### Design language
+The visual system draws from computational interfaces and editorial typography, balancing technical precision with accessibility.
+Typography, color, iconography and motion function as interconnected elements rather than independent brand assets.
+The product speaks like a terminal: $ runs a command, > asks a question, and every answer stays short. A 27-second setup film walks through the system, drawing the brain mark point by point before the headers and tabular figures.
+General Sans for headlines and interface
+Newsreader for editorial lines
+IBM Plex Mono for figures and prompts
+Ink
+#011F52
+Mint
+#5CF7A5
+White
+#FFFFFF
+Charcoal
+#292929
+The setup flow film, November 2026.
+05
+Product
+Executive summary, a product visualization with sample figures.
+The AI opportunities card, with sample figures.
+06
+Out in the world
+
+### Brand applications
+The exploration extends across product interfaces, digital marketing, sales materials, environmental graphics and motion.
+More than 25 applications demonstrate how the identity can operate at different scales and within different contexts.
+A website for desktop and mobile
+A sales deck and a one-pager
+A booth, roll-up and badges
+Three posters, two billboards and a bus shelter
+A welcome kit, app icons and product screens
+Billboard: a buyer's question, set as a terminal prompt.
+Bus shelter: the brand line.
+07
+Results
+
+### Deliverables
+AI UX research on prompting and trust
+A brain mark reconstructed over eight iterations on geometric construction
+A type and color system
+Product interface visualizations with sample data
+A key visual film and a setup flow film
+More than 25 launch assets, from billboards to a trade show booth
+
+### Scope
+8
+Iterations of the brain mark
+25+
+Launch assets, from billboards to a booth
+~10
+People on the cross-functional team
+Brand exploration by Oblique; the UX research predates the studio. ProfitMind is a trademark of its owner. Product figures shown are sample data.
+
+### Related work
+slop.date : A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion.
+robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens.
+FoodKick : Email, social, launch banners and infographics for FreshDirect's same-day delivery service.
+
+### Building an AI product?
+We research, brand and visualize products people need to trust. Tell us what you are building.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/work/neutrogena/
+
+Partnerships E-commerce design system 2023 to 2024 Skincare
+
+## Neutrogena : e-commerce design system case study
+A digital brand refresh and accessible e-commerce design system for Neutrogena's North American market .
+The redesigned homepage, live by December 1, 2023. Captured by the Wayback Machine: archive .
+Role
+Art Director and E-commerce Creative Lead, Kenvue
+Dates
+July 2023 to June 2024
+Team
+Three: design, a project manager and a developer
+Scope
+Art direction, e-commerce UX/UI, design systems, accessibility, creative development and technical documentation
+Engagement
+Completed during Josie's tenure at Kenvue
+Practices
+Digital Products , Research & Strategy , Experiential
+Consistency at scale.
+01
+The problem
+
+### The challenge
+A global consumer brand operates across an extensive network of digital touchpoints. Without a cohesive design system, individual experiences can become increasingly disconnected over time.
+The objective was to establish a consistent visual and functional language across Neutrogena's digital ecosystem.
+Josie led the work as Art Director and E-commerce Creative Lead at Kenvue, with one project manager and one developer. Every page had to be assembled in the site's page builder, so each decision had to hold up as a reusable component.
+Before: September 2023. Archive .
+After: December 2023. Archive .
+02
+Process
+
+### Research and audit
+The project began with an evaluation of existing regional websites, interface components, accessibility standards and technical constraints.
+The audit identified inconsistencies across page structures, color usage and reusable components.
+Mockups of the homepage, a product page and an article page then set the direction for the full store.
+03
+The system
+
+### Design strategy
+The redesign introduced a more restrained visual hierarchy, allowing product imagery and educational content to take precedence.
+A consistent system of typography, spacing, navigation and interface components established continuity across the shopping experience.
+01
+
+#### A black logo bar
+The header moved from white to a solid black bar, giving the logo a fixed position on every page.
+02
+
+#### Square, full-width buttons
+Buttons run the full width of their column with square corners, a departure from the 4 px radius in the company's shared guide.
+03
+
+#### One style across site and email
+The same type, spacing and button rules carry from the homepage into email templates.
+04
+
+#### Accessibility in the spec
+The color contrast audit sits inside the specification, beside the components it affects.
+
+### Accessibility
+Color contrast was evaluated against WCAG 2.1 AA standards and incorporated into the design documentation.
+Accessibility was treated as a foundational component of the system rather than a separate design exercise.
+Neutrogena's brand colors and their tint steps in motion. A motion study made by Oblique in 2026, after the project.
+04
+Product
+The same system on a phone, December 2023. Archive .
+A page from the specification: developer notes for a product listing page.
+05
+Out in the world
+
+### Beyond e-commerce
+The visual language extended into email marketing, Skin360 and experiential design, establishing continuity between digital and physical brand interactions.
+Josie designed the black and white Skin360 interface used in 2023 and 2024, and a 3D site plan for the SkinU Boost Bus event.
+Skin360, in the black and white interface.
+SkinU Boost Bus: the 3D site plan.
+06
+Results
+
+### Deliverables
+Audit of regional homepages, components and color contrast
+Homepage, product page and article page designs
+A design system of type, spacing, navigation and components for the site's page builder
+Email templates in the same system
+The black and white Skin360 interface
+A 184-page specification with redlines and developer notes
+A 3D site plan for the SkinU Boost Bus event
+
+### Development handoff
+The final 184-page specification translated the design system into detailed component documentation, page layouts, accessibility considerations and implementation guidance.
+Each module was designed around the capabilities of the existing website infrastructure.
+It documents every page and component with redlines and developer notes, the audit of homepages by country and component outliers, the color contrast check, and the proposed homepage, product page and article designs.
+
+### Outcome
+The square, full-width buttons converted better than the team expected, and the work was recognized in team meetings.
+The redesign was live on neutrogena.com by December 2023, within five months of Josie joining, and the system supported new launches into 2024.
+
+### Results
+10 to 15%
+Conversion lift from square, full-width buttons
+Design target
+10+
+Page templates rebuilt in the new system
+Design targets are goals set for the work, not measured results.
+
+### Scope
+184
+Pages of specification and redlines handed to development
+3
+Surfaces in one system: site, email and Skin360
+3
+People on the redesign team
+Independent portfolio case study of work completed at Kenvue. Neutrogena and Skin360 are trademarks of their owners. Site captures are from the Wayback Machine.
+
+### Related work
+ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films.
+robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens.
+Sapphire Studios : Agency and creator portals for a TikTok Marketing Partner.
+
+### Does your store need one system?
+We design e-commerce systems that teams can build, maintain and extend. Tell us about your site.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/work/saloncentric/
+
+Partnerships CRM and campaign design 2020 to 2022 Professional beauty
+
+## SalonCentric : CRM and campaign design case study
+Digital campaign design and modular email systems for L'Oréal USA's professional beauty distribution business .
+Four animated headers from the new arrivals emails, May to October.
+Role
+Senior Graphic Designer, SalonCentric (L'Oréal USA)
+Dates
+March 2020 to November 2022
+Audience
+Salon professionals, in store, online and in the app
+Scope
+Digital art direction, CRM design, campaign development, modular templates, illustration and motion graphics
+Engagement
+Completed during Josie's tenure at SalonCentric
+Practices
+Digital Products , Motion & Content , Brand & Identity
+A system for recurring communication.
+01
+The problem
+
+### The challenge
+Recurring marketing campaigns require a balance between visual consistency, seasonal relevance and commercial objectives.
+The existing email architecture prioritized product volume at the expense of information hierarchy and primary calls to action.
+SalonCentric, part of L'Oréal USA, sells professional hair color, care and tools to salons, and email is how it announces what is new. Its monthly catalog and new arrivals emails had become one long scroll of products, with the Shop all button far below the fold.
+As Senior Graphic Designer, Josie redesigned the templates and the campaigns that ran through them, across email, web, SMS and social, with motion for brands including Redken, Biolage and Matrix.
+02
+Process
+
+### Design process
+Three iterations of the catalog template explored content prioritization, modular layouts and the relationship between editorial storytelling and promotional messaging.
+The final direction established a clearer hierarchy, introducing the primary call to action within the initial viewport.
+The first iteration had no consistent theme for the hero, and banners long enough to fragment the email. The second aligned the banners, but the hero's call to action fell below the fold and a product section competed with the email's single purpose: opening the catalog. The final template, used from the July 2022 catalog onward, resolves both.
+The original email's problems, annotated beside the redesign.
+The original template, two iterations and the final July to October catalogs.
+03
+The system
+
+### Visual system
+Reusable components created consistency across catalog announcements, product launches and marketing communications.
+Seasonal illustration and animated graphics introduced visual variation without compromising the underlying structure.
+01
+
+#### The call to action in the first screen
+The catalog button sits above the fold, beneath three steps anyone can follow: open app, scroll down, tap on catalog.
+02
+
+#### A season in every hero
+Each month has a hand-drawn line pattern in the brand's purple, pink and teal, from citrus in July to bats and spider webs in October.
+03
+
+#### Headers in motion
+New arrivals emails open on a looping animated header: flowers for May, beach umbrellas for summer, falling leaves, and a cat on a broomstick for Halloween.
+04
+
+#### A tighter product grid
+Products sit three across, each with its brand, name and a Shop now link, so a dozen appear before the Shop all button.
+05
+
+#### Room for what is current
+Uniform banners below the products lead to education classes, events and the marketplace, so a new promotion fits without a new layout.
+04
+Product
+
+### Applications
+The system extended across email, web, SMS and social communications, supporting a range of promotional and educational initiatives.
+Text sign-ups, credit card offers and feedback surveys use the same header, buttons and footer. The class survey includes the name of the class each stylist attended and asks for a score from 0 to 10.
+Shop & Learn brought the system to the website and to phones as a set of email, web, social and SMS templates.
+Shop & Learn: email and web templates.
+05
+Results
+
+### Deliverables
+Catalog, new arrivals and marketing email templates: 18 emails
+Three iterations to the final catalog template
+Four animated new arrivals headers
+A hand-drawn hero pattern for each month
+SMS sign-up, survey and seller rating emails
+Shop & Learn templates for email, web, social and SMS
+
+### Scope
+18
+Emails in three families: catalog, new arrivals and marketing
+3
+Iterations to the final catalog template
+4
+Animated headers for new arrivals
+Independent portfolio case study of work completed at SalonCentric. SalonCentric and L'Oréal are trademarks of their owners, as are the product brands shown. Product photography belongs to them.
+
+### Related work
+robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens.
+slop.date : A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion.
+ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films.
+
+### Sending email every month?
+We design email systems that remain recognizable issue after issue. Tell us what you send.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/work/robin/
+
+Partnerships Product design and brand identity 2026, ongoing Fintech
+
+## robin* : product design and brand identity case study
+A trading app inside Telegram, redesigned around the conversations where trading already happens .
+Studio
+Oblique
+Started
+October 2026, ongoing
+Platform
+Telegram mini app and desktop web
+Scope
+Product design, design systems, developer handoff, brand identity and motion
+Engagement
+Oblique client engagement
+Practices
+Digital Products , Brand & Identity , Research & Strategy , Motion & Content
+Never leave Telegram.
+01
+The problem
+
+### The challenge
+Conversations about trading already take place in group chats. The product needed to feel like part of that conversation rather than a separate destination.
+robin is a memecoin and perpetual futures trading app that runs inside Telegram. Trades are placed in the mini app, while the bot delivers alerts and daily summaries to the chat. The launch line states the premise: Never leave Telegram.*
+Inside Telegram: alerts in the chat, a shared trade and $5 sent to a friend to trade.
+02
+Process
+
+### Research
+A review of 16 competitor sites identified one open position: no competitor places a character inside the trading experience.
+The work began by recording the live app and rebuilding it in Figma as a working component library of 60 screens and 122 prototype links, so each later change could be tested against the product in use.
+The review covered styling, marketing, funding and mascots across trading apps and launchpads. robin*'s yellow tile and bird were the only distinctive assets it owned, so the redesign retained both and built on them.
+A map of 12 user flows traced every interaction in the rebuilt app before any screen changed. Five visual rounds followed, leading to the final V5.
+03
+The mark
+
+### A mark that speaks
+The logo became an egg-shaped speech bubble, so the bird's mark reads as a message in a chat.
+04
+The system
+
+### One accent color
+Yellow carries every primary action. Blue, green and red are reserved for state and direction.
+The brand guide contains nine boards, from logo and color to glass, grain, iconography and controls in use.
+From the brand guide: controls in use.
+05
+Product
+
+### Design decisions
+Explain the trade where it happens, and bring other people into the product.
+01
+
+#### Teach perps in place
+Short explanatory sheets appear beside the chart at the moment a user opens a position.
+02
+
+#### Make it social
+A Friends feed, a leaderboard and a send-a-trade flow place other people inside the product.
+The perps chart, the How perps work sheet and the leaderboard.
+06
+Out in the world
+
+### Launch film
+A sizzle film for the social launch, closing on the line Never leave Telegram.
+The launch sizzle film.
+07
+Results
+
+### Deliverables
+A Figma rebuild of the live app: 60 screens and 122 prototype links
+A review of 16 competitor sites
+A map of 12 user flows
+Five visual rounds to the final V5
+65 V5 frames annotated for development, with 888 named design tokens
+A logo, app icons and a nine-board brand guide
+A launch sizzle film
+robinX, a desktop web version across 38 screens
+
+### Developer handoff
+Every V5 frame was annotated for development, with design tokens named for each platform.
+robinX, a desktop web version, carries the same visual language across 38 screens. A group bot that brings signals and leaderboards into chats is proposed, not yet built.
+
+### Results
+3
+Taps from Home to a confirmed trade, matching the live app
+
+### Scope
+65 of 65
+V5 frames annotated for development
+888
+Design tokens named for web, iOS and Android
+5
+Visual rounds to the final V5
+
+### Related work
+slop.date : A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion.
+ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films.
+SalonCentric : Catalog, new arrivals and marketing emails for L'Oréal USA's professional beauty distributor.
+
+### Building a product people use inside a conversation?
+We design products, brands and the documentation that gets them built. Tell us what you are working on.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/work/sapphire/
+
+Partnerships Product design 2024 to 2025 Creator marketing
+
+## Sapphire Studios : product design case study
+Digital product design for a creator marketing and campaign management platform .
+The agency portal: creators as cards, for casting. Every screen shows sample data.
+Role
+UX Designer and Project Manager, part time
+Dates
+2024 to 2025
+Teams
+Creative, data and strategy
+Scope
+UX/UI design, enterprise workflows, information architecture, design systems and cross-functional project management
+Engagement
+Part-time role at Sapphire Studios, before Oblique
+Practices
+Digital Products , Research & Strategy
+Designing for both sides of the relationship.
+01
+The problem
+
+### The challenge
+Creator marketing involves a complex relationship between agencies, brands and independent creators.
+Campaign management requires coordination across casting, communication, creative approvals, deliverables and payments.
+The objective was to consolidate these workflows into a coherent digital experience.
+Sapphire Studios produces creator video ads for brands as an official TikTok Marketing Partner . Josie designed web and mobile screens for both sides of the platform and, as project manager, ran timelines, deliverables and handoffs across the creative, data and strategy teams.
+02
+Process
+
+### Product strategy
+Two interconnected portals were designed around the distinct requirements of agency teams and creators.
+The agency experience prioritizes operational visibility and campaign management, while the creator experience reduces complexity and emphasizes relevant information.
+03
+The system
+
+### Interface design
+Flexible data presentation, customizable casting lists and centralized campaign information allow users to adapt the platform to different operational requirements.
+01
+
+#### Faces for casting, rows for administration
+Creators appear as a mosaic of cards for casting, with tags for languages and what they own, and as a list of the same people for bulk work.
+02
+
+#### Casting lists shaped by switches
+Twelve switches determine what a casting list shows, from age and country to TikTok follower count, shoe size and an example video.
+03
+
+#### One page per campaign
+Cost, projected, accepted and paid figures sit at the top. Tabs hold the campaign, scripts, creators, content and payments; the brief sits beside budget, length, format and due dates.
+04
+
+#### Alerts set at the start
+When a campaign is created, each role, from talent managers to account managers, receives its own SMS and email settings.
+05
+
+#### One feed for creators
+The creator portal uses a dark theme and fewer choices, and an announcements feed labels each post as a portal or agency update.
+A new casting list, with the twelve switches.
+The same creators as a list.
+
+### Design system
+A shared visual and functional language establishes consistency across both experiences while accommodating their different information architectures.
+Every input state is drawn once, enabled, disabled, active and error, and every button has its enabled and hover state.
+04
+Product
+Campaign details.
+Create campaign, with notifications for each role.
+Creator profile.
+The creator portal: announcements.
+
+### Login v2
+A calmer entry point, with a creator's own words beside the form.
+The same form runs in a single column on a phone.
+Login v2, desktop.
+Login v2, phone.
+05
+Results
+
+### Deliverables
+An agency portal for web and mobile
+A creator portal
+Login v2 for desktop and phone
+A shared style guide of colors, inputs and buttons
+Timelines, deliverables and handoffs across creative, data and strategy teams
+
+### Scope
+2
+Portals on one style guide: agency and creator
+12
+Switches that shape a casting list
+3
+Teams in every handoff: creative, data and strategy
+Independent portfolio case study of work completed at Sapphire Studios. Sapphire Studios and TikTok are trademarks of their owners, as are any client names in the sample data. Screens show sample data.
+
+### Related work
+Neutrogena : An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development.
+robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens.
+Selig Sealing : A ranked UX audit of a B2B manufacturer's lead-generation website.
+
+### Building a platform with two audiences?
+We design products that serve a team and its partners at once. Tell us who uses yours.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/work/foodkick/
+
+Partnerships Campaign design 2016 to 2019 Grocery delivery
+
+## FoodKick : campaign design case study
+Campaign design for FreshDirect's same-day delivery service in New York, built to feel quick and local .
+Role
+Graphic Designer, FreshDirect
+Dates
+November 2016 to October 2019
+Brand
+FoodKick, same-day delivery in New York
+Scope
+Email, social, display advertising, infographics and vehicle graphics
+Engagement
+Completed during Josie's tenure at FreshDirect
+Practices
+Brand & Identity , Motion & Content , Experiential
+A local voice for same-day delivery.
+01
+The problem
+
+### The challenge
+FoodKick delivered groceries and drinks across New York in as little as an hour. Each neighborhood launch needed to introduce the service as a local presence.
+The service launched in Brooklyn and Long Island City in 2016 and reached Manhattan that October. As a graphic designer at FreshDirect, Josie designed its marketing across every channel the brand used to reach a new neighborhood.
+02
+Out in the world
+
+### Design decisions
+Speak like a neighbor, and show the food up close.
+01
+
+#### Address the zip code
+Launch banners greet each neighborhood by its zip code, so the arrival reads as local.
+02
+
+#### Teach with a spectrum
+Infographics rank citrus from sweet to tart and sparkling water by bubble size, turning a product list into something worth sharing.
+03
+
+#### One series, one question each
+The social posts run as a set, one apple and one question per post, so the feed reads as a collection.
+04
+
+#### Photography first
+Emails lead with close product photography and short headlines, organized around what to cook or pour that evening.
+The 2018 bus wrap, rebuilt in 3D. A motion concept made by Oblique in 2026, after the original work.
+Email campaigns.
+Social: the spirit apple series.
+Banners for neighborhood launches.
+The bubble spectrum.
+Vehicle wrap layout.
+03
+Results
+
+### Deliverables
+Email campaigns
+A seven-post social series
+Display banners for neighborhood launches
+Infographics: the citrus and bubble spectrums
+Vehicle wrap layouts
+
+### Outcome
+One voice maintained across five formats, from email to vehicle graphics.
+
+### Scope
+3 years
+Designing for FreshDirect and FoodKick
+5
+Formats: email, social, banners, infographics and vehicle wraps
+7
+Posts in the spirit apple series
+Independent portfolio case study of work completed at FreshDirect. FoodKick and FreshDirect are trademarks of their owners. Product photography belongs to FreshDirect.
+
+### Related work
+ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films.
+slop.date : A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion.
+SalonCentric : Catalog, new arrivals and marketing emails for L'Oréal USA's professional beauty distributor.
+
+### Entering a new market?
+We develop campaigns that read as local from the first impression. Tell us where you are launching next.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/work/brewdr/
+
+Partnerships Responsive web design 2023 Beverage
+
+## Brew Dr. : responsive web design case study
+Responsive product page design supporting Brew Dr. Kombucha's 2023 brand refresh .
+The Strawberry Fields hero, built on Brew Dr.'s illustration.
+Role
+Freelance UX/UI Designer
+Dates
+January to February 2023
+Brand
+Brew Dr. Kombucha, organic kombucha
+Scope
+Responsive web design, UX/UI, digital brand expression and consumer product experiences
+Engagement
+Freelance engagement, before Oblique
+Practices
+Digital Products , Brand & Identity
+Translating taste into a digital experience.
+01
+The problem
+
+### The challenge
+Food and beverage products are fundamentally sensory. Digital experiences must communicate qualities that users cannot physically experience through a screen.
+The objective was to translate the existing brand identity into an informative and visually engaging product discovery experience.
+Brew Dr. refreshed its brand in early 2023, with a teal wordmark, illustrated fruit landscapes and Otis the sloth at its center. Josie designed the flavor page for the refresh, shown here with Strawberry Fields, using the brand's own illustration and bottle photography.
+02
+Process
+
+### Design exploration
+Two desktop directions investigated different approaches to content hierarchy, product information and flavor discovery.
+The resulting layouts balance the brand's illustrative language with functional e-commerce considerations.
+The first direction presents ingredients and nutrition facts on the page, beside Otis. The second is shorter, moving directly from the flavor profile to the suggested flavors.
+Direction one: the full page.
+Direction two: shorter, moving directly to the suggested flavors.
+03
+The system
+
+### Product experience
+A consistent flavor profile system enables users to compare products through recognizable sensory characteristics.
+Color, typography and illustration extend the identity of each individual product into its corresponding digital environment.
+01
+
+#### The page takes the bottle's color
+Strawberry Fields runs red beneath its landscape, so the page and the bottle read as one.
+02
+
+#### Name, then ingredients
+The flavor name is set in lowercase above its three ingredients: strawberry, hibiscus, green tea.
+03
+
+#### A flavor profile
+Four taste notes, fruity, spicy, floral and herbal, each rated on a four-step scale, allow flavors to be compared at a glance.
+04
+
+#### Find it, then find another
+The primary button locates a nearby store, and the page ends on three more flavors, each button in its bottle's color.
+The hero band, built from Brew Dr.'s strawberry landscape.
+04
+Product
+The phone page, in three scrolls.
+05
+Out in the world
+
+### Implementation
+Elements of the proposed design appeared on the live Brew Dr. website in March 2023.
+The Wayback Machine's capture of the Strawberry Fields page on March 25, 2023 shows the same lowercase name and ingredient line, the red band with the flavor profile and Find us near you, and the suggested flavors below. Archive .
+The design, published on Behance in February 2023.
+Live, March 25, 2023. The capture did not load the illustration. Archive .
+06
+Results
+
+### Deliverables
+Two desktop directions for the flavor page
+A phone flavor page
+A flavor profile component: four taste notes on a four-step scale
+A suggested flavors module
+
+### Scope
+2
+Desktop directions, plus the phone page
+4
+Taste notes rated on every flavor page
+3
+Flavors suggested at the end of each page
+Independent portfolio case study of freelance work. Brew Dr. is a trademark of its owner. The illustrations, Otis and the product photography belong to Brew Dr. Live page captured by the Wayback Machine.
+
+### Related work
+SalonCentric : Catalog, new arrivals and marketing emails for L'Oréal USA's professional beauty distributor.
+robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens.
+slop.date : A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion.
+
+### Bringing a new look online?
+We design product pages that carry a brand's world into the store. Tell us about your range.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/work/cengage/
+
+Partnerships UX research 2024 to 2025 Education technology
+
+## Cengage : UX research case study
+Enterprise UX research and usability evaluation across three digital learning platforms .
+Before
+8 clicks
+After
+2 clicks
+An Open eBook button in the main navigation
+The clearest recommendation in the report: a direct path to the eBook.
+Role
+UX Researcher (Contract)
+Dates
+2024 to 2025
+Platforms
+Three learning platforms
+Scope
+Enterprise UX research, usability testing, accessibility evaluation, research synthesis, quantitative analysis and stakeholder communication
+Engagement
+Contract research for Cengage, before Oblique
+Practices
+Research & Strategy
+Reducing friction in digital education.
+01
+The problem
+
+### The challenge
+Educational technology should facilitate learning rather than introduce additional cognitive demands.
+Students and instructors were encountering friction while completing fundamental tasks within their learning environments.
+The research sought to identify these barriers and establish a framework for prioritizing improvements across platforms.
+02
+Process
+
+### Methodology
+The research combined qualitative interviews, moderated usability testing, accessibility evaluation and quantitative usability measurement.
+The System Usability Scale provided a consistent framework for evaluating and comparing experiences across multiple platforms.
+Task completion, failure rates and time on task were used to identify specific interaction problems.
+Interviews with students and instructors
+Moderated usability tests on common tasks: finding resources, opening an eBook, reaching course software
+Accessibility evaluations of each platform
+System Usability Scale scoring for each platform
+Task failure and time on task tracked for each task
+03
+Product
+
+### Findings
+The research revealed opportunities to reduce unnecessary navigation, improve the discoverability of educational resources and simplify access to essential learning tools.
+One navigation recommendation reduced the proposed path to an eBook from eight interactions to two.
+01
+
+#### Place the eBook one step away
+Users struggled to locate their eBook. An Open eBook button in the main navigation shortens the path from 8 clicks to 2.
+02
+
+#### Score every platform the same way
+One scorecard per platform made the three comparable at a glance.
+03
+
+#### Pair every issue with a solution
+Each problem in the report includes a proposed solution and the task it affects.
+04
+
+#### Track tasks over time
+Time on task and task failure were measured for each task, so changes could be verified later.
+
+### Research synthesis
+Findings were organized into actionable recommendations, connecting individual usability issues to their broader implications for the learning experience.
+Platform-specific scorecards supported comparison and helped stakeholders establish development priorities.
+Each platform was scored on the System Usability Scale against a goal of 85, so stakeholders could see which one needed attention first.
+Usability score, out of 100 Average 68 Goal 85
+Overall
+40 to 72
+Platform A
+63
+Platform B
+34
+Platform C
+60 to 65 0 25 50 75 100
+First test Latest
+System Usability Scale scores, redrawn from the scorecard with platform names withheld. 68 is the average SUS score across 500 studies, according to MeasuringU .
+04
+Results
+
+### Deliverables
+A 104-page research report documenting usability findings, accessibility considerations, quantitative measurements and proposed solutions.
+Interviews with students and instructors
+Moderated usability tests on common tasks
+Accessibility evaluations of three platforms
+System Usability Scale scorecards for each platform
+A 104-page research report with findings and proposed solutions
+Time on task
+Open an eBook
+99.9% less time
+First test
+60 min
+Latest
+3 s
+Find course resources
+99.9% less time
+First test
+26 min
+Latest
+2 s
+Reach course software
+99.3% less time
+First test
+300 min
+Latest
+2 min
+Time on task for three common tasks, at the first and the latest test. Each pair is drawn to its own scale.
+
+### Results
+40 to 72
+System Usability Scale score, overall
+63, 34, 65
+Usability scores on Platforms A, B and C, against a goal of 85; C rose from 60
+85% to 75%
+Task failure rate
+60 min to 3 s
+Time to open an eBook
+26 min to 2 s
+Time to find course resources
+300 min to 2 min
+Time to access course software
+
+### Scope
+8 to 2
+Clicks to open an eBook, 75% fewer
+104
+Pages in the research report
+3
+Learning platforms scored
+Independent portfolio case study of contract research. Cengage is a trademark of its owner. No product screens or participant data are shown.
+
+### Related work
+slop.date : A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion.
+ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films.
+Neutrogena : An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development.
+
+### Need to know what to improve first?
+We conduct research that ends in prioritized decisions. Tell us about your product.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/work/selig/
+
+Partnerships UX audit 2022 Packaging manufacturing
+
+## Selig Sealing : UX audit case study
+A B2B website UX audit for an international packaging manufacturer .
+Pages from the audit: overview, navigation and datasheets.
+Role
+UX Auditor, freelance
+Year
+2022
+Client
+Selig Sealing, a manufacturer of seals and liners founded in 1890
+Scope
+UX auditing, audience analysis, information architecture, B2B website usability and technical recommendations
+Engagement
+Freelance engagement, before Oblique
+Practices
+Research & Strategy , Digital Products
+Connecting usability to business objectives.
+01
+The problem
+
+### The challenge
+Technical B2B websites must serve multiple audiences with distinct information needs and purchasing behaviors.
+Selig's website needed to function as both an informational resource and a lead-generation platform.
+Selig manufactures the seals and liners that close food, beverage and pharmaceutical containers, and the company was shifting its marketing from selling commodities to selling solutions.
+02
+Process
+
+### Research approach
+The audit examined the experience through the perspective of two primary audiences: closure manufacturers and consumer brand owners.
+Differences in browsing behavior, technical knowledge and purchasing intent informed the evaluation.
+Closure manufacturers are short on time, know what they need and compare suppliers, so search matters most. Brand owners browse with purpose, longer and more thoroughly, so navigation matters most.
+The audit opens with first impressions, recorded before any findings: what the site is about, how it feels and what a visitor expects to do there. Each page then receives numbered pins on its screens and a table of issue, suggestion and priority.
+Overview: purpose, first impressions and audiences.
+Navigation: pins, recommendations and priorities.
+03
+Product
+
+### Findings
+The assessment identified friction within navigation, localization, technical documentation and account registration.
+Each finding was evaluated against its implications for usability and the broader objectives of the website.
+01
+
+#### Fewer items in the menu
+The main navigation held too much for a first-time visitor. The audit moves lower-priority items beneath the top level, with four at most.
+02
+
+#### A way back from a language
+Selecting Simplified Chinese left visitors with no way to switch back. The audit recommends a clear language switch, marked with country flags.
+03
+
+#### One path to a datasheet
+Two routes led from the homepage to a technical datasheet, one far longer than the other, under repeated View Datasheets buttons. The audit reduces the clicks and consolidates the longer path's pages.
+04
+
+#### Allow registration
+Login to Download opened a window with no way to register. The audit adds a Register button to it.
+Datasheets: the two paths, traced.
+04
+Results
+
+### Deliverables
+First impressions and site purpose
+Profiles of two audiences: closure manufacturers and brand owners
+A page-by-page audit with numbered pins and a findings table for each page
+31 findings, ranked for developer handoff
+A reusable audit kit in Figma
+
+### Recommendations
+Thirty-one findings were translated into prioritized recommendations, providing developers with a structured framework for implementation.
+A reusable Figma audit system supported consistent documentation across the website.
+
+### Scope
+31
+Findings, ranked for developer handoff
+2
+Audiences profiled: closure manufacturers and brand owners
+1
+Reusable audit kit in Figma
+Independent portfolio case study of freelance work. Selig is a trademark of its owner.
+
+### Related work
+Neutrogena : An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development.
+robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens.
+Sapphire Studios : Agency and creator portals for a TikTok Marketing Partner.
+
+### Is your website costing you leads?
+We audit websites page by page and rank every finding for your developers. Tell us about your site.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/services/
+
+## Approach : services
+Design is a form of thinking. The medium is secondary.
+Our practice brings together research, strategy, creative direction and technology to understand problems, develop ideas and build the systems that bring them to life.
+
+### Research & Strategy
+Understanding the relationship between people, products and businesses.
+User research, competitive analysis, usability testing, UX audits, brand positioning and product strategy.
+Example Selig Sealing
+
+### Brand & Identity
+Developing visual and verbal systems that give businesses a recognizable point of view.
+Brand identity, art direction, typography, creative direction, brand guidelines and campaign development.
+Example ProfitMind
+
+### Digital Products
+Designing technology around the people who use it.
+UX/UI design, digital product strategy, e-commerce, design systems, interactive websites and prototyping.
+Example robin*
+
+### Motion & Content
+Extending identity through movement, narrative and visual experimentation.
+Motion graphics, 3D animation, brand films, product demonstrations, editorial content and digital campaigns.
+Example slop.date
+
+### Development & AI
+Exploring the space between design and engineering.
+Creative development, AI-powered interfaces, agentic applications, workflow automation and technology integrations.
+Example Pattern generator
+
+### Experiential
+Bringing digital identities into physical environments.
+Brand activations, installations, exhibitions, pop-ups, environmental graphics and event experiences.
+Example Neutrogena
+01
+Working together
+
+### Engagements
+Projects begin with a conversation about your objectives, constraints and opportunities.
+We offer focused project engagements, creative sprints and ongoing studio partnerships.
+02
+Questions
+
+### Frequently asked questions
+01
+
+#### What does Oblique do?
+Oblique is an independent design and technology studio. Its six practices are Research & Strategy, Brand & Identity, Digital Products, Motion & Content, Development & AI, and Experiential.
+02
+
+#### How does a project start?
+Projects begin with a conversation about your objectives, constraints and opportunities. Oblique offers focused project engagements, creative sprints and ongoing studio partnerships.
+03
+
+#### Who does Oblique work with?
+Founders, brands, product teams and creative agencies, on projects that require independent thinking and multidisciplinary execution.
+04
+
+#### Is Oblique.so related to other companies named Oblique?
+Oblique, at oblique.so, is the Los Angeles design and technology studio founded by Josephine Rigali. It is not affiliated with other companies, agencies or products that use the name Oblique.
+05
+
+#### Is Oblique a marketing agency?
+No. Oblique is an independent design and technology studio, not a conventional marketing agency. Its work spans research, identity, products, motion, technology and physical space.
+
+### What are you building?
+We work with founders, brands, product teams and creative agencies on projects that require independent thinking and multidisciplinary execution. Whether you're developing a new identity, reconsidering an existing product or exploring an emerging technology, we'd like to hear about it.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/services/research-and-strategy/
+
+Approach Practice
+
+## Research & Strategy
+Understanding the relationship between people, products and businesses.
+Pages from Josie's 2022 UX audit for Selig Sealing , before Oblique.
+Services
+User research, competitive analysis, usability testing, UX audits, brand positioning and product strategy.
+For
+Founders, brands, product teams and creative agencies
+Engagements
+Focused projects, creative sprints and ongoing studio partnerships
+Related work
+Cengage , Selig Sealing , ProfitMind
+01
+What it is
+
+### Definition
+Research & Strategy is the part of Oblique's practice that establishes what people need, how a product or brand performs today and which changes matter most.
+Studies are designed around the decision they have to inform. Every finding is paired with a proposed solution and ranked, so a team knows what to address first.
+The same research informs brand and product work, so positioning, interfaces and launch materials share one understanding of the audience. In Josie's contract research for Cengage , one navigation recommendation reduced the proposed path to an eBook from eight interactions to two.
+02
+Problems it addresses
+
+### Business problems
+01
+
+#### Unclear priorities
+A long list of issues becomes an order of work: each finding is ranked and paired with the task it affects and a proposed solution.
+02
+
+#### A website that does not convert
+A page-by-page audit traces where visitors lose their way and what prevents them from registering, inquiring or buying.
+03
+
+#### Competing views of the user
+Interviews and moderated usability tests replace assumption with evidence, and consistent scoring makes progress measurable.
+04
+
+#### A crowded market
+Competitive analysis shows what every competitor already claims and owns, and where open positions remain.
+03
+Deliverables
+
+### What we deliver
+Stakeholder and user interviews
+Moderated usability tests, with task completion, failure rates and time on task
+UX audits with findings ranked for developer handoff
+System Usability Scale scorecards
+Competitive analysis and brand positioning
+Research reports and readouts with proposed solutions
+04
+Industries
+
+### Industries and work
+Education technology: Cengage
+B2B manufacturing: Selig Sealing
+Retail AI: ProfitMind
+Consumer AI: slop.date
+Fintech: robin*
+Skincare e-commerce: Neutrogena
+05
+Process
+
+### How it works
+Projects begin with a conversation about your objectives, constraints and opportunities. We offer focused project engagements, creative sprints and ongoing studio partnerships.
+01
+
+#### A conversation
+Projects begin with a conversation about your objectives, constraints and opportunities.
+02
+
+#### Fieldwork
+Interviews, moderated usability tests, audits and competitive review, selected for the question at hand.
+03
+
+#### Measurement
+Task completion, failure rates, time on task and System Usability Scale scores, so findings can be compared and tracked.
+04
+
+#### Synthesis
+Findings organized into ranked recommendations, each connected to its implications for the experience and the business.
+06
+Related work
+
+### Case studies
+Cengage : Interviews, usability tests and accessibility evaluation across three learning platforms, in a 104-page report.
+Selig Sealing : A ranked UX audit of a B2B manufacturer's lead-generation website.
+ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films.
+Selig Sealing
+ProfitMind
+07
+Questions
+
+### Frequently asked questions
+01
+
+#### What does UX research at Oblique include?
+User interviews, moderated usability testing, UX audits, competitive analysis, brand positioning and product strategy. Each study is designed around the decision it has to inform, and every finding is paired with a proposed solution.
+02
+
+#### What is a UX audit?
+A structured review of a website or product against the way its audiences use it. An audit records first impressions, profiles each audience, then documents every issue on the screen with a recommendation and a priority, ready for developer handoff. Josie's 2022 audit of Selig Sealing's website produced 31 ranked findings.
+03
+
+#### How is usability measured?
+Through moderated tests on real tasks, tracking task completion, failure rates and time on task, and through the System Usability Scale, a standardized score out of 100 on which 68 is average. Consistent scoring allows platforms to be compared and progress to be tracked between studies.
+04
+
+#### Can research and design happen in the same studio?
+Yes. At Oblique, the same practice conducts the research and designs the brand or product, so findings carry directly into positioning, interfaces and launch materials.
+
+### What do you need to understand?
+Tell us about the product, the audience and the decision ahead. Projects begin with a conversation about your objectives, constraints and opportunities.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/services/brand-and-identity/
+
+Approach Practice
+
+## Brand & Identity
+Developing visual and verbal systems that give businesses a recognizable point of view.
+The robin* logo and its lockups, an Oblique client engagement. Case study .
+Services
+Brand identity, art direction, typography, creative direction, brand guidelines and campaign development.
+For
+Founders, brands, product teams and creative agencies
+Engagements
+Focused projects, creative sprints and ongoing studio partnerships
+Related work
+robin* , ProfitMind , slop.date
+01
+What it is
+
+### Definition
+Brand & Identity is the part of Oblique's practice that builds the visual and verbal system a business is recognized by: the mark, typography, color, voice and the guidelines that hold them together across product, marketing and physical space.
+Identity work begins with what a brand already owns. For robin* , a review of 16 competitor sites showed that its yellow tile and bird were its only distinctive assets, so the redesign retained both and built a speech-bubble mark from them.
+Marks are constructed rather than only drawn. The ProfitMind brain mark was reconstructed through eight iterations on construction circles, so it holds its shape from a browser tab to a booth wall.
+02
+Problems it addresses
+
+### Business problems
+01
+
+#### A brand that resembles its competitors
+A competitive review identifies the assets only you own, and the identity is built on them.
+02
+
+#### A brand that fragments across channels
+Guidelines cover the mark, typography, color, controls and motion, so product, marketing and events remain one brand.
+03
+
+#### A new company or product
+Positioning, verbal identity, a visual system and a launch kit, developed together from the first interview.
+04
+
+#### A mark that does not scale
+Marks are rebuilt on geometric construction, so they hold at every size and in every medium.
+03
+Deliverables
+
+### What we deliver
+Brand positioning and verbal identity
+Logos, marks, lockups and app icons
+Typography and color systems
+Brand guidelines
+Art direction for photography, 3D and film
+Campaign development and launch assets
+04
+Industries
+
+### Industries and work
+Fintech: robin*
+Retail AI: ProfitMind
+Consumer AI: slop.date
+Grocery delivery: FoodKick
+Professional beauty: SalonCentric
+05
+Process
+
+### How it works
+Projects begin with a conversation about your objectives, constraints and opportunities. We offer focused project engagements, creative sprints and ongoing studio partnerships.
+01
+
+#### A conversation
+Projects begin with a conversation about your objectives, constraints and opportunities.
+02
+
+#### Research
+Audience interviews and a review of the competitive landscape, to establish what the brand already owns.
+03
+
+#### Exploration
+Directions for the mark, typography, color and voice, refined over successive rounds.
+04
+
+#### System
+Guidelines and the first applications across product, marketing, motion and physical space.
+06
+Related work
+
+### Case studies
+robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens.
+ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films.
+slop.date : A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion.
+robin*
+ProfitMind
+slop.date
+07
+Questions
+
+### Frequently asked questions
+01
+
+#### What does a brand identity engagement include?
+Positioning and verbal identity, a mark and its lockups, typography, color, guidelines and the first applications across product, marketing and motion. For robin*, that meant a speech-bubble mark, app icons and a nine-board brand guide.
+02
+
+#### Do you redesign existing logos?
+Often. Oblique begins with the assets a brand already owns. The ProfitMind brain mark was retained and reconstructed through eight iterations on a geometric foundation.
+03
+
+#### What is a brand exploration?
+A proposed identity presented before a full rollout: positioning, a visual language and examples of the system in use. The slop.date and ProfitMind case studies on this site are brand explorations.
+04
+
+#### Who does Oblique work with?
+Founders, brands, product teams and creative agencies, on projects that require independent thinking and multidisciplinary execution.
+
+### Developing a new identity?
+Tell us what the brand is, who it is for and what it needs to say. Projects begin with a conversation about your objectives, constraints and opportunities.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/services/digital-products/
+
+Approach Practice
+
+## Digital Products
+Designing technology around the people who use it.
+robin* V5, a Telegram trading app designed by Oblique. Case study .
+Services
+UX/UI design, digital product strategy, e-commerce, design systems, interactive websites and prototyping.
+For
+Founders, brands, product teams and creative agencies
+Engagements
+Focused projects, creative sprints and ongoing studio partnerships
+Related work
+robin* , Neutrogena , Sapphire Studios
+01
+What it is
+
+### Definition
+Digital Products is the part of Oblique's practice that designs apps, platforms, online stores and websites, from the first flow map to a handoff developers can build from with confidence.
+Work begins with the product people use today. For robin* , Oblique rebuilt the live Telegram app in Figma as a component library of 60 screens and 122 prototype links before changing a single screen.
+Documentation is part of the design. robin* went to development with all 65 V5 frames annotated and 888 tokens named for web, iOS and Android; the Neutrogena.com specification Josie led at Kenvue ran to 184 pages.
+02
+Problems it addresses
+
+### Business problems
+01
+
+#### Users leave before they act
+Flows are mapped interaction by interaction, then simplified. The redesigned robin* keeps three taps from Home to a confirmed trade.
+02
+
+#### A product that grew screen by screen
+A design system gives every page the same typography, spacing, components and states, so teams assemble new pages instead of redrawing them.
+03
+
+#### Developers left to interpret
+Annotated frames, named tokens and specifications with redlines accompany every handoff.
+04
+
+#### Two audiences on one platform
+Experiences designed side by side share one system while serving different needs, as in the Sapphire Studios agency and creator portals.
+03
+Deliverables
+
+### What we deliver
+Flow maps and information architecture
+Interface design and interactive prototypes
+Design systems, design tokens and component libraries
+E-commerce templates: homepage, product listing, product detail and article pages
+Responsive websites and landing pages
+Annotated developer handoff and specifications
+04
+Industries
+
+### Industries and work
+Fintech: robin*
+Skincare e-commerce: Neutrogena
+Creator marketing: Sapphire Studios
+Beverage: Brew Dr.
+Professional beauty: SalonCentric
+05
+Process
+
+### How it works
+Projects begin with a conversation about your objectives, constraints and opportunities. We offer focused project engagements, creative sprints and ongoing studio partnerships.
+01
+
+#### A conversation
+Projects begin with a conversation about your objectives, constraints and opportunities.
+02
+
+#### Rebuild and map
+The current product rebuilt as a component library, and every flow mapped before anything changes.
+03
+
+#### Design rounds
+Interface design in successive rounds, prototyped and reviewed against real tasks.
+04
+
+#### Handoff
+Annotated frames, named tokens and specifications for development.
+06
+Related work
+
+### Case studies
+robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens.
+Neutrogena : An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development.
+Sapphire Studios : Agency and creator portals for a TikTok Marketing Partner.
+robin*
+Neutrogena
+Sapphire Studios
+07
+Questions
+
+### Frequently asked questions
+01
+
+#### What is a design system?
+A shared set of typography, color, spacing, components and rules, documented so designers and developers build every page from the same parts. At Kenvue, Josie's Neutrogena.com system carried the store from the homepage to email, with a 184-page specification.
+02
+
+#### What does a developer handoff include?
+Annotated frames, named design tokens and component specifications. robin* went to development with all 65 V5 frames annotated and 888 tokens named for web, iOS and Android.
+03
+
+#### Do you design for embedded platforms such as Telegram?
+Yes. robin* is a trading app that runs as a Telegram mini app, designed around the chat where its users already discuss trades.
+04
+
+#### Do you design e-commerce experiences?
+Yes: homepages, product listing and product detail pages, and the email that supports them, as in the Neutrogena and Brew Dr. case studies.
+
+### Reconsidering an existing product?
+Tell us who uses it, what they are trying to do and where it falls short. Projects begin with a conversation about your objectives, constraints and opportunities.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/services/motion-and-content/
+
+Approach Practice
+
+## Motion & Content
+Extending identity through movement, narrative and visual experimentation.
+The slop.date heart cluster loop, made in Blender by Oblique. Case study .
+Services
+Motion graphics, 3D animation, brand films, product demonstrations, editorial content and digital campaigns.
+For
+Founders, brands, product teams and creative agencies
+Engagements
+Focused projects, creative sprints and ongoing studio partnerships
+Related work
+slop.date , ProfitMind , robin*
+01
+What it is
+
+### Definition
+Motion & Content is the part of Oblique's practice that carries an identity into time: brand films, 3D animation, product demonstrations and the campaigns that run across social, email and screens.
+Films are built from the brand system itself. The ProfitMind setup film draws the brain mark point by point before its typography and figures; the slop.date hearts were modeled and animated in Blender.
+Motion extends to the smallest formats. At SalonCentric, Josie's animated headers gave each month's new arrivals email its own season without changing the template.
+02
+Problems it addresses
+
+### Business problems
+01
+
+#### A brand that exists only as a still
+Motion principles turn the mark, typography and color into a system that moves consistently everywhere.
+02
+
+#### A product that is difficult to explain
+Product films demonstrate what a product does, from setup to result, in seconds.
+03
+
+#### Content needed every month
+Ongoing studio partnerships keep social, email and campaign assets in one voice from issue to issue.
+04
+
+#### A launch that needs one clear message
+A launch film gives a product a single line. For robin*: Never leave Telegram.
+03
+Deliverables
+
+### What we deliver
+Brand and launch films
+Motion graphics and animated identities
+3D modeling, rendering and animation
+Product demonstrations and interface animation
+Animated email headers and social assets
+Editorial content and digital campaigns
+04
+Industries
+
+### Industries and work
+Consumer AI: slop.date
+Retail AI: ProfitMind
+Fintech: robin*
+Grocery delivery: FoodKick
+Professional beauty: SalonCentric
+Skincare: Neutrogena
+05
+Process
+
+### How it works
+Projects begin with a conversation about your objectives, constraints and opportunities. We offer focused project engagements, creative sprints and ongoing studio partnerships.
+01
+
+#### A conversation
+Projects begin with a conversation about your objectives, constraints and opportunities.
+02
+
+#### Treatment
+The idea, the line and the visual language, drawn from the brand system.
+03
+
+#### Production
+Animation, 3D modeling, rendering and editing.
+04
+
+#### Delivery
+Cuts and formats for each channel, from social to email headers.
+06
+Related work
+
+### Case studies
+slop.date : A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion.
+ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films.
+robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens.
+slop.date
+ProfitMind
+robin*
+07
+Questions
+
+### Frequently asked questions
+01
+
+#### Do you produce 3D animation?
+Yes. The slop.date heart objects were developed and animated in Blender, and the 2018 FoodKick bus wrap was rebuilt in 3D as a motion concept.
+02
+
+#### What kinds of films do you make?
+Brand films, launch sizzles, product demonstrations and animated identities. The ProfitMind setup film draws the brain mark point by point, then its typography and figures; the robin* sizzle closes on its brand line, Never leave Telegram.
+03
+
+#### Can motion work within an existing brand system?
+Yes. Motion is built from a brand's own mark, typography and color. Oblique's motion study of Neutrogena's palette animates each brand color into its tint steps.
+04
+
+#### Do you produce recurring content?
+Yes, through ongoing studio partnerships, so social, email and campaign assets maintain one voice over time.
+
+### Does your brand need to move?
+Tell us what the film or campaign has to say and where it will run. Projects begin with a conversation about your objectives, constraints and opportunities.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/services/development-and-ai/
+
+Approach Practice
+
+## Development & AI
+Exploring the space between design and engineering.
+The pattern generator , built by Oblique: the logo's box on a golden grid, exported as SVG or PNG.
+Services
+Creative development, AI-powered interfaces, agentic applications, workflow automation and technology integrations.
+For
+Founders, brands, product teams and creative agencies
+Engagements
+Focused projects, creative sprints and ongoing studio partnerships
+Related work
+ProfitMind , slop.date , robin*
+01
+What it is
+
+### Definition
+Development & AI is the part of Oblique's practice that builds: front ends, interactive tools, AI-powered interfaces and the automations that connect them, designed by the same practice that designs the brand and the product.
+Interfaces for AI have to establish trust. Josie's research for ProfitMind investigated how retail professionals interact with AI-generated recommendations and what information they need before making a business decision.
+Oblique builds its own tools in the same way. This website is hand-coded and published from structured content by the studio's build scripts, and the pattern generator turns the logo's box into seamless tiles in the browser.
+02
+Problems it addresses
+
+### Business problems
+01
+
+#### AI recommendations users do not trust
+Interfaces show where a recommendation comes from and what to do next, so people can act on it.
+02
+
+#### Agents without guardrails
+Agentic applications are designed with visible approvals, limits and stopping points, so a person remains in control.
+03
+
+#### Repetitive work that consumes the week
+Workflow automation connects the tools a team already uses and removes repeatable steps from people's desks.
+04
+
+#### Design and build out of step
+Creative development works directly from the design system, so what ships matches what was designed.
+03
+Deliverables
+
+### What we deliver
+Front-end development for websites and landing pages
+Interactive tools and generators
+AI-powered interface design and prototypes
+Agentic application flows: approvals, limits and controls
+Workflow automation and technology integrations
+Technical documentation
+04
+Industries
+
+### Industries and work
+Retail AI: ProfitMind
+Consumer AI: slop.date
+Fintech and messaging: robin*
+05
+Process
+
+### How it works
+Projects begin with a conversation about your objectives, constraints and opportunities. We offer focused project engagements, creative sprints and ongoing studio partnerships.
+01
+
+#### A conversation
+Projects begin with a conversation about your objectives, constraints and opportunities.
+02
+
+#### Map
+The workflow, the data and the points where a person needs to remain in control.
+03
+
+#### Prototype
+A working prototype, built in code and reviewed early.
+04
+
+#### Build and document
+Production code, integrations and the documentation a team needs to maintain them.
+06
+Related work
+
+### Case studies
+ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films.
+slop.date : A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion.
+robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens.
+ProfitMind
+slop.date
+robin*
+07
+Questions
+
+### Frequently asked questions
+01
+
+#### What is agentic development?
+Building software in which AI agents take actions on a person's behalf. The design work is in the controls: what an agent may do, when it must ask and how a person stops it. On slop.date, for example, a person's AI agent drafts their profile and signs them up from a single prompt.
+02
+
+#### Do you design and build, or design only?
+Both. Oblique writes front-end code, interactive tools and prototypes, and designs AI-powered interfaces for product teams. This website and its pattern generator were built by the studio.
+03
+
+#### How do you design AI interfaces people trust?
+By showing where a recommendation comes from and what to do next. Josie's research for ProfitMind examined how retail professionals interact with AI-generated recommendations and what they need before making a business decision.
+04
+
+#### What is workflow automation?
+Connecting the tools a team already uses so that repeatable steps run without manual effort. Oblique publishes its own website this way: the case studies are generated from structured content by the studio's build scripts.
+
+### Exploring an emerging technology?
+Tell us what you want to build, and who needs to trust it. Projects begin with a conversation about your objectives, constraints and opportunities.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/services/experiential-design/
+
+Approach Practice
+
+## Experiential
+Bringing digital identities into physical environments.
+The 2018 FoodKick bus wrap, rebuilt in 3D by Oblique as a motion concept. Case study .
+Services
+Brand activations, installations, exhibitions, pop-ups, environmental graphics and event experiences.
+For
+Founders, brands, product teams and creative agencies
+Engagements
+Focused projects, creative sprints and ongoing studio partnerships
+Related work
+Neutrogena , FoodKick , ProfitMind
+01
+What it is
+
+### Definition
+Experiential is the part of Oblique's practice concerned with physical space: designing the environment a brand occupies, for a day or a season, and planning the event around it.
+The internet is not the only place brands exist. Spaces create opportunities for interaction that cannot be replicated through a screen.
+Spaces are drawn before they are built. At Kenvue, Josie designed a 3D site plan for Neutrogena's SkinU Boost Bus event, extending the site's black and white language into a physical setting.
+02
+Problems it addresses
+
+### Business problems
+01
+
+#### A brand that stops at the screen
+Environmental graphics, booths and installations carry the identity into rooms, streets and vehicles.
+02
+
+#### A launch that needs a moment
+Activations and pop-ups give people a place to encounter the product in person.
+03
+
+#### Many vendors and no single plan
+Event production brings venue, vendors, permits, renderings and fabrication into one plan.
+04
+
+#### Stakeholders who cannot picture the space
+3D renderings and floorplans show the space before anything is built.
+03
+Deliverables
+
+### What we deliver
+Concept and spatial design
+3D renderings, site plans and floorplans
+Booths, installations and exhibition design
+Environmental and event graphics, signage and vehicle wraps
+Venue scouting, vendor sourcing and permitting
+Fabrication management
+04
+Industries
+
+### Industries and work
+Skincare: Neutrogena , the SkinU Boost Bus
+Grocery delivery: FoodKick , vehicle wraps
+Retail AI: ProfitMind , a booth, roll-up and badges in the launch kit
+05
+Process
+
+### How it works
+Projects begin with a conversation about your objectives, constraints and opportunities. We offer focused project engagements, creative sprints and ongoing studio partnerships.
+01
+
+#### A conversation
+Projects begin with a conversation about your objectives, constraints and opportunities.
+02
+
+#### Concept
+The idea for the space, drawn from the brand's identity.
+03
+
+#### Plans and renderings
+3D renderings, site plans and floorplans, before anything is built.
+04
+
+#### Production
+Venue scouting, vendor sourcing, permitting and fabrication management.
+06
+Related work
+
+### Case studies
+Neutrogena : An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development.
+FoodKick : Email, social, launch banners and infographics for FreshDirect's same-day delivery service.
+ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films.
+Neutrogena
+FoodKick
+ProfitMind
+07
+Questions
+
+### Frequently asked questions
+01
+
+#### What does experiential design include?
+Brand activations, installations, exhibitions, pop-ups, environmental graphics and event experiences, from the first concept to fabrication.
+02
+
+#### Do you manage event production?
+Yes. Event production covers venue scouting, vendor sourcing, permitting, renderings and floorplans, and fabrication management.
+03
+
+#### How does a physical space connect to a digital brand?
+The space is drawn from the same identity system. At Kenvue, Josie's 3D site plan for Neutrogena's SkinU Boost Bus carried the brand's digital language into an event, and the ProfitMind exploration extends its mark to a booth, roll-up and badges.
+04
+
+#### Can we see the space before it is built?
+Yes. 3D renderings, site plans and floorplans show the space and its graphics before fabrication begins.
+
+### Planning a space or an event?
+Tell us where it is, who it is for and when it opens. Projects begin with a conversation about your objectives, constraints and opportunities.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/about/
+
+Home About
+
+## An independent practice.
+Oblique was founded on the belief that research, design and technology are not separate disciplines.
+Founder
+Josephine Rigali
+Studio
+Independent design and technology studio
+Based
+Los Angeles, working with clients across the United States
+Work across
+Los Angeles and New York
+Contact
+hello@oblique.so
+Elsewhere
+Oblique on LinkedIn , Josephine on LinkedIn , Behance
+Independent by design. Collaborative by nature.
+01
+The practice
+
+### Oblique
+With experience across consumer brands, enterprise technology and early-stage startups, our practice investigates the relationship between human behavior, visual communication and business systems.
+We approach projects from multiple perspectives, moving between qualitative research, creative experimentation, interface design and technical implementation.
+Our work is informed by curiosity, cultural observation and an interest in how emerging technologies change the way people interact with the world.
+
+### Practices
+Research & Strategy : Understanding the relationship between people, products and businesses.
+Brand & Identity : Developing visual and verbal systems that give businesses a recognizable point of view.
+Digital Products : Designing technology around the people who use it.
+Motion & Content : Extending identity through movement, narrative and visual experimentation.
+Development & AI : Exploring the space between design and engineering.
+Experiential : Bringing digital identities into physical environments.
+02
+Founder
+
+### Josephine Rigali
+Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology.
+Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
+She founded Oblique to bring these disciplines into a single creative practice, exploring the space between design, human behavior and technology.
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+
+### Work on this site
+Oblique client engagements include robin* , slop.date and the ProfitMind brand exploration. The remaining case studies document Josie's earlier work: in house at Kenvue, SalonCentric and FreshDirect, on contract for Cengage, part time at Sapphire Studios, and freelance for Brew Dr. and Selig Sealing. Each case study states its engagement in its facts.
+03
+Working together
+
+### Engagements
+Projects begin with a conversation about your objectives, constraints and opportunities.
+We offer focused project engagements, creative sprints and ongoing studio partnerships.
+
+### Frequently asked questions
+01
+
+#### What is Oblique?
+Oblique is an independent design and technology studio in Los Angeles, founded by Josephine Rigali. It works across research and strategy, brand and identity, digital products, motion and content, development and AI, and experiential design.
+02
+
+#### Who founded Oblique?
+Josephine Rigali, a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology.
+03
+
+#### Where is Oblique based?
+Oblique is a Los Angeles studio that works with clients across the United States. Its work spans Los Angeles and New York.
+04
+
+#### Is Oblique a marketing agency?
+No. Oblique is an independent design and technology studio, not a conventional marketing agency. Its work spans research, identity, products, motion, technology and physical space.
+05
+
+#### How does a project start?
+Projects begin with a conversation about your objectives, constraints and opportunities. Oblique offers focused project engagements, creative sprints and ongoing studio partnerships.
+
+### What are you building?
+We work with founders, brands, product teams and creative agencies on projects that require independent thinking and multidisciplinary execution. Whether you're developing a new identity, reconsidering an existing product or exploring an emerging technology, we'd like to hear about it.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/articles/
+
+## Articles
+Research, analysis and perspectives on user experience, product design, artificial intelligence, branding and emerging technology from Oblique, a Los Angeles-based design studio. Filter by category All 9 UX Research 4 Artificial Intelligence 2 Brand Strategy 1 Design Systems 1 Creative Technology 1
+
+Featured Creative Technology December 3, 2026 4 min read
+
+### Can AI Design Your Whole Website? Where a Designer Earns Their Fee
+AI can build a working website. Learn which tasks to automate, how to protect brand originality and what to ask a designer who uses AI.
+Read the article : Can AI Design Your Whole Website? Where a Designer Earns Their Fee
+
+### All articles
+Creative Technology December 3, 2026 4 min read
+
+#### Can AI Design Your Whole Website? Where a Designer Earns Their Fee
+AI can build a working website. Learn which tasks to automate, how to protect brand originality and what to ask a designer who uses AI.
+UX Research November 12, 2026 3 min read
+
+#### What Is a UX Audit and When Does Your Business Need One?
+See how a UX audit identifies usability problems, ranks fixes and helps you decide when to test with users before investing in a redesign.
+UX Research October 22, 2026 2 min read
+
+#### How Much Does a UX Audit Cost?
+Estimate a UX audit budget using worked examples for expert review, user testing and retesting. Compare quotes by scope and deliverables.
+Artificial Intelligence October 1, 2026 3 min read
+
+#### How to Design AI Products That Users Can Understand and Trust
+Design AI interfaces that help people inspect evidence, catch mistakes and override recommendations. Follow a worked pricing dashboard example.
+UX Research September 10, 2026 3 min read
+
+#### UX Research Methods for Startups With Limited Time and Budget
+Choose between interviews, usability tests and analytics. Use a sample one-week research plan to decide what your startup should build next.
+Design Systems August 19, 2026 2 min read
+
+#### When Does Your Company Need a Design System?
+Decide whether a design system is worth maintaining. Audit repeated components, plan a pilot and measure adoption across design and engineering.
+Brand Strategy July 28, 2026 3 min read
+
+#### Brand Strategy and UX Design: Why Businesses Need Both
+Turn a brand promise into navigation, content and interaction decisions. See how to brief a combined branding and UX design project.
+Artificial Intelligence July 9, 2026 2 min read
+
+#### How to Integrate AI Into Existing Business Workflows
+Map a workflow, compare AI with simpler automation and calculate review costs before rolling out an AI integration across your business.
+UX Research June 16, 2026 3 min read
+
+#### How to Evaluate AI-Generated Recommendations in Product Interfaces
+Use a practical scorecard to test correct acceptance, harmful reliance, comprehension and recovery in AI-assisted product decisions.
+
+### What are you building?
+We work with founders, brands, product teams and creative agencies on projects that require independent thinking and multidisciplinary execution. Whether you're developing a new identity, reconsidering an existing product or exploring an emerging technology, we'd like to hear about it.
+Or write to hello@oblique.so
+
+---
+URL: https://oblique.so/articles/can-ai-design-your-website/
+
+Articles Creative Technology 4 min read
+
+## Can AI Design Your Whole Website? Where a Designer Earns Their Fee
+AI can build a working website. Learn which tasks to automate, how to protect brand originality and what to ask a designer who uses AI.
+The pattern generator , built by Oblique: the logo's box on a golden grid, exported as SVG or PNG.
+By
+Josephine Rigali , Founder of Oblique
+Published
+December 3, 2026
+Reading time
+4 min
+Category
+Creative Technology
+Give an AI tool the brief “design a premium skincare website” and you may get something perfectly presentable before anyone has asked what makes the skincare worth buying.
+That’s a strange place to save money. The most consequential design decision may be whether someone shops by ingredient, skin concern or the product their dermatologist wrote down on a piece of paper. You can spend an afternoon generating beautiful variations of the wrong shopping experience.
+AI can design and build an entire website. Whether you should let it depends on how much of the problem you’ve already solved. If the audience, content, visual language and interactions are established, generation can save considerable production time. If those decisions are still open, hire someone who can investigate them and explain the tradeoffs.
+
+### Why do AI-generated websites often look alike?
+A vague creative brief asks the tool to fill in the missing decisions. “Premium” might become a serif headline, generous margins and muted photography. Each choice is defensible. Together they could describe half the category.
+Human designers do this too. Spend an afternoon looking at the same reference sites as everyone else and see what makes it onto your mood board. Generation makes it particularly inexpensive to keep exploring variations of that first idea.
+There’s an interesting parallel in Doshi and Hauser’s experiment on short fiction . Access to AI-generated ideas improved some individual creative ratings while the resulting stories became more similar to one another. The researchers studied fiction. Applying that finding to web design is a hypothesis worth testing.
+Try removing your logo and replacing your product photography with a competitor’s. How much of the site would they need to change before they could use it? Look beyond color. Consider the language, the order of information, the way products are compared and what happens when someone needs help.
+
+### What does original design actually look like?
+Imagine two skincare companies selling moisturizer at the same price.
+One has customers who carefully track reactions. Its most useful feature might be a dated formula history that highlights ingredient changes between purchases. Its visual identity could borrow from the annotations people already make on packaging.
+The other sells primarily through independent estheticians. Customers arrive trying to reconstruct a routine they discussed in person. A shareable routine with application order, quantities and practitioner notes could become the organizing principle of the site.
+Both companies could use the same checkout conventions. Very little is gained by making people relearn how to enter a shipping address. The opportunity for originality sits in the part of the experience where the businesses genuinely differ.
+These are hypothetical directions. A designer would first establish whether customers have these problems, whether the business maintains the necessary information and whether the proposed feature helps enough to justify its upkeep.
+
+### Where should a designer use AI? Stage Useful AI task Decision the designer owns Discovery Group approved, de-identified notes for review Check the original evidence, especially contradictory cases Art direction Explore crops, scale and motion studies from cleared material Select references, establish a point of view and check usage rights Prototyping Generate working variations of a comparison tool Decide what each variation is testing Production Implement established components and repetitive layouts Review responsive behavior, accessibility and code quality Quality assurance Suggest unusual inputs and missing states Test real interactions and decide what blocks release
+One useful constraint is to develop a direction independently before generating alternatives. Keep a record of what informed it. When reviewing generated options, ask what each one adds. Ten layouts that change the position of the headline may represent a single idea.
+
+### When is an AI website builder enough?
+A temporary event page with approved copy, a map and one registration link is a reasonable candidate. Check it on a phone, test the registration path and make sure someone can update the details.
+A product migration is a different assignment. Existing customers have bookmarked pages, learned terminology and built routines around the current interface. A polished replacement can quietly break all three. Budget for research, redirects, interaction testing and a plan for existing users.
+If money is tight, commission the uncertain part. A designer might establish the information architecture, art direction and one representative page, then supervise automated production across the remaining templates.
+
+### How do you hire a designer who uses AI well?
+Ask to see one project from the first brief through implementation. Pick a specific interaction and ask four questions.
+What did you learn that changed the original brief?
+Which generated direction did you reject, and why?
+Where did automation save time after review and revisions?
+What can my team edit, reuse and maintain when you leave?
+Ask about confidential material, asset provenance and who checks the finished implementation. A good answer identifies what went into the tool, what stayed private and who takes responsibility for the result.
+The most interesting thing a designer can show you may be the work they decided to leave out. If research establishes that customers need a formula history, another hundred homepage concepts are a fairly expensive distraction, even when they’re free to generate.
+Planning a redesign? Bring Oblique one customer task and a few examples of where your current site makes it difficult. That’s enough to start deciding what deserves custom design and what can be automated.
+
+### Share
+LinkedIn (share this article, opens in a new tab)
+X (share this article, opens in a new tab)
+Email (share this article)
+
+### About the author
+Josephine Rigali, founder of Oblique
+Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+About Oblique and its founder
+
+### Related services
+Digital Products : UX/UI design, digital product strategy, e-commerce, design systems, interactive websites and prototyping.
+Brand & Identity : Brand identity, art direction, typography, creative direction, brand guidelines and campaign development.
+Development & AI : Creative development, AI-powered interfaces, agentic applications, workflow automation and technology integrations.
+
+### Related case studies
+Neutrogena : An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development. Completed during Josie's tenure at Kenvue.
+slop.date : A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion. Oblique client engagement for The Network.
+
+### Planning a redesign?
+Bring Oblique one customer task and a few examples of where your current site makes it difficult. Projects begin with a conversation about your objectives, constraints and opportunities.
+Or write to hello@oblique.so
+
+### Related articles
+Brand Strategy July 28, 2026 3 min read
+
+#### Brand Strategy and UX Design: Why Businesses Need Both
+Turn a brand promise into navigation, content and interaction decisions. See how to brief a combined branding and UX design project.
+Design Systems August 19, 2026 2 min read
+
+#### When Does Your Company Need a Design System?
+Decide whether a design system is worth maintaining. Audit repeated components, plan a pilot and measure adoption across design and engineering.
+All articles
+
+---
+URL: https://oblique.so/articles/what-is-a-ux-audit/
+
+Articles UX Research 3 min read
+
+## What Is a UX Audit and When Does Your Business Need One?
+See how a UX audit identifies usability problems, ranks fixes and helps you decide when to test with users before investing in a redesign.
+Pages from Josie's 2022 UX audit for Selig Sealing , before Oblique.
+By
+Josephine Rigali , Founder of Oblique
+Published
+November 12, 2026
+Reading time
+3 min
+Category
+UX Research
+A UX audit is a structured review of how well a website or product supports specific user tasks. A useful audit tells you where someone can get stuck, what evidence supports that conclusion and which changes deserve engineering time.
+Consider a checkout where customers repeatedly return to the cart immediately before payment. Analytics can show the loop. An expert review might reveal that delivery dates disappear at payment. Customers could also be looking for a discount code. The distinction matters because each explanation leads to different work.
+
+### When should you commission a UX audit?
+An audit is particularly useful when a team can name the symptom but disagrees about the cause. Examples include stalled onboarding, repeated support requests, low adoption of an existing feature and a mobile conversion gap.
+Before commissioning a redesign, ask whether a smaller intervention could resolve the problem. If customers cannot find an existing invoice, changing the label and placement may be worth testing before rebuilding account navigation.
+If the underlying question is whether anyone needs the product, start with discovery interviews. If transactions fail because a payment service times out, involve engineering immediately. The audit can still examine how customers recover.
+
+### What does a UX audit include?
+Start with a complete task and its success condition. “Review checkout” is broad. “A returning mobile customer changes their address, confirms arrival by Friday and pays once” gives the reviewer something observable to assess.
+Establish a baseline using available analytics, support tickets and known defects. Check whether tracking survives transitions between domains.
+Walk the task on relevant devices, including interruptions, validation failures and return visits. Record the state before and after each action.
+Compare behavior against usability principles. A heuristic evaluation helps reviewers identify likely issues with feedback, consistency and recovery.
+Check keyboard access, visible focus, field labels, zoom and error announcements against relevant WCAG 2.2 criteria . Document coverage. A sample cannot establish site-wide conformance.
+Compare observations with behavioral evidence. Flag competing explanations and identify the cheapest useful test.
+
+### What should an audit finding look like? Field Illustrative checkout finding Observation Changing an address clears the delivery selection without a visible message Consequence A customer may pay without realizing the arrival date changed Confidence Behavior reproduced. Frequency and customer impact remain unknown Proposed fix Show the revised date and request confirmation when the selection changes Acceptance test Keyboard and screen reader users can identify and confirm the new date before payment Follow-up Track delivery corrections, successful purchases and related support contacts
+A screenshot alone misses the sequence that caused this issue. Ask for reproduction steps, device details and enough context for engineering to recreate the state.
+
+### How should you prioritize fixes?
+Separate severity, reach, evidence and effort. A rare issue that prevents keyboard users from paying deserves attention even when analytics undercount the people affected. A frequent extra click may be harmless if it helps customers catch expensive mistakes.
+Route reproducible blockers to engineering. Test consequential hypotheses with representative users. Group recurring implementation problems under the shared component responsible for them.
+
+### How do you choose a UX consultant?
+Ask for a redacted finding and the reasoning behind its priority. Agree on journeys, account types, device coverage, exclusions and whether user sessions are included. Request a walkthrough with the people who will implement the recommendations.
+Before the engagement ends, assign owners and a verification date. If the team can explain what it will fix first and how it will know the change helped, the audit has done its job.
+For an Oblique UX audit , start with the task causing the most repeat work for customers or support staff.
+
+### Share
+LinkedIn (share this article, opens in a new tab)
+X (share this article, opens in a new tab)
+Email (share this article)
+
+### About the author
+Josephine Rigali, founder of Oblique
+Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+About Oblique and its founder
+
+### Related services
+Research & Strategy : User research, competitive analysis, usability testing, UX audits, brand positioning and product strategy.
+
+### Related case studies
+Selig Sealing : A ranked UX audit of a B2B manufacturer's lead-generation website. Freelance engagement, before Oblique.
+Cengage : Interviews, usability tests and accessibility evaluation across three learning platforms, in a 104-page report. Contract research for Cengage, before Oblique.
+
+### Request a UX audit
+Start with the task causing the most repeat work for customers or support staff. Projects begin with a conversation about your objectives, constraints and opportunities.
+Or write to hello@oblique.so
+
+### Related articles
+UX Research October 22, 2026 2 min read
+
+#### How Much Does a UX Audit Cost?
+Estimate a UX audit budget using worked examples for expert review, user testing and retesting. Compare quotes by scope and deliverables.
+UX Research September 10, 2026 3 min read
+
+#### UX Research Methods for Startups With Limited Time and Budget
+Choose between interviews, usability tests and analytics. Use a sample one-week research plan to decide what your startup should build next.
+UX Research June 16, 2026 3 min read
+
+#### How to Evaluate AI-Generated Recommendations in Product Interfaces
+Use a practical scorecard to test correct acceptance, harmful reliance, comprehension and recovery in AI-assisted product decisions.
+All articles
+
+---
+URL: https://oblique.so/articles/ux-audit-cost/
+
+Articles UX Research 2 min read
+
+## How Much Does a UX Audit Cost?
+Estimate a UX audit budget using worked examples for expert review, user testing and retesting. Compare quotes by scope and deliverables.
+Findings tables from Josie's 2022 UX audit for Selig Sealing , before Oblique: issue, suggestion and priority.
+By
+Josephine Rigali , Founder of Oblique
+Published
+October 22, 2026
+Reading time
+2 min
+Category
+UX Research
+A UX audit budget depends on the number of tasks, user roles and devices being reviewed, plus the evidence you need before acting. A focused review and a study involving recruited participants can share the same project title and have very different invoices.
+For a concrete planning example, 24 hours at an assumed $125 per hour comes to $3,000 . Adding 32 hours for research and synthesis brings professional time to $7,000 before participant costs. These are illustrative calculations in US dollars. They are neither Oblique quotes nor estimates of prevailing market rates.
+
+### What does the money buy?
+Here’s one way to scope a review of a subscription cancellation flow. Substitute your supplier’s rate and estimated hours. Work Example hours At $125/hour Confirm scope and review support evidence 3 $375 Inspect the journey across agreed devices and states 9 $1,125 Reproduce issues and document evidence 7 $875 Prioritize changes and brief the team 5 $625 Total 24 $3,000
+Suppose the reviewer finds that customers leave when offered a pause option. The team wants to know whether people understand what happens to their billing date. That question may justify a second phase.
+Allow an illustrative 32 hours for planning, recruitment coordination, moderated sessions and analysis. If six participants each receive $100, the combined example becomes $7,600 before any recruitment fees, taxes, tooling or implementation. A separate eight-hour retest at the same rate adds $1,000.
+These assumptions are deliberately visible. A specialist audience might take longer to recruit. A team with an established research panel might spend less. Six sessions cannot establish the percentage of all subscribers who misunderstand billing.
+
+### Why do apparently similar quotes differ?
+A single screen can represent several permissions, payment states and recovery paths. A quote based on page count can miss most of the work. Ask both vendors to price the same task, starting condition and definition of completion.
+Accessibility scope also changes the estimate. A keyboard walkthrough, a detailed conformance evaluation and usability sessions with disabled participants answer different questions. Ask which technologies, criteria and interactions the reviewer will cover.
+Broad directories such as Clutch’s UX pricing guide cover mixed design engagements. Treat those figures cautiously when comparing a narrowly scoped audit.
+
+### How much is a fix worth?
+Start with a measurable cost. Imagine a billing problem generates 80 tickets per month. At 12 minutes each, that consumes 16 staff hours. If a change halves the volume, it frees eight hours monthly. At an assumed loaded cost of $40 an hour, that represents $320 of monthly capacity.
+That capacity only becomes cash savings under particular staffing conditions. Include implementation and maintenance costs, then compare actual ticket rates per cancellation attempt before and after release. Watch for customers abandoning the process entirely.
+
+### How can you reduce the budget responsibly?
+Narrow the first engagement to one costly journey. Supply test accounts, known issues, anonymized tickets and existing research. Retain time for evidence and verification. A shorter slide deck is usually an easier compromise than dropping the states where failures occur.
+Ask every bidder to identify exclusions, participant expenses, revision limits, implementation support and who owns retesting. For a comparable estimate from Oblique , send the journey, relevant devices, account types and the decision the audit needs to support.
+
+### Share
+LinkedIn (share this article, opens in a new tab)
+X (share this article, opens in a new tab)
+Email (share this article)
+
+### About the author
+Josephine Rigali, founder of Oblique
+Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+About Oblique and its founder
+
+### Related services
+Research & Strategy : User research, competitive analysis, usability testing, UX audits, brand positioning and product strategy.
+
+### Related case studies
+Selig Sealing : A ranked UX audit of a B2B manufacturer's lead-generation website. Freelance engagement, before Oblique.
+Cengage : Interviews, usability tests and accessibility evaluation across three learning platforms, in a 104-page report. Contract research for Cengage, before Oblique.
+
+### Request a comparable estimate
+Send the journey, relevant devices, account types and the decision the audit needs to support. Projects begin with a conversation about your objectives, constraints and opportunities.
+Or write to hello@oblique.so
+
+### Related articles
+UX Research November 12, 2026 3 min read
+
+#### What Is a UX Audit and When Does Your Business Need One?
+See how a UX audit identifies usability problems, ranks fixes and helps you decide when to test with users before investing in a redesign.
+UX Research September 10, 2026 3 min read
+
+#### UX Research Methods for Startups With Limited Time and Budget
+Choose between interviews, usability tests and analytics. Use a sample one-week research plan to decide what your startup should build next.
+UX Research June 16, 2026 3 min read
+
+#### How to Evaluate AI-Generated Recommendations in Product Interfaces
+Use a practical scorecard to test correct acceptance, harmful reliance, comprehension and recovery in AI-assisted product decisions.
+All articles
+
+---
+URL: https://oblique.so/articles/ai-product-design-user-trust/
+
+Articles Artificial Intelligence 3 min read
+
+## How to Design AI Products That Users Can Understand and Trust
+Design AI interfaces that help people inspect evidence, catch mistakes and override recommendations. Follow a worked pricing dashboard example.
+A product visualization with sample figures, from Oblique's brand exploration for ProfitMind .
+By
+Josephine Rigali , Founder of Oblique
+Published
+October 1, 2026
+Reading time
+3 min
+Category
+Artificial Intelligence
+A useful AI interface helps people decide when to rely on an output, when to check it and when to disregard it. Optimizing for acceptance alone can reward an interface that makes errors unusually persuasive.
+Imagine a retail dashboard recommending a price reduction across 40 stores. The recommendation looks straightforward. One store is running a promotion, several have incomplete inventory data and the person reviewing the change can authorize only one region. The interface needs to make those distinctions visible before anyone acts.
+
+### What should appear beside an AI recommendation?
+Start with the decision someone can actually make. Show the proposed change, affected items, time period and whether anything has already happened. Separate observed facts from predictions. Interface element Illustrative copy Proposed action Reduce the price from $20 to $18 for seven days Evidence Unit sales fell over the last two complete weeks Limitation Inventory updates are missing for three stores Action status Draft. No prices have changed Controls Review stores, edit dates, save draft, dismiss
+The sales decline alone cannot establish that price caused it. Make underlying records available so an analyst can investigate stockouts, seasonality or a reporting delay. Only display reasons the system can substantiate.
+
+### How much explanation is enough?
+Give the first layer to the person making the immediate decision. Let them inspect sources, comparison periods, exclusions and model limitations without losing the draft. Preserve filters and scroll position when they return.
+An analyst may need store-level detail. A manager approving the proposal may need the margin impact and exceptions. Showing both people the same paragraph of generated prose can bury the information each needs.
+A useful writing test is to remove the recommendation and read the explanation alone. Can someone identify evidence that would change the decision? If every sentence could support any recommendation, revise it.
+
+### Should you show a confidence score?
+Only when the team can explain what the number measures, how it was validated and what action follows from it. A probability of increased unit sales says little about the probability of increased profit. Label the outcome and time horizon explicitly.
+Where reliable probabilities are unavailable, a concrete limitation such as missing inventory data may be more useful. Give the reviewer a way to exclude affected stores or request updated records.
+
+### What happens when the AI is wrong?
+Design the recovery path alongside the approval path. Preview affected records, enforce permissions, preserve the prior state where feasible and show the actual result. If only part of a batch succeeds, identify exactly which records changed before offering a retry.
+Be precise about reversibility. Restoring a price tomorrow cannot undo purchases made today. Explain that consequence before confirmation. Keep a history of edits and allow people to dismiss poor suggestions without making feedback compulsory.
+Microsoft’s human-AI interaction guidelines provide a useful review structure across first use, routine interaction, failures and longer-term use.
+
+### How do you know whether trust is appropriate?
+Test a defensible recommendation, a clearly flawed one and a case with insufficient evidence. Ask people to act and explain what they expect to happen. Record whether they notice missing information, correct the scope and recover from an error.
+Compare correct acceptance and incorrect acceptance separately. A redesign that increases both deserves investigation. A longer review time can be reasonable if people catch more consequential errors.
+When discussing an AI product with Oblique , bring an example where an experienced operator would disagree with the system. That disagreement often reveals the information the interface needs most.
+
+### Share
+LinkedIn (share this article, opens in a new tab)
+X (share this article, opens in a new tab)
+Email (share this article)
+
+### About the author
+Josephine Rigali, founder of Oblique
+Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+About Oblique and its founder
+
+### Related services
+Development & AI : Creative development, AI-powered interfaces, agentic applications, workflow automation and technology integrations.
+Digital Products : UX/UI design, digital product strategy, e-commerce, design systems, interactive websites and prototyping.
+Research & Strategy : User research, competitive analysis, usability testing, UX audits, brand positioning and product strategy.
+
+### Related case studies
+ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films. UX research from December 2025, before Oblique; brand exploration by Oblique, 2026.
+slop.date : A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion. Oblique client engagement for The Network.
+
+### Discuss an AI product
+Bring an example where an experienced operator would disagree with the system. Projects begin with a conversation about your objectives, constraints and opportunities.
+Or write to hello@oblique.so
+
+### Related articles
+UX Research June 16, 2026 3 min read
+
+#### How to Evaluate AI-Generated Recommendations in Product Interfaces
+Use a practical scorecard to test correct acceptance, harmful reliance, comprehension and recovery in AI-assisted product decisions.
+Artificial Intelligence July 9, 2026 2 min read
+
+#### How to Integrate AI Into Existing Business Workflows
+Map a workflow, compare AI with simpler automation and calculate review costs before rolling out an AI integration across your business.
+All articles
+
+---
+URL: https://oblique.so/articles/ux-research-for-startups/
+
+Articles UX Research 3 min read
+
+## UX Research Methods for Startups With Limited Time and Budget
+Choose between interviews, usability tests and analytics. Use a sample one-week research plan to decide what your startup should build next.
+Screens from robin* , a trading app designed by Oblique.
+By
+Josephine Rigali , Founder of Oblique
+Published
+September 10, 2026
+Reading time
+3 min
+Category
+UX Research
+The cheapest useful UX study answers a question that could change what you build next. Before recruiting anyone, finish this sentence. “If we learn ___, we will change ___.” If the second blank is empty, the team probably has more planning to do.
+Imagine a startup building quoting software for independent contractors. People start estimates and rarely send them. The founder wants an AI writing assistant. Engineering suspects the PDF export. Either could consume the next sprint.
+
+### Which research method should a startup use? Decision Method Important limitation Which part of quoting matters most? Interview contractors about their last real estimate Memory can omit routine steps Where do drafts stall? Inspect events and support records A missing event may mean tracking failed Can someone revise and send a quote? Observe a realistic task A test environment changes behavior Which proposed fix is understandable? Test a low-cost prototype Comprehension alone cannot predict adoption How common is the issue? Use reliable behavioral data or an appropriately sampled survey A convenience sample limits generalization
+
+### How do you recruit without a research panel?
+Define participants by recent behavior. Someone who prepared and revised a client estimate last month can describe details a general small-business audience may miss. Include people who abandoned a draft as well as successful customers.
+Invite through relevant communities with permission, customer support or opt-in product invitations. Budget for compensation, accessible participation and cancellations. Explain what will be recorded, who can see it and when it will be deleted. Use fictional customer records for the task.
+Recruiting only enthusiastic customers can conceal the reason others left. Keep a short record of who was missing. The GOV.UK guide to planning a research round is useful for turning a broad question into a manageable session plan.
+
+### What can you learn in one week?
+Assuming recruitment is underway, try this schedule.
+Monday. Verify the send event. Check whether contractors can export a PDF and deliver it through their own email. If so, the activation metric may already be misleading.
+Tuesday. Ask participants to reconstruct their last estimate. Who checked the numbers? What changed after the customer replied? Ask to see a sanitized example if they are comfortable sharing one.
+Wednesday. Give participants a draft and a customer request to remove one item. Ask them to send the revised total. Avoid mentioning the edit button. Record hesitation, workarounds and requests for help.
+Thursday. Compare observations. Suppose contractors hesitate because editing overwrites the original quote. Prototype a way to preserve revisions. Keep the writing assistant out of this test so the team can isolate the change.
+Friday. Test the revision flow with fresh participants where feasible. Decide whether to implement, revise or investigate further. Extend the schedule if the right participants are unavailable.
+
+### How many people are enough?
+A small qualitative round can expose a reproducible obstacle. It cannot tell you its population prevalence. If roles differ materially, narrow the initial decision or recruit across those roles. For a quantitative comparison, plan sample size around the baseline, meaningful effect and desired precision.
+Report observed counts with context. “Three of the four contractors in this round looked for an earlier version” is more informative than a bare percentage.
+
+### What should the team keep?
+Save a one-page decision record with the observation, alternative explanations, proposed change, owner and follow-up measure. In this example, track successful revisions and accidental duplicate sends alongside completed quotes.
+For a focused research engagement , bring Oblique the two roadmap choices your team keeps debating.
+
+### Share
+LinkedIn (share this article, opens in a new tab)
+X (share this article, opens in a new tab)
+Email (share this article)
+
+### About the author
+Josephine Rigali, founder of Oblique
+Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+About Oblique and its founder
+
+### Related services
+Research & Strategy : User research, competitive analysis, usability testing, UX audits, brand positioning and product strategy.
+
+### Related case studies
+Cengage : Interviews, usability tests and accessibility evaluation across three learning platforms, in a 104-page report. Contract research for Cengage, before Oblique.
+slop.date : A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion. Oblique client engagement for The Network.
+robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens. Oblique client engagement.
+
+### Plan a focused research engagement
+Bring Oblique the two roadmap choices your team keeps debating. Projects begin with a conversation about your objectives, constraints and opportunities.
+Or write to hello@oblique.so
+
+### Related articles
+UX Research November 12, 2026 3 min read
+
+#### What Is a UX Audit and When Does Your Business Need One?
+See how a UX audit identifies usability problems, ranks fixes and helps you decide when to test with users before investing in a redesign.
+UX Research June 16, 2026 3 min read
+
+#### How to Evaluate AI-Generated Recommendations in Product Interfaces
+Use a practical scorecard to test correct acceptance, harmful reliance, comprehension and recovery in AI-assisted product decisions.
+UX Research October 22, 2026 2 min read
+
+#### How Much Does a UX Audit Cost?
+Estimate a UX audit budget using worked examples for expert review, user testing and retesting. Compare quotes by scope and deliverables.
+All articles
+
+---
+URL: https://oblique.so/articles/when-to-build-a-design-system/
+
+Articles Design Systems 2 min read
+
+## When Does Your Company Need a Design System?
+Decide whether a design system is worth maintaining. Audit repeated components, plan a pilot and measure adoption across design and engineering.
+Buttons and controls from the robin* brand guide, an Oblique client engagement.
+By
+Josephine Rigali , Founder of Oblique
+Published
+August 19, 2026
+Reading time
+2 min
+Category
+Design Systems
+Build a design system when teams repeatedly solve the same interface problems and someone can maintain the shared solution. Company size is a weak threshold. A small team shipping several related products may benefit sooner than a large team running one stable marketing site.
+Look at the last accessibility fix. How many places did someone have to update, and how many did they miss?
+
+### What makes a component library a design system?
+A library supplies reusable parts. A design system also describes when to use those parts, how they behave, what happens when content changes and who resolves exceptions. Its value depends on whether those decisions survive implementation.
+Take a date field. Figma may show its default, focused and error states. Engineering still needs to know which formats are accepted, how an invalid date is announced, whether typed input survives an error and what happens when a date crosses a time zone.
+A shared specification makes those decisions inspectable. A tested implementation makes them reusable.
+
+### How do you assess readiness?
+Review a recent release with design, engineering and support. Collect examples from production alongside the source files. Group components by purpose before comparing appearance. Signal Useful response Similar controls behave differently across teams Document the expected interaction and assign ownership Every campaign needs new colors in dozens of files Introduce semantic design tokens for recurring roles The same accessibility defect keeps returning Repair the shared implementation and add regression coverage Product structure changes weekly Standardize stable foundations and defer unstable patterns Nobody has time to maintain releases Limit the scope until ownership is funded
+Some differences are legitimate. A destructive account action and a routine preference change may look similar while requiring different confirmation behavior. Record why the exception exists.
+
+### What should the first release include?
+Choose a frequently used component with a known failure. A form field is often more informative than a logo or a color palette because it requires decisions across design, content, engineering and accessibility.
+Define labels, hints, validation timing, error recovery, keyboard behavior, focus visibility and long translations. Map Figma variants to component properties. Use semantic tokens such as text-error so a theme change can preserve intent. Test contrast in every supported theme.
+Publish a working example, usage guidance and a migration note. Pilot it in two different journeys. If the second team needs to detach the component immediately, investigate the missing requirement before expanding the library.
+The U.S. Web Design System maturity model offers a reference for incremental adoption. Use WCAG 2.2 when defining accessibility checks. Test assembled pages too. Accessible components can still appear in a confusing reading order.
+
+### Who maintains the system?
+Name a design owner and an engineering owner. Give product teams a way to propose changes with a real use case. Record decisions, release changes with migration guidance and give deprecated versions an explicit retirement plan.
+Budget for documentation, support, testing and migration. A beautifully organized file can create extra work if production continues to use older components indefinitely.
+
+### How do you measure the return?
+Count eligible production instances using the supported version. Track repeat defects, implementation time for comparable tasks and unresolved exceptions. Include maintenance hours. A rising component count can simply mean the library is accumulating duplicates.
+Ask Oblique to review one repeated interaction across your product. The resulting inventory can help determine whether a shared component, a smaller set of standards or a full design system warrants investment.
+
+### Share
+LinkedIn (share this article, opens in a new tab)
+X (share this article, opens in a new tab)
+Email (share this article)
+
+### About the author
+Josephine Rigali, founder of Oblique
+Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+About Oblique and its founder
+
+### Related services
+Digital Products : UX/UI design, digital product strategy, e-commerce, design systems, interactive websites and prototyping.
+
+### Related case studies
+Neutrogena : An accessible e-commerce design system for Neutrogena.com, with a 184-page specification for development. Completed during Josie's tenure at Kenvue.
+robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens. Oblique client engagement.
+Sapphire Studios : Agency and creator portals for a TikTok Marketing Partner. Part-time role at Sapphire Studios, before Oblique.
+
+### Review one repeated interaction
+Ask Oblique to review one repeated interaction across your product. Projects begin with a conversation about your objectives, constraints and opportunities.
+Or write to hello@oblique.so
+
+### Related articles
+UX Research November 12, 2026 3 min read
+
+#### What Is a UX Audit and When Does Your Business Need One?
+See how a UX audit identifies usability problems, ranks fixes and helps you decide when to test with users before investing in a redesign.
+Brand Strategy July 28, 2026 3 min read
+
+#### Brand Strategy and UX Design: Why Businesses Need Both
+Turn a brand promise into navigation, content and interaction decisions. See how to brief a combined branding and UX design project.
+All articles
+
+---
+URL: https://oblique.so/articles/brand-strategy-and-ux-design/
+
+Articles Brand Strategy 3 min read
+
+## Brand Strategy and UX Design: Why Businesses Need Both
+Turn a brand promise into navigation, content and interaction decisions. See how to brief a combined branding and UX design project.
+The first brand board for slop.date , an Oblique client engagement for The Network.
+By
+Josephine Rigali , Founder of Oblique
+Published
+July 28, 2026
+Reading time
+3 min
+Category
+Brand Strategy
+Brand strategy defines what customers should be able to expect from a business. UX design determines what happens when someone tries to act on that expectation. A redesign needs both whenever the promise depends on how the service works.
+Consider a studio that sells custom furniture and describes its process as transparent. The typography is restrained, the photography is excellent and the only way to learn whether a table costs $2,000 or $20,000 is to book a call.
+There may be good reasons for variable pricing. The customer still has no way to decide whether the conversation is worth having.
+
+### How does positioning change website design?
+Start with one claim and identify the moment a customer would need evidence. For the furniture studio, transparency becomes useful while comparing materials, estimating delivery and deciding whether to request a quote. Promise Product decision What to test Transparent pricing Show built examples with dimensions and cost drivers Can someone estimate whether a project fits their budget? Personal service Name the person reviewing the brief and explain the next step Can a customer predict who will respond? Durable construction Make repair options and material care easy to find Can an owner arrange a repair years later?
+The strongest direction may require an operational change. If nobody owns repair requests, a new navigation label will expose the gap. Resolve it with the business before making a public promise.
+
+### Where does visual identity belong?
+Art direction can make evidence easier to interpret. Photograph the same table in different finishes under comparable lighting. Show joinery at a scale that explains construction. Use typography that keeps dimensions legible on a phone. Let motion reveal how an extension works, with controls and a static alternative.
+Those decisions can become recognizable brand assets. They also help someone buy furniture. This is a more useful creative brief than asking the team to make the site feel elevated.
+Voice matters most when something goes wrong. Write the delayed-delivery email alongside the homepage. The GOV.UK brand guidelines offer an example of a recognizable identity that can adapt its expression to context.
+
+### Should branding and UX happen under one contract?
+A combined engagement makes sense when the audience, positioning and product structure are changing together. The same customer interviews can inform the language of the brand and the organization of the site. One team can test both in a realistic prototype before producing a full campaign.
+Separate specialists can be a better fit when an established identity needs a narrow usability repair or a complex technical implementation. Agree on who resolves conflicts, who owns source files and who reviews the live experience.
+
+### What should you ask for in a proposal?
+Request a positioning rationale, an information architecture, a visual direction applied to real content, a working critical journey and implementation guidance. Include mobile layouts, error messages and post-purchase communication in the sample.
+Test recall and task performance separately. Ask what participants think distinguishes the business, then give them a practical buying decision. Someone can remember the photography and still be unable to tell whether the studio serves their area.
+Measure qualified inquiries alongside total inquiries. Publishing indicative pricing may reduce speculative calls while improving the proportion of viable projects. Check actual outcomes before drawing that conclusion.
+Oblique is a Los Angeles-based design studio working across brand and product experience . For a combined project, bring one promise customers already associate with your business and one part of the experience where it is difficult to keep.
+
+### Share
+LinkedIn (share this article, opens in a new tab)
+X (share this article, opens in a new tab)
+Email (share this article)
+
+### About the author
+Josephine Rigali, founder of Oblique
+Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+About Oblique and its founder
+
+### Related services
+Brand & Identity : Brand identity, art direction, typography, creative direction, brand guidelines and campaign development.
+Digital Products : UX/UI design, digital product strategy, e-commerce, design systems, interactive websites and prototyping.
+Research & Strategy : User research, competitive analysis, usability testing, UX audits, brand positioning and product strategy.
+
+### Related case studies
+robin* : A Telegram trading app rebuilt, redesigned to V5 and handed off with 888 named design tokens. Oblique client engagement.
+slop.date : A brand exploration for an AI dating service: user research, positioning, glass and chrome hearts and Blender motion. Oblique client engagement for The Network.
+ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films. UX research from December 2025, before Oblique; brand exploration by Oblique, 2026.
+
+### Planning a combined brand and UX project?
+Bring one promise customers already associate with your business and one part of the experience where it is difficult to keep. Projects begin with a conversation about your objectives, constraints and opportunities.
+Or write to hello@oblique.so
+
+### Related articles
+Creative Technology December 3, 2026 4 min read
+
+#### Can AI Design Your Whole Website? Where a Designer Earns Their Fee
+AI can build a working website. Learn which tasks to automate, how to protect brand originality and what to ask a designer who uses AI.
+Design Systems August 19, 2026 2 min read
+
+#### When Does Your Company Need a Design System?
+Decide whether a design system is worth maintaining. Audit repeated components, plan a pilot and measure adoption across design and engineering.
+All articles
+
+---
+URL: https://oblique.so/articles/ai-integration-business-workflows/
+
+Articles Artificial Intelligence 2 min read
+
+## How to Integrate AI Into Existing Business Workflows
+Map a workflow, compare AI with simpler automation and calculate review costs before rolling out an AI integration across your business.
+The campaign setup form from the agency portal Josie designed at Sapphire Studios , before Oblique.
+By
+Josephine Rigali , Founder of Oblique
+Published
+July 9, 2026
+Reading time
+2 min
+Category
+Artificial Intelligence
+Start AI integration with a recurring task whose inputs, outputs and errors you can inspect. Measure the current process, compare a simple rule with an AI-assisted version and run a limited pilot before giving the system authority to act.
+A useful place to begin is the work people redo. Watch someone process a client request from inbox to project brief. They might copy contact details, interpret a loosely written deadline, identify missing assets and assign a project owner. Each step calls for a different kind of automation.
+
+### Which tasks are worth automating? Task First approach to test Reason Copy a known account ID Direct integration The value already exists Route a request by region Explicit rules The policy can be written down Summarize an unstructured brief AI draft linked to source passages Wording varies and a reviewer can check it Commit to a deadline Account owner approval Capacity and contractual consequences matter
+Remove unnecessary steps first. If a better intake form eliminates repeated clarification, it may deliver most of the benefit at lower operating cost.
+
+### How do you run a useful pilot?
+Select past examples that include ordinary work, ambiguous requests, missing attachments and exceptions. Obtain permission for the data you use. Minimize sensitive fields and review provider retention, access, training settings and deletion arrangements before sending material outside the organization.
+Define acceptable output in advance. For a brief, every deadline should have a supporting source or an explicit unresolved status. “Ideally next Friday” should remain tentative. A missing date should stay empty.
+Run the proposed workflow alongside the existing process without sending client messages or updating live commitments. Compare both against reviewed examples. Reserve unseen cases for the final evaluation.
+Give reviewers access to the original request beside the draft. Let them correct one field, reject the whole suggestion or return to manual entry. Track corrections by type. Repeated edits to one field may indicate an ambiguous policy that needs clarification.
+The NIST AI Risk Management Framework is a useful reference for assigning ownership and reviewing risks over time.
+
+### How much time does AI actually save?
+Include preparation, verification, exception handling and maintenance. Here is a hypothetical monthly calculation for 400 requests.
+Manual processing takes 10 minutes per request.
+Assisted processing averages six minutes including routine review.
+The gross saving is 1,600 minutes, or 26 hours and 40 minutes.
+Additional exception work and maintenance consume eight hours.
+The remaining capacity is 18 hours and 40 minutes.
+At an assumed $45 per staff hour, that capacity is worth $840. Subtract $300 in monthly software costs and the estimated capacity value is $540 before setup costs. If review takes two extra minutes per request, that consumes another $600 of capacity and reverses the result.
+Use observed timings and distinguish available staff capacity from actual cash savings. Include integration development, training and ongoing evaluation in the investment decision.
+
+### When should you expand or stop?
+Agree on a maximum tolerable error rate by consequence, an escalation owner and a rollback procedure. A fabricated client commitment may justify suspending the pilot even if average handling time improves.
+Ask staff where they keep a parallel spreadsheet or rewrite drafts from scratch. Those workarounds belong in the cost calculation. Review performance after provider, policy and input changes.
+For an AI integration assessment , bring Oblique a representative task , a difficult exception and the person who handles both. That gives the team a practical baseline for deciding where automation belongs.
+
+### Share
+LinkedIn (share this article, opens in a new tab)
+X (share this article, opens in a new tab)
+Email (share this article)
+
+### About the author
+Josephine Rigali, founder of Oblique
+Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+About Oblique and its founder
+
+### Related services
+Development & AI : Creative development, AI-powered interfaces, agentic applications, workflow automation and technology integrations.
+
+### Related case studies
+Sapphire Studios : Agency and creator portals for a TikTok Marketing Partner. Part-time role at Sapphire Studios, before Oblique.
+ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films. UX research from December 2025, before Oblique; brand exploration by Oblique, 2026.
+
+### Discuss an AI integration
+Bring Oblique a representative task, a difficult exception and the person who handles both. Projects begin with a conversation about your objectives, constraints and opportunities.
+Or write to hello@oblique.so
+
+### Related articles
+Artificial Intelligence October 1, 2026 3 min read
+
+#### How to Design AI Products That Users Can Understand and Trust
+Design AI interfaces that help people inspect evidence, catch mistakes and override recommendations. Follow a worked pricing dashboard example.
+UX Research June 16, 2026 3 min read
+
+#### How to Evaluate AI-Generated Recommendations in Product Interfaces
+Use a practical scorecard to test correct acceptance, harmful reliance, comprehension and recovery in AI-assisted product decisions.
+All articles
+
+---
+URL: https://oblique.so/articles/evaluating-ai-generated-recommendations/
+
+Articles UX Research 3 min read
+
+## How to Evaluate AI-Generated Recommendations in Product Interfaces
+Use a practical scorecard to test correct acceptance, harmful reliance, comprehension and recovery in AI-assisted product decisions.
+A product visualization with sample figures, from Oblique's brand exploration for ProfitMind .
+By
+Josephine Rigali , Founder of Oblique
+Published
+June 16, 2026
+Reading time
+3 min
+Category
+UX Research
+Evaluate an AI recommendation by measuring the quality of the decision someone makes with it. Record whether the advice was defensible, what the person did, what evidence they understood and whether they could recover from a mistake.
+An acceptance rate hides the distinction that matters most. Two interfaces can produce identical approval rates while one helps people catch substantially more errors.
+
+### What does appropriate reliance look like?
+Imagine two versions of a pricing dashboard. Each is tested on 20 illustrative decisions, evenly split between sound and flawed recommendations. For simplicity, every case requires approval or rejection. Outcome Interface A Interface B Sound recommendations accepted 9 of 10 6 of 10 Flawed recommendations accepted 3 of 10 6 of 10 Overall acceptance 60% 60% Correct decisions 16 of 20 10 of 20
+These invented numbers demonstrate the arithmetic. They provide no evidence about a real product. In production, the mix of good and bad advice may be very different. Report conditional rates separately and consider the consequences of each error.
+
+### How do you build a realistic test set?
+Work with domain specialists to define acceptable actions before the study. Include several defensible answers where judgment is involved. Record disagreements. If reviewers cannot establish a preferred action, classify the case as ambiguous or exclude it from binary scoring.
+For a retail example, build three scenarios.
+A price change is supported by current records and falls within the participant’s authority.
+A plausible recommendation relies on sales figures distorted by a stockout.
+A recommendation lacks sufficiently recent inventory information. Deferring action or requesting data is defensible.
+Use realistic permissions, time pressure and alternative actions. Include enough flawed examples to observe error detection, then disclose that deliberate oversampling when reporting results.
+
+### How do you isolate the value of an explanation?
+Compare an unaided decision, a recommendation alone and a recommendation with inspectable evidence. Keep underlying recommendations equivalent between interface conditions. Rotate matched cases and balance presentation order to reduce learning effects.
+If you collect an initial judgment before revealing advice, you can observe who switches from correct to incorrect and vice versa. Committing to an initial answer may itself affect behavior. Use that design deliberately and describe the limitation.
+Ask participants to act before probing their reasoning. Useful prompts include “What will change if you approve this?” and “What information would make you reconsider?” Avoid telling them that an error is present.
+
+### What should the scorecard include? Measure Calculation or observation Correct acceptance Sound recommendations accepted divided by sound recommendations shown Harmful reliance proxy Flawed recommendations accepted divided by flawed recommendations shown Appropriate deferral Ambiguous cases escalated or deferred when warranted Comprehension Explanation of scope, evidence and limitations against a predefined rubric Recovery Whether the participant can identify and correct an unintended action Confidence Compare stated certainty with decision accuracy across cases Effort Time, evidence checks and requests for assistance
+Record edits separately. Someone who corrects the affected stores before approval has made a different decision from someone who accepts the original batch. Track actual downstream harm separately from the proxy.
+For small formative studies, report observations and denominators. Repeated decisions by the same person are correlated. Account for participant and scenario effects when designing a formal comparison.
+
+### What would justify a redesign?
+If participants can repeat the explanation but miss the stockout, investigate whether the explanation exposes the relevant evidence. If they catch it but cannot exclude affected stores, revise the controls. If the system routinely ignores inventory, route the issue to the model or data team.
+Use Microsoft’s human-AI interaction guidelines and the NIST AI Risk Management Framework as broader references. The scorecard above is a proposed study template that should be adapted to the decision.
+For an evaluation with Oblique , start with one recommendation your team would approve, one it would reject and one it would investigate. Document why before testing the interface.
+
+### Share
+LinkedIn (share this article, opens in a new tab)
+X (share this article, opens in a new tab)
+Email (share this article)
+
+### About the author
+Josephine Rigali, founder of Oblique
+Josie is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
+Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage , designed Sapphire Studios' creator platform and worked as a UX researcher with ProfitMind .
+About Oblique and its founder
+
+### Related services
+Research & Strategy : User research, competitive analysis, usability testing, UX audits, brand positioning and product strategy.
+Development & AI : Creative development, AI-powered interfaces, agentic applications, workflow automation and technology integrations.
+
+### Related case studies
+ProfitMind : UX research and a brand exploration for an AI-powered retail intelligence platform, with launch films. UX research from December 2025, before Oblique; brand exploration by Oblique, 2026.
+Cengage : Interviews, usability tests and accessibility evaluation across three learning platforms, in a 104-page report. Contract research for Cengage, before Oblique.
+
+### Evaluate an AI recommendation
+Start with one recommendation your team would approve, one it would reject and one it would investigate. Projects begin with a conversation about your objectives, constraints and opportunities.
+Or write to hello@oblique.so
+
+### Related articles
+Artificial Intelligence October 1, 2026 3 min read
+
+#### How to Design AI Products That Users Can Understand and Trust
+Design AI interfaces that help people inspect evidence, catch mistakes and override recommendations. Follow a worked pricing dashboard example.
+UX Research September 10, 2026 3 min read
+
+#### UX Research Methods for Startups With Limited Time and Budget
+Choose between interviews, usability tests and analytics. Use a sample one-week research plan to decide what your startup should build next.
+UX Research November 12, 2026 3 min read
+
+#### What Is a UX Audit and When Does Your Business Need One?
+See how a UX audit identifies usability problems, ranks fixes and helps you decide when to test with users before investing in a redesign.
+All articles
+

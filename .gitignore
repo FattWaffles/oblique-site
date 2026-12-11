@@ -17,6 +17,7 @@
 !/robots.txt
 !/sitemap.xml
 !/llms.txt
+!/llms-full.txt
 # SEO, AEO and mobile pass (2026-12-02): the favicons.
 !/favicon.svg
 !/favicon-96.png
