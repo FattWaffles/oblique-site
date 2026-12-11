@@ -1389,10 +1389,6 @@ Projects begin with a conversation about your objectives, constraints and opport
 Founders, brands, product teams and creative agencies, on projects that require independent thinking and multidisciplinary execution.
 04
 
-#### Is Oblique.so related to other companies named Oblique?
-Oblique, at oblique.so, is the Los Angeles design and technology studio founded by Josephine Rigali. It is not affiliated with other companies, agencies or products that use the name Oblique.
-05
-
 #### Is Oblique a marketing agency?
 No. Oblique is an independent design and technology studio, not a conventional marketing agency. Its work spans research, identity, products, motion, technology and physical space.
 
@@ -2173,9 +2169,13 @@ Josephine Rigali, a multidisciplinary designer, UX researcher and creative techn
 Oblique is a Los Angeles studio that works with clients across the United States. Its work spans Los Angeles and New York.
 04
 
+#### Is Oblique.so related to other companies named Oblique?
+Oblique, at oblique.so, is the Los Angeles design and technology studio founded by Josephine Rigali. It is not affiliated with other companies, agencies or products that use the name Oblique.
+05
+
 #### Is Oblique a marketing agency?
 No. Oblique is an independent design and technology studio, not a conventional marketing agency. Its work spans research, identity, products, motion, technology and physical space.
-05
+06
 
 #### How does a project start?
 Projects begin with a conversation about your objectives, constraints and opportunities. Oblique offers focused project engagements, creative sprints and ongoing studio partnerships.

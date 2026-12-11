@@ -110,6 +110,17 @@
     });
   });
 
+  /* Lead source (2026-12-11): the first outside site that sent this visit (a search engine, chatgpt.com, perplexity.ai, LinkedIn)
+     and any utm_source, kept for this tab only and sent with an inquiry, so each email says where the person came from.
+     No cookie, nothing sent until someone submits a form. The home page carries the same lines. */
+  var source = '';
+  try {
+    var ref = document.referrer ? new URL(document.referrer).hostname : '';
+    var utm = new URLSearchParams(location.search).get('utm_source') || '';
+    if ((ref && ref !== location.hostname) || utm) sessionStorage.setItem('obq-source', [ref, utm && 'utm_source=' + utm].filter(Boolean).join(' '));
+    source = sessionStorage.getItem('obq-source') || 'direct or unknown';
+  } catch (err) { source = 'unknown'; }
+
   if (!window.fetch) return;
   document.querySelectorAll('form[data-send]').forEach(function (form) {
     var note = form.querySelector('.note');
@@ -118,7 +129,9 @@
       e.preventDefault();
       var button = form.querySelector('button');
       button.disabled = true; note.textContent = 'Sending';
-      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+      var data = new FormData(form);
+      data.append('came_from', source); data.append('page', location.pathname);
+      fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
         .then(function (r) { if (!r.ok) throw new Error(r.status); email.value = ''; note.textContent = 'Thank you. We will be in touch.'; })
         .catch(function () { note.textContent = 'The message did not send. Please write to hello@oblique.so.'; })
         .then(function () { button.disabled = false; });
