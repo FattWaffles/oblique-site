@@ -14,7 +14,7 @@ Oblique is a founder-led studio, not a conventional marketing agency. It works w
 - LinkedIn: https://www.linkedin.com/company/obliqueso/
 - Practices: Research & Strategy, Brand & Identity, Digital Products, Motion & Content, Development & AI, Experiential
 - Works with: founders, brands, product teams and creative agencies
-- Experience: Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system; Senior Graphic Designer at SalonCentric, part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick. She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind.
+- Experience: Before Oblique, Josephine 'Josie' Rigali was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system; Senior Graphic Designer at SalonCentric, part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick. She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind.
 - How to start: write to hello@oblique.so or use the inquiry form on any page; projects begin with a conversation.
 
 ## Practices
@@ -493,7 +493,7 @@ The problem
 ### The challenge
 A global consumer brand operates across an extensive network of digital touchpoints. Without a cohesive design system, individual experiences can become increasingly disconnected over time.
 The objective was to establish a consistent visual and functional language across Neutrogena's digital ecosystem.
-Josie led the work as Art Director and E-commerce Creative Lead at Kenvue, with one project manager and one developer. Every page had to be assembled in the site's page builder, so each decision had to hold up as a reusable component.
+Josephine 'Josie' Rigali led the work as Art Director and E-commerce Creative Lead at Kenvue, with one project manager and one developer. Every page had to be assembled in the site's page builder, so each decision had to hold up as a reusable component.
 Before: September 2023. Archive .
 After: December 2023. Archive .
 02
@@ -539,7 +539,7 @@ Out in the world
 
 ### Beyond e-commerce
 The visual language extended into email marketing, Skin360 and experiential design, establishing continuity between digital and physical brand interactions.
-Josie designed the black and white Skin360 interface used in 2023 and 2024, and a 3D site plan for the SkinU Boost Bus event.
+Josephine 'Josie' Rigali designed the black and white Skin360 interface used in 2023 and 2024, and a 3D site plan for the SkinU Boost Bus event.
 Skin360, in the black and white interface.
 SkinU Boost Bus: the 3D site plan.
 06
@@ -561,7 +561,7 @@ It documents every page and component with redlines and developer notes, the aud
 
 ### Outcome
 The square, full-width buttons converted better than the team expected, and the work was recognized in team meetings.
-The redesign was live on neutrogena.com by December 2023, within five months of Josie joining, and the system supported new launches into 2024.
+The redesign was live on neutrogena.com by December 2023, within five months of Josephine 'Josie' Rigali joining, and the system supported new launches into 2024.
 
 ### Results
 10 to 15%
@@ -617,7 +617,7 @@ The problem
 Recurring marketing campaigns require a balance between visual consistency, seasonal relevance and commercial objectives.
 The existing email architecture prioritized product volume at the expense of information hierarchy and primary calls to action.
 SalonCentric, part of L'Oréal USA, sells professional hair color, care and tools to salons, and email is how it announces what is new. Its monthly catalog and new arrivals emails had become one long scroll of products, with the Shop all button far below the fold.
-As Senior Graphic Designer, Josie redesigned the templates and the campaigns that ran through them, across email, web, SMS and social, with motion for brands including Redken, Biolage and Matrix.
+As Senior Graphic Designer, Josephine 'Josie' Rigali redesigned the templates and the campaigns that ran through them, across email, web, SMS and social, with motion for brands including Redken, Biolage and Matrix.
 02
 Process
 
@@ -820,7 +820,7 @@ The problem
 
 ### The challenge
 FoodKick delivered groceries and drinks across New York in as little as an hour. Each neighborhood launch needed to introduce the service as a local presence.
-The service launched in Brooklyn and Long Island City in 2016 and reached Manhattan that October. As a graphic designer at FreshDirect, Josie designed its marketing across every channel the brand used to reach a new neighborhood.
+The service launched in Brooklyn and Long Island City in 2016 and reached Manhattan that October. As a graphic designer at FreshDirect, Josephine 'Josie' Rigali designed its marketing across every channel the brand used to reach a new neighborhood.
 02
 Out in the world
 
@@ -1305,7 +1305,7 @@ What it is
 ### Definition
 Research & Strategy is the part of Oblique's practice that establishes what people need, how a product or brand performs today and which changes matter most.
 Studies are designed around the decision they have to inform. Every finding is paired with a proposed solution and ranked, so a team knows what to address first.
-The same research informs brand and product work, so positioning, interfaces and launch materials share one understanding of the audience. In Josie's contract research for Cengage , one navigation recommendation reduced the proposed path to an eBook from eight interactions to two.
+The same research informs brand and product work, so positioning, interfaces and launch materials share one understanding of the audience. In Josephine 'Josie' Rigali's contract research for Cengage , one navigation recommendation reduced the proposed path to an eBook from eight interactions to two.
 02
 Problems it addresses
 
@@ -2027,7 +2027,7 @@ Founder
 Josephine 'Josie' Rigali is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology.
 Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
 She founded Oblique to bring these disciplines into a single creative practice, exploring the space between design, human behavior and technology.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
+Before Oblique, Josephine 'Josie' Rigali was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 
 ### Work on this site
 Oblique's studio work includes robin* , slop.date and the 2026 ProfitMind brand exploration. The ProfitMind case study also covers Josephine Rigali's earlier UX research for the company. Other selected work comes from her roles at Kenvue, SalonCentric and FreshDirect, contract research for Cengage, and freelance projects for Brew Dr. and Selig Sealing.
@@ -2181,7 +2181,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josephine 'Josie' Rigali is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
+Before Oblique, Josephine 'Josie' Rigali was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
@@ -2260,7 +2260,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josephine 'Josie' Rigali is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
+Before Oblique, Josephine 'Josie' Rigali was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
@@ -2335,7 +2335,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josephine 'Josie' Rigali is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
+Before Oblique, Josephine 'Josie' Rigali was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
@@ -2414,7 +2414,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josephine 'Josie' Rigali is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
+Before Oblique, Josephine 'Josie' Rigali was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
@@ -2491,7 +2491,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josephine 'Josie' Rigali is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
+Before Oblique, Josephine 'Josie' Rigali was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
@@ -2571,7 +2571,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josephine 'Josie' Rigali is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
+Before Oblique, Josephine 'Josie' Rigali was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
@@ -2643,7 +2643,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josephine 'Josie' Rigali is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
+Before Oblique, Josephine 'Josie' Rigali was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
@@ -2723,7 +2723,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josephine 'Josie' Rigali is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
+Before Oblique, Josephine 'Josie' Rigali was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
@@ -2800,7 +2800,7 @@ Email (share this article)
 ### About the author
 Josephine Rigali, founder of Oblique
 Josephine 'Josie' Rigali is a multidisciplinary designer, UX researcher and creative technologist with a decade of experience across consumer brands, enterprise platforms and emerging technology. Her practice spans brand identity, digital product design, qualitative research, motion graphics and agentic development.
-Before Oblique, Josie was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
+Before Oblique, Josephine 'Josie' Rigali was Art Director and E-commerce Creative Lead at Kenvue, where she led the Neutrogena.com design system ; Senior Graphic Designer at SalonCentric , part of L'Oréal USA; and a graphic designer at FreshDirect, for FoodKick . She has also conducted contract UX research for Cengage and worked as a UX researcher with ProfitMind .
 About Oblique and its founder
 
 ### Related services
